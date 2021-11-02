@@ -1,0 +1,10 @@
+---
+## Description:
+Catalog of gully type features with its specific characteristics.
+
+## Fields:
+
+| Column name | Data type | Description | Example | 
+|:---:|:---:|:---:|:---:|
+| id | character varying(30) | Feature id, defined on [cat_feature](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature)  | `GULLY`||
+| type | character varying(30) | Feature name used by the system, non-customizable, defined on [sys_feature_cat ](https://github.com/Giswater/giswater_dbmodel/wiki/sys_feature_cat )  |`GULLY` ||

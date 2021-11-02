@@ -1,0 +1,8 @@
+---
+## Description:
+Inventory table, that stores id and specific data of features with system id **VARC**.
+
+## Fields:
+| Column name | Data type | Description | 
+|:---:|:---:|:---:|
+|arc_id | character varying(16) | Id of arc|| 

@@ -1,0 +1,2 @@
+* The [edition of the slope direction](https://github.com/Giswater/giswater_dbmodel/wiki/edit-slope-direction) for arcs on ud projects?
+* The [state topocontrol](https://github.com/Giswater/giswater_dbmodel/wiki/state-topocontrol) of Giswater?

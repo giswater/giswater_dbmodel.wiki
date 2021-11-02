@@ -1,0 +1,30 @@
+---
+ ## List of config tables
+
+To work with all capabilities of Giswater it is mandatory to know all about config specifications. Here you can find detailed information about all config tables:
+
+* [config_csv](https://github.com/Giswater/giswater_dbmodel/wiki/config_csv)
+* [config_file](https://github.com/Giswater/giswater_dbmodel/wiki/config_file)
+* [config_form](https://github.com/Giswater/giswater_dbmodel/wiki/config_form)
+* [config_form_actions](https://github.com/Giswater/giswater_dbmodel/wiki/config_form_actions)
+* [config_form_fields](https://github.com/Giswater/giswater_dbmodel/wiki/config_form_fields)
+* [config_form_list](https://github.com/Giswater/giswater_dbmodel/wiki/config_form_list)
+* [config_form_tableview](https://github.com/Giswater/giswater_dbmodel/wiki/config_form_tableview)
+* [config_fprocess](https://github.com/Giswater/giswater_dbmodel/wiki/config_fprocess)
+* [config_function](https://github.com/Giswater/giswater_dbmodel/wiki/config_function)
+* [config_graf_checkvalve](https://github.com/Giswater/giswater_dbmodel/wiki/config_graf_checkvalve)
+* [config_graf_inlet](https://github.com/Giswater/giswater_dbmodel/wiki/config_graf_inlet)
+* [config_graf_valve](https://github.com/Giswater/giswater_dbmodel/wiki/config_graf_valve)
+* [config_info_layer](https://github.com/Giswater/giswater_dbmodel/wiki/config_info_layer)
+* [config_info_layer_x_type](https://github.com/Giswater/giswater_dbmodel/wiki/config_info_layer_x_type)
+* [config_param_system](https://github.com/Giswater/giswater_dbmodel/wiki/config_param_system)
+* [config_param_user](https://github.com/Giswater/giswater_dbmodel/wiki/config_param_user)
+* [config_table](https://github.com/Giswater/giswater_dbmodel/wiki/config_table)
+* [config_toolbox](https://github.com/Giswater/giswater_dbmodel/wiki/config_toolbox)
+* [config_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/config_typevalue)
+* [config_user_x_expl](https://github.com/Giswater/giswater_dbmodel/wiki/config_user_x_expl)
+* [config_visit_class](https://github.com/Giswater/giswater_dbmodel/wiki/config_visit_class)
+* [config_visit_class_x_feature](https://github.com/Giswater/giswater_dbmodel/wiki/config_visit_class_x_feature)
+* [config_visit_class_x_parameter](https://github.com/Giswater/giswater_dbmodel/wiki/config_visit_class_x_parameter)
+* [config_visit_parameter](https://github.com/Giswater/giswater_dbmodel/wiki/config_visit_parameter)
+* [config_visit_parameter_action](https://github.com/Giswater/giswater_dbmodel/wiki/config_visit_parameter_action)

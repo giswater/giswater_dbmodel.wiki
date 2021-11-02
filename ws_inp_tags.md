@@ -1,0 +1,9 @@
+## Description:
+Associates category labels (tags) with specific nodes and arcs.
+## Fields:
+
+| Column name | Data type | Description | Domain values|
+|:---:|:---:|:---:|:---:|
+|object | character varying(18) | Key word|`NODE, LINK` | | 
+|node_id | character varying(16) |Id of node | | |   
+|tag | character varying(50) |Tag label | | | 

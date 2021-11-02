@@ -1,0 +1,10 @@
+In order find out how does zonification work in Giswater, check out section [Mapzones](https://github.com/Giswater/giswater_dbmodel/wiki/Mapzones).
+* [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma)
+* [dqa](https://github.com/Giswater/giswater_dbmodel/wiki/dqa)
+* [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)
+* [macrodma](https://github.com/Giswater/giswater_dbmodel/wiki/macrodma)
+* [macrodqa](https://github.com/Giswater/giswater_dbmodel/wiki/macrodqa)
+* [macrosector](https://github.com/Giswater/giswater_dbmodel/wiki/macrosector)
+* [macroexploitation](https://github.com/Giswater/giswater_dbmodel/wiki/macroexploitation)
+* [presszone](https://github.com/Giswater/giswater_dbmodel/wiki/presszone)
+* [sector](https://github.com/Giswater/giswater_dbmodel/wiki/sector)
