@@ -1,6 +1,18 @@
-Hereafter you can find how to create a easy fast-start from beggining:
+Firstly, to work with Giswater you will need at least 2 programs:
 
-       NOTICE: In order to make easy your work we recommend to have installed the example project.
+* 	**PostgreSQL:** Installation process must include the selection pgAdmin component (Data Base Manager) and Postgis application (Spatial Extension)
+
+* 	**QGIS:** Geoprocessing software
+
+
+You must visit the [Download Section](https://www.giswater.org/downloads/?lang=enxz) in Giswater official webpage for consulting the download links for the softwares and the compatible versions with the ultimate release of the Giswater plugin.
+
+Furthermore, in the Giswater Gitbook, on [Download and configuration section](https://giswater.gitbook.io/giswater-manual/2.-installation-and-start-up#2.2-download-and-configuration-of-postgresql), you will find the **steps you must follow to install, configure PostgreSQL and create a Database Connection in Qgis**. Also, you can check out some [Quick Start Videos](https://www.youtube.com/playlist?list=PLQ-seRm9Djl4hxWuHidqYayHEk_wsKyko) on our youtube channel to better visualize the process. 
+
+
+Hereafter you can find how to create an easy fast-start, considering you have all the programs, and a Giswater DB connection:
+
+       NOTICE: In order to make easy your work, we recommend having installed the example project.
        By having it you can check any moment what you want in order to solve some doubts you may have
 
 
