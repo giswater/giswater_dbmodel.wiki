@@ -9,7 +9,7 @@ You must visit the [Download Section in Giswater official webpage](https://www.g
 
 Furthermore, on [Download and configuration section in the Giswater Gitbook](https://giswater.gitbook.io/giswater-manual/2.-installation-and-start-up#2.2-download-and-configuration-of-postgresql), you will find the **steps you must follow to install, configure PostgreSQL and create a Database Connection in Qgis**. Also, you can check out some [Quick Start Videos](https://www.youtube.com/playlist?list=PLQ-seRm9Djl4hxWuHidqYayHEk_wsKyko) on our youtube channel to better visualize the process. 
 
-
+## Creating Schema and project using Giswater plugin on Qgis:
 Hereafter you can find how to create an easy fast-start, considering you have all the programs, and an **adequate DB connection** (all required extensions for the plugin to work were added on the particular DB):
 
        NOTICE: In order to make easy your work, we recommend having installed the example project.
@@ -25,9 +25,17 @@ Hereafter you can find how to create an easy fast-start, considering you have al
 
         NOTE: Be careful with your password!
 
-   **3. Customize your own cat_feature elements, INSERTING or UPDATING or DELETING rows on `cat_feature` table: (*)**  
-        Current elements are created by default in function of choosen [LANG], but all of them have the column `active`in false.  
-        In order to activate them and start working with your project you can INSERT new ones or UPDATE existing ones.  
+## The following steps must be accomplished when starting an empty project:
+
+        CATALOGS LAYERS ---> MAPZONES LAYERS ---> NETWORK LAYERS (this procedure will automatically fill 
+        Hydraulics  EPA LAYERS) --> CATALOGS, Flwreg & Hydrology EPA Layers --->  Export2EPA ---> See 
+        simulation results
+This order is exactly the same of the Project's Table of Content (ToC) in QGIS canvas, as you can see on the image below:
+
+![TOC](https://github.com/Nicoleaaguiar/testing.nicole/blob/main/TOCGIWATER.png)   
+  **3. Customize your own cat_feature elements, INSERTING or UPDATING or DELETING rows on `cat_feature` table: (*)**  
+        Current elements are created by default upon the chosen [LANG], but all of them have the column `active`in false.  
+        In order to activate them and start working with your project, you can INSERT new ones or UPDATE existing ones.  
         In case of UPDATE, you need to activate the feature (active=true) and you may modify `id`, `shortcut_key`, `child_layer` and `descript`.  
         If you will not use some features you can `UPDATE cat_feature SET active = false WHERE notUsedFeatures`!!!
 
@@ -75,7 +83,7 @@ Hereafter you can find how to create an easy fast-start, considering you have al
           Check `v_edit_node` qgis layer simbology and scale visibility depending value.  
 
    **8. Insert your second node:**  
-         Repeat step-8.
+         Repeat step-7.
 
    **9. Insert your first arc:**  
          Click on **[ADD LINE BUTTON]** of giswater plugin and select one value defined on step-3.  
