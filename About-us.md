@@ -8,3 +8,5 @@ Since 2014 when GISWATER was born, it have been the first open source software s
 ## [What makes Giswater powerful managing EPANET & SWMM?](https://github.com/Giswater/giswater_dbmodel/wiki/hydraulic-capabilities)
 
 [Project & Community](https://github.com/Giswater/giswater_dbmodel/wiki/Project-&-Community)
+
+[Functionalities: Why use GISWATER?](https://github.com/Giswater/giswater_dbmodel/wiki/Funcionalities)
