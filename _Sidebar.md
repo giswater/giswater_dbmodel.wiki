@@ -6,6 +6,8 @@
 #### [Catalogs](https://github.com/Giswater/giswater_dbmodel/wiki/Catalogs)
 #### [Mapzones](https://github.com/Giswater/giswater_dbmodel/wiki/Mapzones)
 #### [Config](https://github.com/Giswater/giswater_dbmodel/wiki/Config)
+#### [Network: Inventory Tables and Feature class](https://github.com/Giswater/giswater_dbmodel/wiki/Network:-Inventory-Tables-and-Feature-class)
+#### [Dbmodel: filling tables and strategies](https://github.com/Giswater/giswater_dbmodel/wiki/Dbmodel:-filling-tables-and-strategies)
 #### [Epa](https://github.com/Giswater/giswater_dbmodel/wiki/Epa)
 ### [Development guide](https://github.com/Giswater/giswater_dbmodel/wiki/Development-guide)
 ### [Contributions](https://github.com/Giswater/giswater_dbmodel/wiki/Contributions)
