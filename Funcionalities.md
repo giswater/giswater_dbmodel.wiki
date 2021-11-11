@@ -51,11 +51,11 @@ Ws schema and Ud schema network tools are the same, just as showed below:
 
   * Ws schema:
  
-      Mincut/Mincut Manager/ Add Visit/Visit Manager/Date Selector
+       Mincut/Mincut Manager/ Add Visit/Visit Manager/Date Selector
 
   * Ud schema:
  
-      Flowtrace (upstream)/ Flowtrace Exit (downstream)/Profile tool/Add Visit/Visit Manager/Date Selector
+       Flowtrace (upstream)/ Flowtrace Exit (downstream)/Profile tool/Add Visit/Visit Manager/Date Selector
 
 **CAD tool bar:**
  
