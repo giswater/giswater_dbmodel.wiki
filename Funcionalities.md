@@ -49,17 +49,22 @@ Ws schema and Ud schema network tools are the same, just as showed below:
 
 **O&M tools:** Operational and maintenance tools differ upon it is a ws/ud schema. They are meant to keep a historical and geographic control of visits, as well as have the control of distinguished points of the network that can be affected or a related to some region of interest
 
-  * Ws schema:
- 
-       Mincut/Mincut Manager/ Add Visit/Visit Manager/Date Selector
+  * **Ws schema:**
 
-  * Ud schema:
- 
-       Flowtrace (upstream)/ Flowtrace Exit (downstream)/Profile tool/Add Visit/Visit Manager/Date Selector
+    Mincut/ Mincut Manager/ Add Visit/ Visit Manager/ Date Selector
+
+
+  * **Ud schema:**
+
+    Flowtrace (upstream)/ Flowtrace Exit (downstream)/ Profile tool/ Add Visit/ Visit Manager/ Date Selector
+
+       
 
 **CAD tool bar:**
  
     Create Circle/ Create Point 
+
+
 
 **Epa Tools:**
  
