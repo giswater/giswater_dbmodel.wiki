@@ -76,4 +76,4 @@ Ws schema and Ud schema network tools are the same, just as showed below:
 Ps: psector are planification sectors that represents areas with planned actions (state 2 = planned) would affect different elements represented in the QGIS map. Through then, it is possible to obtain the execution price of the entire work, as well as the detailed prices of each element.
 
 
-**More detailed information about Giswater features are described in** [5. Giswater Plugin](https://giswater.gitbook.io/giswater-manual/5.-giswater-plugin) **Gitbook Manual** Section
+**More detailed and UPDATED information about Giswater features are described in** [5. Giswater Plugin](https://giswater.gitbook.io/giswater-manual/5.-giswater-plugin) **Gitbook Manual** Section
