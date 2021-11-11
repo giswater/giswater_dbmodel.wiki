@@ -1,7 +1,11 @@
 ---
  ## Config capabilities
 
-To work with all capabilities of Giswater it is mandatory to know all about config specifications. Here you can find detailed information about all config issues:
+To work with all capabilities of Giswater it is mandatory to know all about config specifications. 
+
+An overall approach about config tool can be seen in [5.2.6.2 Config](https://giswater.gitbook.io/giswater-manual/5.-giswater-plugin#5.2.6.2-config) in Gitbook Manual.
+
+Hereafter, you can find detailed information about all config issues:
 
 **SYSTEM**
 * [System configuration](https://github.com/Giswater/giswater_dbmodel/wiki/config_param_system)
