@@ -1,12 +1,14 @@
+
 ---
 ## Setup guide
 
 In this section you will learn the basic concepts of giswater database model.
 
-* [Getting started](https://github.com/Giswater/giswater_dbmodel/wiki/Getting-started)
-* [Feature class](https://github.com/Giswater/giswater_dbmodel/wiki/Feature-class)
-* [Dbmodel: filling tables and strategies](https://github.com/Giswater/giswater_dbmodel/wiki/Dbmodel-main-issues)
-* [Mapzones approach](https://github.com/Giswater/giswater_dbmodel/wiki/Mapzones)
+* [Getting started](https://github.com/eGiswater/giswater_dbmodel/wiki/Getting-started)
+* [Steps to create your first project](https://github.com/Giswater/giswater_dbmodel/wiki/Steps-to-create-your-first-project)
 * [Catalogs strategy](https://github.com/Giswater/giswater_dbmodel/wiki/Catalogs)
+* [Mapzones approach](https://github.com/eGiswater/giswater_dbmodel/wiki/Mapzones)
+* [Network: Inventory Tables and Feature class](https://github.com/Giswater/giswater_dbmodel/wiki/Network:-Inventory-Tables-and-Feature-class)
+* [Dbmodel: filling tables and strategies](https://github.com/Giswater/giswater_dbmodel/wiki/Dbmodel-main-issues)
 * [Config environment](https://github.com/Giswater/giswater_dbmodel/wiki/Config)
 * [EPA backend options](https://github.com/Giswater/giswater_dbmodel/wiki/Epa)
