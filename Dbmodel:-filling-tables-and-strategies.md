@@ -1,6 +1,6 @@
-Giswater was designed with **Dual-face database model** which integrates data from inventory and data from hydraulic model, using two different sides for each asset element: the inventory side ([inventory tables](https://github.com/Giswater/giswater_dbmodel/wiki/inventory-tables)) and the EPA side ([epa tables](https://github.com/Giswater/giswater_dbmodel/wiki/epa-tables)), one as a mirror of the other, which provides full flexibility to hydraulic modeler to work with hydraulic capabilities without any impact on inventory data for each asset element.
+Giswater was designed with **Dual-face database model** which integrates data from inventory and data from hydraulic model, using two different sides for each asset element: the inventory side ([inventory tables](https://github.com/Giswater/giswater_dbmodel/wiki/inventory-tables)) and the EPA side ([epa tables](https://github.com/Giswater/giswater_dbmodel/wiki/epa-tables)), which provides full flexibility to hydraulic modeler to work with hydraulic capabilities without any impact on inventory data for each asset element.
 
-Moreover you can find there relations acting as a standard DB approach:
+Moreover, you can find their relations acting as a standard DB approach:
 * [Mapzones tables](https://github.com/Giswater/giswater_dbmodel/wiki/Mapzones-tables)
 * [Inventory tables](https://github.com/Giswater/giswater_dbmodel/wiki/Inventory-tables)
 * [Document tables](https://github.com/Giswater/giswater_dbmodel/wiki/Document-tables)
