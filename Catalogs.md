@@ -1,3 +1,5 @@
+Catalogs represent the types of nodes, links and other elements you have in your network, as well as contains information about their materials and geometries or other important characteristic of those elements. In an intuitive way, fill them from up to bottom. Feature catalogs must contain the information about which kind of elements you have in your network. Feature node catalogs, for example, will contain the information about different types of nodes that occur in the system. Material catalogs, besides having the type of material, when it comes to hydraulic modelling, must contain also the manning value for rugosity, “n”. Furthermore, you can check the mandatory information for each catalog: 
+
 ---
  ## Mandatory catalogs
 * [cat_feature](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature)
