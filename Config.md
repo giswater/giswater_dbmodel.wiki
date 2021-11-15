@@ -29,3 +29,8 @@ Hereafter, you can find detailed information about all config issues:
 **O&M MANAGEMENT**
 * [Visit class](https://github.com/Giswater/giswater_dbmodel/wiki/Visit-class)
 * [Visit parameter](https://github.com/Giswater/giswater_dbmodel/wiki/Visit-parameter)
+
+**CONFIG DUAL PROCESS**
+* [Config dual variables](https://github.com/Giswater/giswater_dbmodel/wiki/config-dual-variables)
+* [EPANET dual dbmodel](https://github.com/Giswater/giswater_dbmodel/wiki/EPANET-dual-dbmodel)
+* [SWMM dual dbmodel](https://github.com/Giswater/giswater_dbmodel/wiki/SWMM-dual-dbmodel)
