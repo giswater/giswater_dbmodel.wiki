@@ -1,4 +1,4 @@
-There are some usefull variables (dual variables) which may have dual value in function of the state-of-the-art of the project, in order to make easy the initial migration and after to make stable the production enviroment. Here you can take a look:
+There are some useful variables (dual variables) which may have dual value in function of the state-of-the-art of the project (INVENTORY SIDE & EPA SIDE). In order to make easy the initial migration and after to make stable the production environment, you could enable or disable some functions. Here you can take a look:
 
 ## WS & UD PROJECTS<br/>
 **edit_arc_searchnodes**:<br/>
