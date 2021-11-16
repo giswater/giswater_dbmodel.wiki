@@ -6,3 +6,6 @@ Overall information in Gitbook Manual Section:
 Other complementary instructions in Gitwiki:
 * [Basics](https://github.com/Giswater/giswater_dbmodel/wiki/epa_basics)
 * [Export methods](https://github.com/Giswater/giswater_dbmodel/wiki/epa_export_methods)
+
+Besides, the relationship established between ws layers are complex and can be checked in this [table](https://github.com/Giswater/docs/blob/master/github/pdf/go2epa_methods.pdf)
+
