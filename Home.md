@@ -13,7 +13,8 @@ Enjoy it!
 
 ---
 Here you can check [Version compatibility](https://github.com/Giswater/giswater_dbmodel/wiki/version-compatibility) with **QGIS** and **PostgreSQL**.<br>
-Also, you can visit our [forum](https://www.giswater.org/foro/) in giswater.org. 
+Also, you can visit our [website](https://www.giswater.org/downloads/?lang=en) for downloading the compatible version, our [GitBook Manual](https://giswater.gitbook.io/giswater-manual/) and our [forum](https://www.giswater.org/foro/) in giswater.org. 
+
 If it doesn't help you, you can contact us through the email info@giswater.org. 
 
 Maybe your question have been asked before [FAQ's](https://github.com/Giswater/giswater_dbmodel/wiki/FAQs)
