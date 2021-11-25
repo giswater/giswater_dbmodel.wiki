@@ -2,10 +2,10 @@ The import inp file is on dev mode. As result in case of it crashes you can foll
 
 There are two ways to manage it.
 
-### Fix data source<br/>
+### 1.Fix data source:<br/>
 please check the diferences againts the sections [PUMPS] of your inp file and sections [PUMPS] from example inp file `plugins\giswater\resources\example\inp\swmm\swmm.inp` . Try to rewrite your [PUMPS] section according the section from example inp file wich it works!!!
 
-### Fix code<br/>
+### 2.Fix code:<br/>
 1. Set the variable import_inp_debug_mode on true (init.conf) and re-start QGIS
 2. Work with inp file as usual
 3. When process have been finished data from inp file will be stored on temp_csv table, ready to move from this table to target tables.
