@@ -16,5 +16,5 @@ UD PROJECTS: `SELECT SCHEMA_NAME.gw_fct_import_swmm_inp($${"data":{"parameters":
 
 WS PROJECTS: `SELECT SCHEMA_NAME.gw_fct_import_epanet_inp($${}}}$$)`
 
-On PostgreSQL you will receive information about what data it crashes. Trace and fix it. Maybe some `INSERT` need to be modified or some `IF` need to be created. WWe will glad to provide assistance to fix this issue. 
+On PostgreSQL you will receive information about what data it crashes. Trace and fix it. Maybe some `INSERT` need to be modified or some `IF` need to be created. We will glad to provide assistance to fix this issue. 
 Please contact with info@giswater.org. 
