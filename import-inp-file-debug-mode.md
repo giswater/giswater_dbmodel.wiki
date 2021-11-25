@@ -3,7 +3,8 @@ The import inp file is on dev mode.
 As result, if it crashes there are two ways to manage it:
 
 ### 1.Fix data source:<br/>
-Please, check the diferences againts the section which crashes according the error [PUMPS/CONDUITS/JUNCTIONS...] of your inp file againts same section [PUMPS/CONDUITS/JUNCTIONS...] from the example inp file `plugins\giswater\resources\example\inp\swmm\swmm.inp`. Try to rewrite your inp file crashed section [PUMPS/CONDUITS/JUNCTIONS...] according the section defined on the example inp file wich it works!!!
+1. Check diferences between section which crashes according the error [PUMPS/CONDUITS/JUNCTIONS...] of your inp file and same section [PUMPS/CONDUITS/JUNCTIONS...] from the example inp file `plugins\giswater\resources\example\inp\swmm\swmm.inp`.<br/>
+2. Try to rewrite your inp file crashed section [PUMPS/CONDUITS/JUNCTIONS...] according the section defined on the example inp file wich it works!!!<br/>
 
 ### 2.Fix code:<br/>
 1. Set the variable import_inp_debug_mode on true (init.conf) and re-start QGIS
