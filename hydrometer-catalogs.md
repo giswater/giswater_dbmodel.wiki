@@ -10,7 +10,7 @@ Definition of different tipes of hydrometers.
 Definition of different catalogs of hydrometers.
 | Column name | Data type | Description |Example|
 |:---:|:---:|:---:|:---:|
-| id| integer| Id | `1` |
+| id| character varying(16) | Id | `1` |
 | code| character varying (16) |  Internal code of a catalog| `DN30` |
 | hydro_type| character varying (100) | Type of the hydrometer|  `mechanic` |
 | madeby| character varying (100) |Brand|  |
