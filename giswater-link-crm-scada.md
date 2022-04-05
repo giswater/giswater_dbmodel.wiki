@@ -24,9 +24,10 @@ Giswater is capable of generate water balances joining information from CRM valu
 The mapzones analysis algorithm is enable to relate hydrometers & connecs with dma. To do this you need to configure and trigger it:
 
 
-image[https://github.com/Giswater/docs/blob/master/github/img/wbalance_link_dma_connec.png]
+[image](https://github.com/Giswater/docs/blob/master/github/img/wbalance_link_dma_connec.png)
 
-
+## Creating Schema and project using Giswater plugin on Qgis:
+Hereafter you can find how to create an easy fast-start, considering you have all the programs, and an **adequate DB connection** (all required extensions for the plugin to work were added on the particular DB):
 
 Values from SCADA can be stored on
 ext_rtc_hydrometer_state
