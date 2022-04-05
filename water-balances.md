@@ -2,7 +2,7 @@ Giswater is capable of generate water balances joining information from CRM valu
 
 1) Information of water volume of customers need to be stored on `crm_hydrometer_x_data` table
 2) Information for SCADA need to be stored on `rtc_scada_x_dma` table
-3) Information for SCADA values can be get by using some customized table like `rtc_scada_value_flow` and `rtc_scada_value_press`
+3) Information for flow SCADA values can be get by using some customized table like `rtc_scada_value_flow`
 
 The mapzones analysis algorithm is enable to relate hydrometers & connecs and also nodes with dma. By this the whole features will be related to their DMA. To do this you need to configure and trigger it:
 
