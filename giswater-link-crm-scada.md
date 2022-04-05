@@ -4,9 +4,9 @@ Giswater arquitecture is enabled to work with CRM and SCADA values. On database 
 
 Link GIS with CRM enables to:
 
-- To show customer information using GIS dialogs
-- To generate water balances to identify losses
-- To create EPANET files for network modelling usign real data of billed water volume for an specific period
+[- To show customer information using GIS dialogs](https://github.com/Giswater/giswater_dbmodel/wiki/crminfo-gis-dialogs)
+[- To generate water balances to identify losses](https://github.com/Giswater/giswater_dbmodel/wiki/water-balances)
+[- To create EPANET files using real data from specific period](https://github.com/Giswater/giswater_dbmodel/wiki/epanet-crm-period)
 
 **SHOW CUSTOMER INFORMATION USING GIS DIALOGS**
 To show customer informaton using GIS dialogs there two approach
