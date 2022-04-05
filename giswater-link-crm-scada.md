@@ -8,7 +8,7 @@ Link GIS with CRM enables to:
 - To generate water balances to identify losses
 - To create EPANET files for network modelling usign real data of billed water volume for an specific period
 
-*SHOW CUSTOMER INFORMATION USING GIS DIALOGS*
+**SHOW CUSTOMER INFORMATION USING GIS DIALOGS**
 To show customer informaton using GIS dialogs there two approach
 
 1) Customers data is not stored on GIS. Only a link between GIS-CRM and some id is stored on GIS for each customer.  To work with the CRM software needs to publish an specific URL for each customer. GIS only have informatión of the URL. By clicking on link the html page for specific user is shown.
@@ -18,16 +18,13 @@ To show customer informaton using GIS dialogs there two approach
 After that, on hydrometer tab for connec dialog you can show this info (including the button to link to the CRM software).
 
 
-*GENERATE WATER BALANCES TO IDENTIFY LOSSES
+**GENERATE WATER BALANCES TO IDENTIFY LOSSES**
+Giswater is capable of generate water balances joining information from CRM values and SCADA values. The main issues to known are:
+
+The mapzones analysis algorithm is enable to relate hydrometers & connecs with dma. To do this you need to configure and trigger it:
 
 
-
-
-
-
-S
-
-
+image[https://github.com/Giswater/docs/blob/master/github/img/wbalance_link_dma_connec.png]
 
 
 
