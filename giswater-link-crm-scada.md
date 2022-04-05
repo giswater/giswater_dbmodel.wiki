@@ -8,26 +8,10 @@ Link GIS with CRM enables to:
 [- To generate water balances to identify losses](https://github.com/Giswater/giswater_dbmodel/wiki/water-balances)<br/>
 [- To create EPANET files using real data from specific period](https://github.com/Giswater/giswater_dbmodel/wiki/epanet-crm-period)<br/>
 
-
-**GENERATE WATER BALANCES TO IDENTIFY LOSSES**
-Giswater is capable of generate water balances joining information from CRM values and SCADA values. The main issues to known are:
-
-The mapzones analysis algorithm is enable to relate hydrometers & connecs with dma. To do this you need to configure and trigger it:
-
-
-![image](https://github.com/Giswater/docs/blob/master/github/img/wbalance_link_dma_connec.png)
-
-## Creating Schema and project using Giswater plugin on Qgis:
-Hereafter you can find how to create an easy fast-start, considering you have all the programs, and an **adequate DB connection** (all required extensions for the plugin to work were added on the particular DB):
-
-Values from SCADA can be stored on
-ext_rtc_hydrometer_state
-
 2- DATABASE TABLES
 
 Values from CRM can be stored pn
 ext_rtc_hydrometer
 ext_rtc_hydrometer_x_data
-
 
 3- QGIS FEATURES
