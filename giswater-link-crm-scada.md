@@ -1,0 +1,44 @@
+In order to connect Giswater with CRM and SCADA values there are some tips you need to know:
+
+Giswater arquitecture is enabled to work with CRM and SCADA values. On database there some tables and views to work with:
+
+Link GIS with CRM enables to:
+
+- To show customer information using GIS dialogs
+- To generate water balances to identify losses
+- To create EPANET files for network modelling usign real data of billed water volume for an specific period
+
+*SHOW CUSTOMER INFORMATION USING GIS DIALOGS*
+To show customer informaton using GIS dialogs there two approach
+
+1) Customers data is not stored on GIS. Only a link between GIS-CRM and some id is stored on GIS for each customer.  To work with the CRM software needs to publish an specific URL for each customer. GIS only have informatión of the URL. By clicking on link the html page for specific user is shown.
+
+2) Customer data is stored on GIS. In this case some data from CRM software could be stored on `ext_rtc_hydrometer` table. Some transfer process need to be triggered to update this table every day from CRM to GIS. 
+
+After that, on hydrometer tab for connec dialog you can show this info (including the button to link to the CRM software).
+
+
+*GENERATE WATER BALANCES TO IDENTIFY LOSSES
+
+
+
+
+
+
+S
+
+
+
+
+
+Values from SCADA can be stored on
+ext_rtc_hydrometer_state
+
+2- DATABASE TABLES
+
+Values from CRM can be stored pn
+ext_rtc_hydrometer
+ext_rtc_hydrometer_x_data
+
+
+3- QGIS FEATURES
