@@ -2,7 +2,7 @@ In order to connect Giswater with CRM and SCADA values there are some tips you n
 
 Giswater arquitecture is enabled to work with CRM and SCADA values. On database there some tables and views to work with:
 
-Link GIS with CRM enables to:
+Link GIS with CRM and SCADA enables to:
 
 [- To show customer information using GIS dialogs](https://github.com/Giswater/giswater_dbmodel/wiki/crm-info-gis-dialogs)<br/>
 [- To generate water balances to identify losses](https://github.com/Giswater/giswater_dbmodel/wiki/water-balances)<br/>
