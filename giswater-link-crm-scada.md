@@ -7,4 +7,3 @@ Link GIS with CRM and SCADA enables to:
 [- To show customer information using GIS dialogs](https://github.com/Giswater/giswater_dbmodel/wiki/crm-info-gis-dialogs)<br/>
 [- To generate water balances to identify losses](https://github.com/Giswater/giswater_dbmodel/wiki/water-balances)<br/>
 [- To create EPANET files using real data from specific CRM period](https://github.com/Giswater/giswater_dbmodel/wiki/epanet-crm-period)<br/>
-[- To calibrate EPANET files using real data from specific SCADA values](https://github.com/Giswater/giswater_dbmodel/wiki/epanet-scada-values)<br/>
