@@ -23,6 +23,9 @@
 
 [What is the sintaxis for tables inp_controls, inp_rules?](https://github.com/Giswater/giswater_dbmodel/wiki/what-are-the-specifications-for-tables-inp_controls-and-inp_rules)
 
+[How does Giswater works linked with CRM & SCADA?](https://github.com/Giswater/giswater_dbmodel/wiki/giswater-link-crm-scada)
+
+
 ### UD Projects</br>
 
 [How to fill LID controls catalog?](https://github.com/Giswater/giswater_dbmodel/wiki/how-to-fill-lid-controls-catalog)
