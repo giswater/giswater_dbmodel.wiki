@@ -6,4 +6,4 @@ To show customer informaton using GIS dialogs there two approach
 
 After that, on hydrometer tab for connec dialog you can show this info (including the button to link to the CRM software).
 
-[info]
+![info](https://github.com/Giswater/docs/blob/master/github/img/connec_hydrometer.png)
