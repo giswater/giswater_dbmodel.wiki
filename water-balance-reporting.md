@@ -1,5 +1,3 @@
-## Water balance reporting
-
 By using the toolbox reporting tool, you can create as many reports as you want like.<br>
 
 Input water, Water Losses or Non Revenue water for specified exploitation, dma and period.
