@@ -25,6 +25,8 @@
 
 [How does Giswater works linked with CRM & SCADA?](https://github.com/Giswater/giswater_dbmodel/wiki/giswater-link-crm-scada)
 
+[How does Giswater works with Water balances (IWA standards)?](https://github.com/Giswater/giswater_dbmodel/wiki/water-balances)
+
 
 ### UD Projects</br>
 
