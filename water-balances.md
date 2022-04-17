@@ -7,9 +7,6 @@ Once we have customers and his data related to the network, it is time to integr
 
 Finally, when we have CRM data and SCADA data with synchronized period values, it is time to calculate the IWA indicators. To do this Giswater has several algorithms and capabilities that make it possible according to IWA standards.
 
-[How does Giswater works with Water balances (IWA standards)?](https://github.com/Giswater/giswater_dbmodel/wiki/water-balances)
-
-
 - The [Processes][Master] toolbox [**Mapzone analysis**](https://github.com/Giswater/giswater_dbmodel/wiki/grafanalytics-mapzones) process we can create DMA and link it with nodes, arcs and connections by setting the `dma_id` column. In addition, the algorithm defines the direction of flow for network water meters using the `om_waterbalance_dma_graf` table.
 
 - The [Processes][Master] toolbox [**Water balance by Exploitation, Dma and period**](https://github.com/Giswater/giswater_dbmodel/wiki/water-balance-calculation) fills on the `om_waterbalances` table values from CRMA and SCADA values ​​for each DMA and Period.
