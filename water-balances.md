@@ -1,11 +1,14 @@
-Giswater is capable of generate water balances joining information from CRM values and SCADA values. The main issues to known are:
+Giswater is capable of generating water balances according to IWA standards by joining information from CRM values ​​and SCADA values ​​using GIS topology.
 
-1) Information of water volume of customers need to be stored on `crm_hydrometer_x_data` table
-2) Information for SCADA need to be stored on `rtc_scada_x_dma` table
-3) Information for flow SCADA values can be get by using some customized table like `rtc_scada_value_flow`
+To work with CRM data, the `rtc_hydrometer` and `ext_rtc_hydrometer_x_data` tables must be populated. On the `rtc_hydrometer` table by using `customer_code`, this data can be linked to `connecs`, which are the objects in Giswater that the customers belong to. To relate tha connecs to the water network, Giswater uses links that connect connec to nodes and arcs with many possibilities.
+Finally, by using the `ext_rtc_hydrometer_x_data` with `cat_period_id` column, you can fill in the volume of water billed for each period and customer.
 
-The mapzones analysis algorithm is enable to relate hydrometers & connecs and also nodes with dma. By this the whole features will be related to their DMA. To do this you need to configure and trigger it:
+Once we have customers and his data related to the network, it is time to integrate the SCADA values. To work with it, we need to populate the `ext_rtc_scada_x_data` table using the same `cat_period_id` that we worked before with in `ext_rtc_hydrometer_x_data`. This is the most important question because the water balance will be calculated using a specific period. This data need to be syncronized.
 
-![image](https://github.com/Giswater/docs/blob/master/github/img/wbalance_link_dma_connec.png)
+Finally, when we have CRM data and SCADA data with synchronized period values, it is time to calculate the IWA indicators. To do this Giswater has several algorithms and capabilities that make it possible according to IWA standards.
 
-After that, to work with water balances it is simple by executing the sumatory query from customized table `rtc_scada_value_flow` by comparing aggregate values with crm_hydrometer_x_data aggregate values also!
+- The [Processes][Master] toolbox **map zone analysis** process we can create DMA and link it with nodes, arcs and connections by setting the `dma_id` column. In addition, the algorithm defines the direction of flow for network water meters using the `om_waterbalance_dma_graf` table.
+
+- The [Processes][Maestro] toolbox **Water balance by farm and period** process the `om_waterbalances` table will be filled with CRM values ​​(` and SCADA values ​​for each DMA.
+
+- The toolbox [Reports][Om] **Inlet Water by Exploitation, Dma and Period**, **Losses by Exploitation, Dma and Period** and **NRW by Exploitation, Dma and Period** are ready to create reports you need.
