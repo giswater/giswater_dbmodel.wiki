@@ -34,6 +34,6 @@
 
 [How to fill LID controls catalog?](https://github.com/Giswater/giswater_dbmodel/wiki/how-to-fill-lid-controls-catalog)
 
-[How to manage elev, ymax, r1, z1, y1, r2, z2, y2, elev1, elev2......among others?](https://github.com/Giswater/giswater_dbmodel/wiki/how-to-manage-elevation-values)
+[How to manage elev, ymax, r1, z1, y1, r2, z2, y2, elev1, elev2 among others?](https://github.com/Giswater/giswater_dbmodel/wiki/how-to-manage-elevation-values)
 
 [How does the slope direction for UD arcs work?](https://github.com/Giswater/giswater_dbmodel/wiki/edit-slope-direction)
