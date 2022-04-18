@@ -36,7 +36,6 @@ Another option is start with Giswater loading inp file. Although this is a beta 
 ### Useful tips:
 * With mapzones and catalogs well-defined (at least the mandatory ones) you can insert your first two nodes. After that arc can be inserted too.
 A little bit about [config](https://github.com/Giswater/giswater_dbmodel/wiki/Config) options
-* Take a look on [How it works](https://github.com/Giswater/giswater_dbmodel/wiki/How-it-works) chapter to go further
 
 ### FAQ's:
 Maybe your question have been asked before [FAQ's](https://github.com/Giswater/giswater_dbmodel/wiki/FAQs)
