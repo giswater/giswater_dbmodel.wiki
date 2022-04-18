@@ -14,10 +14,8 @@
 
 [How I can connect prices with features to enable automatic cost for infrastructure?](https://github.com/Giswater/giswater_dbmodel/wiki/Connect-prices-with-features-for-automatic-cost)
 
-
-### Project updates</br>
-
 [What happens with my WS-QGIS project layers wich have been removed upgrading from 3.4 to 3.5?](https://github.com/Giswater/giswater_dbmodel/wiki/Missed-WS-Qgislayers-on-upgrade-to-35)</br>
+
 
 ### WS Projects</br>
 
