@@ -1,8 +1,8 @@
 ### Owerview</br>
 
-[How does the state topocontrol work?](https://github.com/Giswater/giswater_dbmodel/wiki/state-topocontrol)
+[How does Giswater work with the state topocontrol capability?](https://github.com/Giswater/giswater_dbmodel/wiki/state-topocontrol)
 
-[How I can update my  project schema?](https://github.com/Giswater/giswater_dbmodel/wiki/Update-project-schema)
+[How I can update my project schema?](https://github.com/Giswater/giswater_dbmodel/wiki/Update-project-schema)
 
 [Is there any information about main issues of database model?](https://github.com/Giswater/giswater_dbmodel/wiki/Dbmodel-main-issues)
 
@@ -25,9 +25,9 @@
 
 [What is the sintaxis for tables inp_controls, inp_rules?](https://github.com/Giswater/giswater_dbmodel/wiki/what-are-the-specifications-for-tables-inp_controls-and-inp_rules)
 
-[How does Giswater works linked with CRM & SCADA?](https://github.com/Giswater/giswater_dbmodel/wiki/giswater-link-crm-scada)
+[How does Giswater work linked with CRM & SCADA?](https://github.com/Giswater/giswater_dbmodel/wiki/giswater-link-crm-scada)
 
-[How does Giswater works with Water balances (IWA standards)?](https://github.com/Giswater/giswater_dbmodel/wiki/water-balances)
+[How does Giswater work with Water balances (IWA standards)?](https://github.com/Giswater/giswater_dbmodel/wiki/water-balances)
 
 
 ### UD Projects</br>
@@ -36,4 +36,4 @@
 
 [How to manage elev, ymax, r1, z1, y1, r2, z2, y2, elev1, elev2 among others?](https://github.com/Giswater/giswater_dbmodel/wiki/how-to-manage-elevation-values)
 
-[How does the slope direction for UD arcs work?](https://github.com/Giswater/giswater_dbmodel/wiki/edit-slope-direction)
+[How does Giswater ud projects work with the slope direction for arcs?](https://github.com/Giswater/giswater_dbmodel/wiki/edit-slope-direction)
