@@ -1,5 +1,7 @@
 ### Owerview</br>
 
+[How does the state topocontrol work](https://github.com/Giswater/giswater_dbmodel/wiki/state-topocontrol) of Giswater?
+
 [How I can update my  project schema?](https://github.com/Giswater/giswater_dbmodel/wiki/Update-project-schema)
 
 [Is there any information about main issues of database model?](https://github.com/Giswater/giswater_dbmodel/wiki/Dbmodel-main-issues)
@@ -33,3 +35,5 @@
 [How to fill LID controls catalog?](https://github.com/Giswater/giswater_dbmodel/wiki/how-to-fill-lid-controls-catalog)
 
 [How to manage elev, ymax, r1, z1, y1, r2, z2, y2, elev1, elev2......among others?](https://github.com/Giswater/giswater_dbmodel/wiki/how-to-manage-elevation-values)
+
+[How does the edition of the slope direction work?](https://github.com/Giswater/giswater_dbmodel/wiki/edit-slope-direction) for arcs on ud projects?
