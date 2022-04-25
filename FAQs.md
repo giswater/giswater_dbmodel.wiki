@@ -19,7 +19,7 @@
 
 ### WS Projects</br>
 
-[What is the meaning of functional mapzones?](https://github.com/Giswater/giswater_dbmodel/wiki/Qgis-backend-built-forms)
+[What is the meaning of functional mapzones?](https://github.com/Giswater/giswater_dbmodel/wiki/Functional-mapzones) 
 
 [What is the sintaxis for tables inp_controls, inp_rules?](https://github.com/Giswater/giswater_dbmodel/wiki/what-are-the-specifications-for-tables-inp_controls-and-inp_rules)
 
