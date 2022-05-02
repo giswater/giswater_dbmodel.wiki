@@ -11,4 +11,4 @@ Finally, when we have CRM data and SCADA data with synchronized period values, i
 
 - The [Processes][Master] toolbox [**Water balance by Exploitation, Dma and period**](https://github.com/Giswater/giswater_dbmodel/wiki/water-balance-calculation) fills on the `om_waterbalances` table values from CRMA and SCADA values ​​for each DMA and Period.
 
-- The [Reports][Om] toolbox [**Inlet Water**, **Water Losses** and **NRW**](https://github.com/Giswater/giswater_dbmodel/wiki/water-balance-reporting) are ready to fit your needs of reporting in terms of water balances.
+- The [Reports][Om] toolbox [**Input Water**, **Water Losses** and **NRW**](https://github.com/Giswater/giswater_dbmodel/wiki/water-balance-reporting) are ready to fit your needs of reporting in terms of water balances.
