@@ -1,1 +1,2 @@
-The Curve Editor dialog is invoked whenever a new Curve object is created or an existing Curve object is selected for editing. The Editor adapts itself to the category of curve being edited (Storage, Shape, Tidal, Diversion, Pump, Rating, Control or Weir).
+The Curve Editor dialog is invoked whenever a new Curve object is created or an existing Curve object is selected for editing.<br/>
+The Editor adapts itself to the category of curve being edited (Storage, Shape, Tidal, Diversion, Pump, Rating, Control or Weir).
