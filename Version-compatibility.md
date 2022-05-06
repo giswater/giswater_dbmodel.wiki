@@ -4,10 +4,10 @@ Here you can find the version compatibility table of Giswater working with QGIS 
 <thead>
 <tr>
 <td></td>
-<td colspan="3" align ="center">**QGIS**</td>
-<td colspan="3" align ="center">**POSTGRES**</td>
-<td colspan="3" align ="center">**EPANET**</td>
-<td colspan="3" align ="center">**SWMM**</td>
+<td colspan="3" align ="center">QGIS</td>
+<td colspan="3" align ="center">POSTGRES</td>
+<td colspan="3" align ="center">EPANET</td>
+<td colspan="3" align ="center">SWMM</td>
 </tr>
 </thead>
 <tbody>
