@@ -20,7 +20,7 @@ FALSE on initial load. TRUE on production environment.<br/>
 FALSE on initial load. TRUE on production environment to store all changes of network.<br/>
 **edit_feature_auto_builtdate**<br/>
 FALSE on initial load. TRUE on production environment to set builtdate to now() while inserting new data.<br/>
-**edit_connect_autoupdate_fluid **<br/>
+**edit_connect_autoupdate_fluid**<br/>
 FALSE on initial load in order to import data es they were in a data source. TRUE on production environment to set fluid type the same as the one assigned to arc to which connec or gully connects.<br/>
 
 ## WS PROJECTS<br/>
