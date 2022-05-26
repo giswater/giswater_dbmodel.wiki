@@ -11,7 +11,7 @@ In this page you can find the common PLpgSQL function parameters (client, from, 
 **"form":{**<br/>
 "formName":"upsert_catalog_arc", `->> Name of the form`<br/>
 "tabName":"data", `->> Name of the tab`<br/>
-"editable":"TRUE"}, `->> Force editability of form`<br/>
+"editable":"TRUE", `->> Force editability of form`<br/>
 "formTabs":{"active":true, "fields":{} `->> Tabs of form`<br/>
 **}**
 
