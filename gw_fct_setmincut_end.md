@@ -4,9 +4,11 @@ End current mincut and return dialog and values
 ## Input example
 ```TSQL
 SELECT gw_fct_setmincut_end($${
-"client":{"device":4, "infoType":1, "lang":"ES", "user_name":"test"}, "form":{}, 
+"client":{"device":4, "infoType":1, "lang":"ES"}, "form":{}, 
 "feature":{}, 
-"data":{"mincut_data":{}, "device":3, "lang":"es"}}$$);	
+"data":{"mincut_id":78, "insert_data":{"mincut_state":"1","mincut_type":"Real","anl_cause":"1","assigned_to":"abofill","anl_descript":"test2","anl_tstamp":"2022-05-13 10:32:45",
+"forecast_start":null,"forecast_end":null,"muni_id":"Sant Boi del Llobregat","postcode":"08830","streetaxis_id":"1-11000C","exec_start":"2022-05-13 10:45:42",
+"exec_user":"test","exec_appropiate":"false","exec_end":null}, "element_type":"arc", "id":"2095", "device":3}}$$);
 ```
 **Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-input-parameters)
 
