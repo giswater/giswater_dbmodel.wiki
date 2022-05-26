@@ -4,4 +4,4 @@ in order to develop your own applications, in this chapter we show you how:
 
 [Use existing PL/PSQL function](https://github.com/Giswater/giswater_dbmodel/wiki/Use-existing-PLpgSQL-function)
 
-[PLpgSQL function parameters](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-parameters)
+[PLpgSQL function input parameters](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-input-parameters)
