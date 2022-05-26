@@ -18,7 +18,7 @@ In this page you can find the common PLpgSQL function parameters (client, fom, f
 **"feature":{**<br/>
 "featureType":"arc", "feature_type: "ARC",  "type":"ARC", `->> Feature type. Need to be harmonized`<br/>
 "tableName":"ve_arc_pipe", `->> Name of the table related to feature`<br/>
-"idName":"arc_id", `->> Name of the column wich acts as primary key`<br/>
+"idName":"arc_id", `->> Name of the column wich acts as primary key on related table`<br/>
 "id":"2001", `->> Id of element`<br/>
 "catFeature":"PUMP" `->> Catalog of element`<br/>
 **}**
