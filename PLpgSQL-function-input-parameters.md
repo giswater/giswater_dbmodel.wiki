@@ -1,4 +1,4 @@
-In this page you can find the common PLpgSQL function parameters (client, fom, feature):
+In this page you can find the common PLpgSQL function parameters (client, from, feature):
 
 
 **"client":{**<br/>
