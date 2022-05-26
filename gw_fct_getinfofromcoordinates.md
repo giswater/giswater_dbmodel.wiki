@@ -9,6 +9,9 @@ SELECT gw_fct_getinfofromcoordinates($${
 "data":{"activeLayer":"v_edit_node", "visibleLayer":["v_edit_node","ve_arc"],
 "toolBar":"epa", "coordinates":{"epsg":25831, "xcoord":419386.5, "ycoord":4576396.2, "zoomRatio":1000}}}$$)
 ```
+[Common PLpgSQL function parameters (client, fom, feature)](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-parameters)
+
+
 
 ## Output example
 ```yaml
