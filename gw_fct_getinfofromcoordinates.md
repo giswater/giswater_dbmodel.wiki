@@ -9,9 +9,14 @@ SELECT gw_fct_getinfofromcoordinates($${
 "data":{"activeLayer":"v_edit_node", "visibleLayer":["v_edit_node","ve_arc"], 
 "coordinates":{"epsg":25831, "xcoord":419386.5, "ycoord":4576396.2, "zoomRatio":1000}}}$$)
 ```
-**Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-parameters)
+**Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-input-parameters)
 
 **Specific input parameters:** (`data`)<br/> 
+We always work with names as much autodocumented as possible. If you feel some parameter need to be explained, please request it to info@giswater.org.
+
+**Common output parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-input-parameters)
+
+**Specific output parameters:** (`data`)<br/> 
 We always work with names as much autodocumented as possible. If you feel some parameter need to be explained, please request it to info@giswater.org.
 
 
@@ -21,7 +26,7 @@ We always work with names as much autodocumented as possible. If you feel some p
 {
   "status": "Accepted",
   "message": {},
-  "apiVersion": {
+  "version": {
     "value": "3.5.003"
   },
   "body": {
