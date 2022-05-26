@@ -14,9 +14,9 @@ SELECT gw_fct_getinfofromcoordinates($${
 **Specific input parameters:** (`data`)<br/> 
 We always work with names as much autodocumented as possible. If you feel some else please request it to info@giswater.org.
 
-**Common output parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-output-parameters)
+**Common output parameters:**[ (`status`, `message`, `version`)](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-output-parameters)
 
-**Specific output parameters:** (`data`)<br/> 
+**Specific output parameters:** (`body`)<br/> 
 We always work with names as much autodocumented as possible. If you feel some else please request it to info@giswater.org.
 
 
