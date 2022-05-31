@@ -6,6 +6,7 @@ In this page you can find the common PLpgSQL function parameters (client, from, 
 "infoType":1,  `->> Info type: 1-full, 2-reduced`<br/>
 "lang":"es_ES", `->> Language of client`<br/>
 "epsg":25831}, `->> Srid of map`<br/>
+"cur_user":"test_user"}, `->> Name of current user`<br/>
 **}**
 
 **"form":{**<br/>
