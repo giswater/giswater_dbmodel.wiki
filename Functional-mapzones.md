@@ -6,7 +6,7 @@ The elements of drinking water network establish hierarchy and also work between
 * **Queue tanks**. Establishes a secondary supply level for a sector of customers and modifies the residence time of the network water.
 * **Supply and queue tanks**. Queue tanks, establishes primary and secondary supply level at the same time for two or more customer sectors and modifies the residence time of water in the network.
 * **Flow meters** and **network meters**. Determines the differential flow in the first case and integral flow in the second case, by a specific synchrony.
-* **Pressure reduce valve**. Modifies the pressure and supply level downwards. It is generally associated with customer sectors but not exclusively.
+* **Pressure reducing, sustaining and breaker valves**. Modifies the pressure and supply level downwards. It is generally associated with customer sectors but not exclusively.
 * **Pressure group**. Modifies upwards the pressure and supply level to a sector of clients. It has a small storage (pilot whale) that usually should not be considered, since the storage time is usually lower than the measurement frequency of the flow meters.
 * **Pump station**. Water transfer between two storage points with increase of elevation.
 * **Quality elements**. Quality variation of network, like chlorinator.
