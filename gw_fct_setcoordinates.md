@@ -4,7 +4,7 @@ Update coordinates point for existing mincut
 ## Input example
 ```TSQL
 SELECT gw_fct_setcoordinates($${
-"client":{"device":4, "infoType":1, "lang":"ES"}, "form":{}, 
+"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"}, "form":{}, 
 "feature":{}, 
 "data":{"x":"419528.73597232", "y":"4576490.8982585", "epsg":"25831", "device":3, "zoom_ratio":"0.14912394710811", "id":"78", "form_id":"F41"}}$$);
 ```
