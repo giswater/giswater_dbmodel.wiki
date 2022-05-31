@@ -5,7 +5,7 @@ Function that returns the visit form for the selected visit class, related to th
 ## Input example
 ```TSQL
 SELECT gw_fct_getvisit($${
-"client":{"device":3,"infoType":0,"lang":"en"},
+"client":{"device":3,"infoType":0,"lang":"EN", "cur_user":"test_user"},
 "form":{},
 "data":{"relatedFeature":{"type":"arc", "id":"50109", "tableName":"v_edit_arc"},
 "fields":{},"pageInfo":null}}$$)  
