@@ -3,7 +3,7 @@
 Get dialog and list of all mincuts on network
 ## Input example
 ```TSQL
-SELECT gw_fct_setvisitmanager($${"client":{"device":3, "infoType":100, "lang":"ES"}, 
+SELECT gw_fct_setvisitmanager($${"client":{"device":3, "infoType":100, "lang":"ES", "cur_user":"test_user"}, 
 "feature":{"featureType":"visit", "tableName":"ve_visit_user_manager", "idName":"id"}, 
 "data":{"fields":{"user_id":"geoadmin", "team_id":"4", "lot_id":"1"},
 "deviceTrace":{"xcoord":8597877, "ycoord":5346534, "compass":123}}}$$)
