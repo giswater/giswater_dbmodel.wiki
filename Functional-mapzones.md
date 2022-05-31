@@ -7,10 +7,12 @@ The elements of drinking water network establish hierarchy and also work between
 * **Supply and queue tanks**. Queue tanks, establishes primary and secondary supply level at the same time for two or more customer sectors and modifies the residence time of water in the network.
 * **Flow meters** and **network meters**. Determines the differential flow in the first case and integral flow in the second case, by a specific synchrony.
 * **Pressure reducing, sustaining and breaker valves**. Modifies the pressure and supply level downwards. It is generally associated with customer sectors but not exclusively.
-* **Pressure group**. Modifies upwards the pressure and supply level to a sector of clients. It has a small storage (pilot whale) that usually should not be considered, since the storage time is usually lower than the measurement frequency of the flow meters.
-* **Pump station**. Water transfer between two storage points with increase of elevation.
-* **Quality elements**. Quality variation of network, like chlorinator.
-* **Unique clients**. Customers with a very high or unique consumption in their behavior. They should
+* **Head pump**. Modifies upwards the pressure and supply level to a sector of clients. It has a small storage (pilot whale) that usually should not be considered, since the storage time is usually lower than the measurement frequency of the flow meters.
+* **Pumping station**. Water transfer between two storage points with increase of elevation.
+* **Quality measurement elements**. Quality measurement elements like chlormeter.
+* **Quality regulator**. Quality regulator like chlorinator.
+* **Shut-off valves**. Is an actuated valve designed to stop the flow upon the detection of a dangerous event or some other operation. This provides protection against possible harm to people, equipment or the environment.
+* **Unique customers**. Customers with a very high or unique consumption in their behavior. They should
 be treated as specific nodes.
 
 As a result, five diferent types of [zonifications](https://github.com/Giswater/giswater_dbmodel/wiki/Functional-mapzones-basics) are avaliable. When system works, in case of insert a new feature, it's necessary to know how the [default values](https://github.com/Giswater/giswater_dbmodel/wiki/Functional-mapzones-default-values) of mapzones are managed in order to propose the correct value on dialog after clicking on the map and before inserting data into the system.
