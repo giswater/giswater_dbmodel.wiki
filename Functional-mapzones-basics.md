@@ -1,5 +1,5 @@
 **SUPPLY SECTOR (SECTOR)**<br>
-Related subgraphs, sectioned at the exit and entrance of any type of tank. It does not account for water storage.
+Network subgraph defined as subgraph area limited by inlets (Tank or Reservoir) and closed valves with customers which they consume water.
 
 **Goal**:
 - Minimum unit for hydraulic calculation since it contains the water supply.
@@ -30,12 +30,12 @@ Related subgraphs of the LOW SECTOR graph, sectioned by the shut-off valves.
 - Shut-off valves as disconnection points of the LOW SECTOR graph.<br><br>
 
 
-**MEASUREMENT SECTOR (DMA)**<br>
-Typology according to the frequency (greater or equal) of the flow data. Related subgraphs of the LOW SECTOR graph, sectioned by the flow meters, network meters and tanks understood as a measurement unit.
+**DISTRICT METER AREA (DMA)**<br>
+Network subgraph defined as subgraph area limited by meters and closed valves. It is the subgraph unit to make measurements of water balances for network.
 
 **Goal**:
 - Minimum flow balance unit, between the input / output flow of the DMA sector and the consumption of customers.
-- Calculation of losses.
+- Calculation of water losses and Not Revenue Water (NRW).
 
 **Outline condition**:
 - Flow meters and network meters as disconnection points of the LOW SECTOR graph.
@@ -43,10 +43,10 @@ Typology according to the frequency (greater or equal) of the flow data. Related
 
 
 **PRESSURE SECTOR (PRESSZONE)**<br>
-Related subgraphs of the LOW SECTOR graph, sectioned by the pressure modification mechanisms.
+Network subgraph defined as subgraph area limited by pressure regulation elements.
 
 **Goal**:
-- Calculation of the maximum and minimum static pressure supplied to the clients, a function of the maximum and minimum pressure of the regulating equipment (tank, reducing valve and pressure group) and the level of the connection.
+- Calculation of the maximum and minimum static pressure supplied to the customers, a function of the maximum and minimum pressure of the regulation equipment (tank, reducing valve and pressure group) and the level of the connection.
 - They take the cadastral data of building heights, calculation of the real maximum and minimum static pressure.
 - Calculation of the minimum admissible losses.
 
@@ -54,11 +54,11 @@ Related subgraphs of the LOW SECTOR graph, sectioned by the pressure modificatio
 - Pressure reducing valves and pressure groups of the network as disconnection points of the LOW SECTOR graph.<br><br>
 
 
-**QUALITY SECTOR(DQA)**<br>
-By type of quality sensor. Related subgraphs, sectioned by the analyzed quality sensors. Accounts the storage.
+**DISTRICT QUALITY AREA (DQA)**<br>
+Network subgraph defined as subgraph area limited by quality regulation and quality measurement elements.
 
 **Goal**:
-- Counts the residence time and the evolution of the quality parameters in sectors with consumption.
+- Used to define quality water areas.
 - Calculation of the k of decrease of chlorine.
 - Time of permanence of the water.
 
