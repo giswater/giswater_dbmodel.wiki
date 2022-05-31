@@ -5,7 +5,7 @@ Start current mincut and return dialog and values
 ## Input example
 ```TSQL
 SELECT gw_fct_setmincut_start($${
-"client":{"device":4, "infoType":1, "lang":"ES"}, "form":{}, 
+"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"}, "form":{}, 
 "feature":{}, 
 "data":{"mincut_id":78, "device":3}}$$);
 ```
