@@ -1,12 +1,29 @@
-**SUPPLY SECTOR (SECTOR)**<br>
+**INLET SECTOR (I-SECTOR)**<br>
+Network subgraph defined as subgraph area limited by inlets (Tank or Reservoir). It is the minimum unit for hydraulic calculation since it contains the water supply.
+
+**Goal**:
+- Minimum unit for hydraulic calculation with no the water supply.
+
+**Outline condition**:
+- Storage / Supply tanks / Reservoirs.
+- Shut-off valves.
+
+**Necessary conditions**:
+- These sectors cannot contain customers.
+
+**Generic conditions**:
+- Flow meters or pressure meters are not considered.
+- Pressure reducing valves and pressure groups are not considered.<br><br>
+
+**SUPPLY SECTOR (S-SECTOR)**<br>
 Network subgraph defined as subgraph area limited by inlets (Tank or Reservoir) and closed valves with customers which they consume water.
 
 **Goal**:
 - Minimum unit for hydraulic calculation since it contains the water supply.
 
 **Outline condition**:
-- Entry / exit tanks.
-- Closed sectioning valves.
+- Storage / Supply / Queue tanks.
+- Shut-off valves.
 - Impulse.
 
 **Necessary conditions**:
