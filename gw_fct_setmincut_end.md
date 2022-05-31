@@ -4,7 +4,7 @@ End current mincut and return dialog and values
 ## Input example
 ```TSQL
 SELECT gw_fct_setmincut_end($${
-"client":{"device":4, "infoType":1, "lang":"ES"}, "form":{}, 
+"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"}, "form":{}, 
 "feature":{}, 
 "data":{"mincut_id":78, "insert_data":{"mincut_state":"1","mincut_type":"Real","anl_cause":"1","assigned_to":"abofill","anl_descript":"test2","anl_tstamp":"2022-05-13 10:32:45",
 "forecast_start":null,"forecast_end":null,"muni_id":"Sant Boi del Llobregat","postcode":"08830","streetaxis_id":"1-11000C","exec_start":"2022-05-13 10:45:42",
