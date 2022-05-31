@@ -5,7 +5,7 @@ Function that returns the information about the listed data the appear on the in
 ## Input example
 ```TSQL
 SELECT gw_fct_getlist($${
-"client":{"device":4, "infoType":1, "lang":"ES"},
+"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"},
 "feature":{"tableName":"v_ui_arc_x_relations", "idName":"rid"},
 "data":{"filterFields":{"arc_id":"2009"},
 "pageInfo":{"orderBy":"arc_id", "orderType":"DESC", "currentPage":3}}}$$)
