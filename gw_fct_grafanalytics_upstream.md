@@ -5,7 +5,7 @@ Function to identify network elements (arcs, nodes, connecs and gullies) upstrea
 ## Input example
 ```TSQL
 SELECT gw_fct_grafanalytics_upstream($${
-"client":{"device":4, "infoType":1, "lang":"ES"},
+"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"},
 "feature":{"id":["18864"]},
 "data":{}}$$)
 ```
