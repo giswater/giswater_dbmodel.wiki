@@ -3,7 +3,7 @@
 Function that manages selectors.
 ## Input example
 ```TSQL
-SELECT gw_fct_setselectors($${"client":{"device":4, "infoType":1, "lang":"ES"}, 
+SELECT gw_fct_setselectors($${"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"}, 
 "form":{}, "feature":{}, 
 "data":{"filterFields":{}, "pageInfo":{}, "selectorType":"selector_basic", "tabName":"tab_exploitation", 
 "id":"1", "isAlone":"True", "value":"True", "addSchema":"NULL"}}$$);
