@@ -4,7 +4,7 @@ Get dialog and list of all mincuts on network
 ## Input example
 ```TSQL
 SELECT gw_fct_getvisitmanager($${
-"client":{"device":4,"infoType":1,"lang":"es"},
+"client":{"device":4,"infoType":1,"lang":"es", "cur_user":"test_user"},
 "form":{},
 "data":{"relatedFeature":{"type":"arc", "idName":"arc_id", "id":"2074"},"fields":{},"pageInfo":null}}$$)
 ```
