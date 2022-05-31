@@ -4,7 +4,7 @@ Set values for current mincut
 ## Input example
 ```TSQL
 SELECT gw_fct_setmincut($${
-"client":{"device":4, "infoType":1, "lang":"ES"}, "form":{}, 
+"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"}, "form":{}, 
 "feature":{}, 
 "data":{"mincut_id_arg":null, "x":"419544.39398676", "y":"4576488.2140275", "srid_arg":25831, "device":3, 
 "insert_data":{"mincut_state":"0","mincut_type":"Real","anl_cause":"1","assigned_to":"abofill","anl_descript":"test","anl_tstamp":"2022-05-13 10:32:45",
