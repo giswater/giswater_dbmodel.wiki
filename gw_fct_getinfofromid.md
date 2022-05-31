@@ -5,7 +5,7 @@ Get dialog and values for specific feature if exists given feature id
 ## Input example
 ```TSQL
 SELECT gw_fct_getinfofromid($${
-"client":{"device":4, "infoType":1, "lang":"ES"},
+"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"},
 "form":{"editable":"True"},
 "feature":{"tableName":"ve_arc_pipe", "id":"2001"},
 "data":{}}$$)
