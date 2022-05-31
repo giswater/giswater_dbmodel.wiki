@@ -4,7 +4,7 @@ Get dialog and values for mincut form
 ## Input example
 ```TSQL
 SELECT gw_fct_getmincut($${
-"client":{"device":4, "infoType":1, "lang":"ES"}, "form":{}, 
+"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"}, "form":{}, 
 "feature":{}, 
 "data":{"x":"419534.15219828", "y":"4576491.4086902", "srid_arg":"25831", "mincut_id_arg":null, "device":3, "insert_data":"arc", 
 "element_type":{}, "lang":"es"}}$$);
