@@ -6,7 +6,7 @@ Get selector dialog and values for current user
 ```TSQL
 
 SELECT gw_fct_getselectors($${
-"client":{"device":4, "infoType":1, "lang":"ES"}, 
+"client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"}, 
 "form":{"currentTab":"tab_exploitation"}, "feature":{}, 
 "data":{"filterFields":{}, "pageInfo":{}, "selectorType":"selector_basic" ,"filterText":"1"}}$$);
 ```
