@@ -1,6 +1,7 @@
 ***
 ## Description
-Get dialog and list of all mincuts on network
+Get filter dialog and values for current user
+
 ## Input example
 ```TSQL
 SELECT gw_fct_getfilters($${
