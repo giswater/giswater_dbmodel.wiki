@@ -1,14 +1,14 @@
 ***
 ## Description
-"Function to analyze graf of network. Multiple analysis is avaliable. Dynamic analisys to sectorize network using the flow traceability function. (DOCUMENTAR AQUI EL PROTOCOL 13.1 i 13.2)
-Before work with this funcion it is mandatory to configurate field graf_delimiter on node_type and field grafconfig on [dma, sector, cat_presszone and dqa] tables"
+"Function to analyze graph of network. Multiple analysis is avaliable. Dynamic analysis to sectorize network using the flow traceability function. (DOCUMENTAR AQUI EL PROTOCOL 13.1 i 13.2)
+Before work with this funcion it is mandatory to configurate field graph_delimiter on node_type and field graphconfig on [dma, sector, cat_presszone and dqa] tables"
 
 ## Input example
 ```TSQL
-SELECT gw_fct_grafanalytics_mapzones($${
+SELECT gw_fct_graphanalytics_mapzones($${
 "client":{"device":4, "infoType":1, "lang":"ES"}, 
 "form":{}, "feature":{},  
-"data":{"parameters":{"grafClass":"DMA", "exploitation": "[1]", "updateFeature":"FALSE", 
+"data":{"parameters":{"graphClass":"DMA", "exploitation": "[1]", "updateFeature":"FALSE", 
 "updateMapZone":"0", "debug":"FALSE", "setVisibleLayers":[]}}}$$)
 ```
 
