@@ -4,7 +4,7 @@ Function to identify network elements (arcs, nodes, connecs and gullies) downstr
 
 ## Input example
 ```TSQL
-SELECT gw_fct_grafanalytics_downstream($${
+SELECT gw_fct_graphanalytics_downstream($${
 "client":{"device":4, "infoType":1, "lang":"ES", "cur_user":"test_user"},
 "feature":{"id":["20607"]},
 "data":{}}$$)
