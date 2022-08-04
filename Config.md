@@ -19,7 +19,7 @@ Hereafter, you can find detailed information about all config issues:
 * [Backend-built forms](https://github.com/Giswater/giswater_dbmodel/wiki/Qgis-backend-built-forms)
 * [DB notify channel](https://github.com/Giswater/giswater_dbmodel/wiki/Qgis-db-notify-channel)
 
-**GRAF CONFIGURATION**
+**GRAPH CONFIGURATION**
 * [Mincut](https://github.com/Giswater/giswater_dbmodel/wiki/Mincut)
 * [Mapzones](https://github.com/Giswater/giswater_dbmodel/wiki/Mapzones_)
 
