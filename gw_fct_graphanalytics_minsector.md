@@ -1,11 +1,11 @@
 ***
 ## Description
-"Dynamic analisys to sectorize network using the flow traceability function. Before work with this funcion it is mandatory to configurate field graf_delimiter on node_type and field grafconfig on [dma, sector, cat_presszone and dqa] tables.
+"Dynamic analisys to sectorize network using the flow traceability function. Before work with this funcion it is mandatory to configurate field graph_delimiter on node_type and field graphconfig on [dma, sector, cat_presszone and dqa] tables.
 A standard value for PIPE BUFFER maybe: 5-30 (mts)"
 
 ## Input example
 ```TSQL
-SELECT gw_fct_grafanalytics_minsector('{
+SELECT gw_fct_graphanalytics_minsector('{
 "client":{"device":4, "infoType":1, "lang":"ES"}, 
 "form":{}, "feature":{}, 
 "data":{"parameters":{"exploitation":"[1]", "MaxMinsectors":500, "checkData": false, "usePsectors":"TRUE", 
