@@ -1,6 +1,6 @@
 Mapzone algorithm is a process that can be executed from Giswater toolbox (Master group). It has the following parameters that need to be set:
 
-**grafClass** – Mandatory. Graf analyisis that will be executed [DMA, SECTOR, DQA, PRESSZONE].  Ex: `DMA`
+**graphClass** – Mandatory. Graph analyisis that will be executed [DMA, SECTOR, DQA, PRESSZONE].  Ex: `DMA`
 
 **exploitation** – Mandatory. Exploitations that will participate in the algorithm [All the available exploitations]. Ex:`[1,2]`
 
