@@ -1,10 +1,10 @@
 ***
 ## Description
-Grafanalytics using LRS
+Graphanalytics using LRS
 
 ## Input example
 ```TSQL
-SELECT gw_fct_grafanalytics_lrs($${"client":{"device":4, "infoType":1, "lang":"ES"}, 
+SELECT gw_fct_graphanalytics_lrs($${"client":{"device":4, "infoType":1, "lang":"ES"}, 
 "form":{}, "feature":{}, 
 "data":{"parameters":{"exploitation":"1"}}}$$);
 
