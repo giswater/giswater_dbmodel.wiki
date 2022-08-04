@@ -4,7 +4,7 @@ Function to analyze flow trace of network from one node. Arcs connected and arcs
 
 ## Input example
 ```TSQL
-SELECT gw_fct_grafanalytics_flowtrace($${
+SELECT gw_fct_graphanalytics_flowtrace($${
 "client":{"device":4, "infoType":1, "lang":"ES"}, 
 "form":{}, "feature":{}, 
 "data":{"filterFields":{}, "pageInfo":{}, "parameters":{"grafClass":"CONNECTEDARCS", "nodeId":"89"}}}$$);
