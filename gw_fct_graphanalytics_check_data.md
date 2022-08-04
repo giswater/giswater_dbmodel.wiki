@@ -1,13 +1,13 @@
 ***
 ## Description
-Function to check data quality of data used on graf analytics functions
+Function to check data quality of data used on graph analytics functions
 
 ## Input example
 ```TSQL
-SELECT gw_fct_grafanalytics_check_data($${
+SELECT gw_fct_graphanalytics_check_data($${
 "client":{"device":4, "infoType":1, "lang":"ES"},
 "feature":{},
-"data":{"parameters":{"selectionMode":"wholeSystem", "grafClass":"ALL"}}}$$)
+"data":{"parameters":{"selectionMode":"wholeSystem", "graphClass":"ALL"}}}$$)
 ```
 
 ## Output example
@@ -27,7 +27,7 @@ SELECT gw_fct_grafanalytics_check_data($${
         "values": [
           {
             "id": 3013,
-            "message": "DATA QUALITY ANALYSIS ACORDING GRAF ANALYTICS RULES"
+            "message": "DATA QUALITY ANALYSIS ACORDING GRAPH ANALYTICS RULES"
           },
           {
             "id": 3014,
@@ -91,39 +91,39 @@ SELECT gw_fct_grafanalytics_check_data($${
           },
           {
             "id": 3026,
-            "message": "INFO: The graf_delimiter column on cat_feature_node table has values for all rows."
+            "message": "INFO: The graph_delimiter column on cat_feature_node table has values for all rows."
           },
           {
             "id": 3027,
-            "message": "INFO: All mapzones has grafconfig values not null."
+            "message": "INFO: All mapzones has graphconfig values not null."
           },
           {
             "id": 3028,
-            "message": "INFO: All nodes with cat_feature_node.grafdelimiter='SECTOR' are defined as nodeParent on sector.grafconfig"
+            "message": "INFO: All nodes with cat_feature_node.graphdelimiter='SECTOR' are defined as nodeParent on sector.graphconfig"
           },
           {
             "id": 3029,
-            "message": "INFO: All mapzones has grafconfig values not null."
+            "message": "INFO: All mapzones has graphconfig values not null."
           },
           {
             "id": 3030,
-            "message": "INFO: All nodes with cat_feature_node.grafdelimiter='DMA' are defined as nodeParent on dma.grafconfig"
+            "message": "INFO: All nodes with cat_feature_node.graphdelimiter='DMA' are defined as nodeParent on dma.graphconfig"
           },
           {
             "id": 3031,
-            "message": "INFO: All mapzones has grafconfig values not null."
+            "message": "INFO: All mapzones has graphconfig values not null."
           },
           {
             "id": 3032,
-            "message": "INFO: All nodes with cat_feature_node.grafdelimiter='DQA' are defined as nodeParent on dqa.grafconfig"
+            "message": "INFO: All nodes with cat_feature_node.graphdelimiter='DQA' are defined as nodeParent on dqa.graphconfig"
           },
           {
             "id": 3033,
-            "message": "INFO: All mapzones has grafconfig values not null."
+            "message": "INFO: All mapzones has graphconfig values not null."
           },
           {
             "id": 3034,
-            "message": "INFO: All nodes with cat_feature_node.grafdelimiter='PRESSZONE' are defined as nodeParent on presszone.grafconfig"
+            "message": "INFO: All nodes with cat_feature_node.graphdelimiter='PRESSZONE' are defined as nodeParent on presszone.graphconfig"
           },
           {
             "id": 3038,
