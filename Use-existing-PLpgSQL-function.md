@@ -8,5 +8,5 @@ Here you can find functions we have used in our database model ready to work wit
 * [Feature accesor](https://github.com/Giswater/giswater_dbmodel/wiki/Feature-accessor)
 * [Feature editor](https://github.com/Giswater/giswater_dbmodel/wiki/Feature-editor)
 * [File I/O](https://github.com/Giswater/giswater_dbmodel/wiki/File-i-o)
-* [Graf analysis](https://github.com/Giswater/giswater_dbmodel/wiki/Graf-analysis)
+* [Graph analysis](https://github.com/Giswater/giswater_dbmodel/wiki/Graph-analysis)
 * [Topology analysis](https://github.com/Giswater/giswater_dbmodel/wiki/Topology-analysis)
