@@ -24,8 +24,8 @@ FALSE on initial load. TRUE on production environment to set builtdate to now() 
 FALSE on initial load in order to import data es they were in a data source. TRUE on production environment to set fluid type the same as the one assigned to arc to which connec or gully connects.<br/>
 
 ## WS PROJECTS<br/>
-**utils_grafanalytics_status [sector][dma][dqa][presszone]**:<br/>
-FALSE on initial load, TRUE on production environment AND when mapzone graf is fully configured.<br/>
+**utils_graphanalytics_status [sector][dma][dqa][presszone]**:<br/>
+FALSE on initial load, TRUE on production environment AND when mapzone graph is fully configured.<br/>
 
 ## UD PROJECTS<br/>
 **edit_gully_proximity**:<br/>
