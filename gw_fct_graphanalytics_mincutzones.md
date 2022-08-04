@@ -1,13 +1,13 @@
 ***
 ## Description
-"Function of grafanalytics for massive mincutzones identification. Multiple analysis is avaliable. It works applying massive mincut for the whole network of selected exploitation. Mincut id =-1 is used.
+"Function of graphanalytics for massive mincutzones identification. Multiple analysis is avaliable. It works applying massive mincut for the whole network of selected exploitation. Mincut id =-1 is used.
 To work with, be shure minsector data of the analysed network is well structured. This attribute will be used in order to optimize the analysis.
 You can use minsector analysis function to update it before. 
 This analysis may take a lot of time. Be patient!!!"
 
 ## Input example
 ```TSQL
-SELECT gw_fct_grafanalytics_mincutzones($${
+SELECT gw_fct_graphanalytics_mincutzones($${
 "client":{"device":4, "infoType":1, "lang":"ES"}, 
 "form":{}, "feature":{}, 
 "data":{"filterFields":{}, "pageInfo":{}, "parameters":{"exploitation":"[1]"}}}$$);
