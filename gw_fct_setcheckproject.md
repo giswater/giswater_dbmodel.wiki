@@ -118,7 +118,7 @@ SELECT gw_fct_setcheckproject($${
           },
           {
             "id": 3508,
-            "message": "WARNING (DB GRAF): There is/are 4 nodes with ischange on 1 (true) without any variation of arcs in terms of diameter, pn or material. Please, check your data before continue."
+            "message": "WARNING (DB GRAPH): There is/are 4 nodes with ischange on 1 (true) without any variation of arcs in terms of diameter, pn or material. Please, check your data before continue."
           },
           {
             "id": 3509,
@@ -126,7 +126,7 @@ SELECT gw_fct_setcheckproject($${
           },
           {
             "id": 3510,
-            "message": "WARNING (DB GRAF): There is/are 1 nodes where arc catalog changes without nodecat with ischange on 0 or 2 (false or maybe). Please, check your data before continue."
+            "message": "WARNING (DB GRAPH): There is/are 1 nodes where arc catalog changes without nodecat with ischange on 0 or 2 (false or maybe). Please, check your data before continue."
           },
           {
             "id": 3511,
@@ -242,47 +242,47 @@ SELECT gw_fct_setcheckproject($${
           },
           {
             "id": 3512,
-            "message": "INFO (DB GRAF): No valves's (state=1) with null values on closed and broken fields."
+            "message": "INFO (DB GRAPH): No valves's (state=1) with null values on closed and broken fields."
           },
           {
             "id": 3513,
-            "message": "INFO (DB GRAF): It seems config_mincut_inlet table is well configured. At least, table is filled with nodes from all exploitations."
+            "message": "INFO (DB GRAPH): It seems config_mincut_inlet table is well configured. At least, table is filled with nodes from all exploitations."
           },
           {
             "id": 3514,
-            "message": "INFO (DB GRAF): The graf_delimiter column on cat_feature_node table has values for all rows."
+            "message": "INFO (DB GRAPH): The graph_delimiter column on cat_feature_node table has values for all rows."
           },
           {
             "id": 3515,
-            "message": "INFO (DB GRAF): All mapzones has grafconfig values not null."
+            "message": "INFO (DB GRAPH): All mapzones has graphconfig values not null."
           },
           {
             "id": 3516,
-            "message": "INFO (DB GRAF): All nodes with cat_feature_node.grafdelimiter='SECTOR' are defined as nodeParent on sector.grafconfig"
+            "message": "INFO (DB GRAPH): All nodes with cat_feature_node.graphdelimiter='SECTOR' are defined as nodeParent on sector.graphconfig"
           },
           {
             "id": 3517,
-            "message": "INFO (DB GRAF): All mapzones has grafconfig values not null."
+            "message": "INFO (DB GRAPH): All mapzones has graphconfig values not null."
           },
           {
             "id": 3518,
-            "message": "INFO (DB GRAF): All nodes with cat_feature_node.grafdelimiter='DMA' are defined as nodeParent on dma.grafconfig"
+            "message": "INFO (DB GRAPH): All nodes with cat_feature_node.graphdelimiter='DMA' are defined as nodeParent on dma.graphconfig"
           },
           {
             "id": 3519,
-            "message": "INFO (DB GRAF): All mapzones has grafconfig values not null."
+            "message": "INFO (DB GRAPH): All mapzones has graphconfig values not null."
           },
           {
             "id": 3520,
-            "message": "INFO (DB GRAF): All nodes with cat_feature_node.grafdelimiter='DQA' are defined as nodeParent on dqa.grafconfig"
+            "message": "INFO (DB GRAPH): All nodes with cat_feature_node.graphdelimiter='DQA' are defined as nodeParent on dqa.graphconfig"
           },
           {
             "id": 3521,
-            "message": "INFO (DB GRAF): All mapzones has grafconfig values not null."
+            "message": "INFO (DB GRAPH): All mapzones has graphconfig values not null."
           },
           {
             "id": 3522,
-            "message": "INFO (DB GRAF): All nodes with cat_feature_node.grafdelimiter='PRESSZONE' are defined as nodeParent on presszone.grafconfig"
+            "message": "INFO (DB GRAPH): All nodes with cat_feature_node.graphdelimiter='PRESSZONE' are defined as nodeParent on presszone.graphconfig"
           },
           {
             "id": 3565,
@@ -390,7 +390,7 @@ SELECT gw_fct_setcheckproject($${
           },
           {
             "id": 3618,
-            "message": "INFO (DB ADMIN): All nodes have value on field \"graf_delimiter\""
+            "message": "INFO (DB ADMIN): All nodes have value on field \"graph_delimiter\""
           },
           {
             "id": 3619,
