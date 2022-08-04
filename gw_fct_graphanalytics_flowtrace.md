@@ -7,7 +7,7 @@ Function to analyze flow trace of network from one node. Arcs connected and arcs
 SELECT gw_fct_graphanalytics_flowtrace($${
 "client":{"device":4, "infoType":1, "lang":"ES"}, 
 "form":{}, "feature":{}, 
-"data":{"filterFields":{}, "pageInfo":{}, "parameters":{"grafClass":"CONNECTEDARCS", "nodeId":"89"}}}$$);
+"data":{"filterFields":{}, "pageInfo":{}, "parameters":{"graphClass":"CONNECTEDARCS", "nodeId":"89"}}}$$);
 ```
 
 **Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-input-parameters)
