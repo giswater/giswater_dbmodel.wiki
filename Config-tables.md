@@ -19,6 +19,7 @@ To work with all capabilities of Giswater it is mandatory to know all about conf
 * [config_info_layer_x_type](https://github.com/Giswater/giswater_dbmodel/wiki/config_info_layer_x_type)
 * [config_param_system](https://github.com/Giswater/giswater_dbmodel/wiki/config_param_system)
 * [config_param_user](https://github.com/Giswater/giswater_dbmodel/wiki/config_param_user)
+* [config_report](https://github.com/Giswater/giswater_dbmodel/wiki/config_report)
 * [config_table](https://github.com/Giswater/giswater_dbmodel/wiki/config_table)
 * [config_toolbox](https://github.com/Giswater/giswater_dbmodel/wiki/config_toolbox)
 * [config_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/config_typevalue)
