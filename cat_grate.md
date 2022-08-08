@@ -11,7 +11,7 @@ Catalog of grate, which defines its basic characteristics.
 |  length | numeric(12,4) | Length of the gully ||
 |  width | numeric(12,4) | Width of the gully ||
 |  total_area | numeric(12,4) | Total area of gully ||
-|  efective_area | numeric(12,4) |  Effective area of water collection ||
+|  effective_area | numeric(12,4) |  Effective area of water collection ||
 |  n_barr_l | numeric(12,4) | Number of vertical bars ||
 |  n_barr_w | numeric(12,4) |  Number of horizontal bars||
 |  n_barr_diag | numeric(12,4) | Number of diagonal bars ||
