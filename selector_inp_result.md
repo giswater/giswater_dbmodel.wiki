@@ -5,7 +5,7 @@ Selector used to filter data used to export it to the hydraulic model.
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 |result_id | character varying(30) | Id of the hydraulic model export| | | 
-|cur_user | text | Name of user| | |
+|current_user | text | Name of user| | |
 
 **WS**
 * vi_controls
