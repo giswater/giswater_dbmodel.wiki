@@ -13,6 +13,7 @@
 * [inp_dscenario_pipe](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_dscenario_pipe)
 * [inp_dscenario_pump](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_pump)
 * [inp_dscenario_pump_additional](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_pump_additional)
+* [inp_dscenario_rules](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_rules)
 * [inp_dscenario_reservoir](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_reservoir)
 * [inp_dscenario_shortpipe](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_shortpipe)
 * [inp_dscenario_tank](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_tank)
