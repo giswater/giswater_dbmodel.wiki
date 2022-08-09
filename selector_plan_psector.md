@@ -5,7 +5,7 @@ Selector used to set currently used planification sector. It may be set on psect
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 |psector_id | integer | Id of planification sector| | | 
-|cur_user | text |Name of user | | | 
+|current_user | text |Name of user | | | 
 
 ## Views on which selector is being used:
 * v_plan_current_psector
