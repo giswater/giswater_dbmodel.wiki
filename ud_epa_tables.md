@@ -12,6 +12,7 @@
 * [inp_curve_value](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_curve_value)
 * [inp_divider](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_divider)
 * [inp_dscenario_conduit](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dscenario_conduit)
+* [inp_dscenario_controls](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dscenario_controls)
 * [inp_dscenario_inflows](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_inflows)
 * [inp_dscenario_inflows_poll](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_inflows_poll)
 * [inp_dscenario_junction](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dscenario_junction)
