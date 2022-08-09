@@ -7,7 +7,7 @@ Selector used to filter result data of hydraulic model by time step in order to 
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 |timestep | character varying(100) |Time step by which data is filtered | | |
-|cur_user | text | Name of user| | |
+|current_user | text | Name of user| | |
 
 ## Fields for UD Projects:
 
@@ -15,7 +15,7 @@ Selector used to filter result data of hydraulic model by time step in order to 
 |:---:|:---:|:---:|
 |resultdate | character varying(16) |Exact date by which data is filtered | | |
 |resulttime | character varying(12) |Exact time by which data is filtered | | | 
-|cur_user | text |Name of user | | |
+|current_user | text |Name of user | | |
 
 ## Views on which selector is being used:
  * v_rpt_node_compare_timestep (ud)
