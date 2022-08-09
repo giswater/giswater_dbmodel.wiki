@@ -13,6 +13,7 @@
 * [inp_divider](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_divider)
 * [inp_dscenario_conduit](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dscenario_conduit)
 * [inp_dscenario_junction](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dscenario_junction)
+* [inp_dscenario_outfall](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_outfall)
 * [inp_dscenario_raingage](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dscenario_raingage)
 * [inp_dwf](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dwf)
 * [inp_dwf_pol_x_node](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dwf_pol_x_node)
