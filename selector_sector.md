@@ -5,7 +5,7 @@ Selector used to filter data by hydraulic sector. It's being used while exportin
 | Column name | Data type | Description |
 |:---:|:---:|:---:|
 |sector_id | integer |Id of selected hydraulic sector| | |  
-|cur_user | text | Name of user| | |  
+|current_user | text | Name of user| | |  
 
 ## Views on which selector is being used:
 * v_edit_inp_conduit (ud)
