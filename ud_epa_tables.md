@@ -15,6 +15,7 @@
 * [inp_dscenario_inflows](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_inflows)
 * [inp_dscenario_inflows_poll](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_inflows_poll)
 * [inp_dscenario_junction](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dscenario_junction)
+* [inp_dscenario_lid_usage](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_lid_usage)
 * [inp_dscenario_outfall](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_outfall)
 * [inp_dscenario_raingage](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_dscenario_raingage)
 * [inp_dscenario_storage](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_storage)
