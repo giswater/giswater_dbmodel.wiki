@@ -5,7 +5,7 @@ Selector used to filter result data of hydraulic model in order to compare it wi
 | Column name | Data type | Description |
 |:---:|:---:|:---:|
 |result_id | character varying(30) |Id of selected model result | | |
-|cur_user | text | Name of user| | |
+|current_user | text | Name of user| | |
 
 ## Views on which selector is being used:
 **WS**
