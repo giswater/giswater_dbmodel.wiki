@@ -30,3 +30,5 @@ psector_id |integer |Id|`1`|
   text5 | text |Additional information||
   text6 | text |Additional information||
   num_value | numeric|Additional numeric information||
+  workcat_id | text|||
+  parent_id | integer|||
