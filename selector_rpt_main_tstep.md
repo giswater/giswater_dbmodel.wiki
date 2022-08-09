@@ -6,7 +6,7 @@ Selector used to filter result data of hydraulic model by time step. Values may 
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 |timestep | character varying(100) |Time step by which data is filtered | | | 
-|cur_user | text |Name of user | | |
+|current_user | text |Name of user | | |
 
 ## Views on which selector is being used:
 * v_rpt_arc_hourly (ws)
