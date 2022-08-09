@@ -7,6 +7,7 @@
 * [inp_curve_value](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_curve_value)
 * [inp_dscenario_connec](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_connec)
 * [inp_dscenario_demand](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_dscenario_demand)
+* [inp_dscenario_inlet](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_inlet)
 * [inp_dscenario_junction](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_junction)
 * [inp_dscenario_pipe](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_dscenario_pipe)
 * [inp_dscenario_pump](https://github.com/Giswater/giswater_dbmodel/wiki/inp_dscenario_pump)
