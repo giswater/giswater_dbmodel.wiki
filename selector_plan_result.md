@@ -5,7 +5,7 @@ Selector used to filter result data of calculating reconstruction cost of planif
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 |result_id | integer |Id of budget result | | |
-|cur_user | text | Name of user| | |
+|current_user | text | Name of user| | |
 
 ## Views on which selector is being used:
 * v_plan_result_arc
