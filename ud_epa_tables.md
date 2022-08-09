@@ -49,6 +49,7 @@
 * [inp_loadings_pol_x_subc](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_loadings_pol_x_subc)
 * [inp_mapdim](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_mapdim)
 * [inp_mapunits](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_mapunits)
+* [inp_netgully](https://github.com/Giswater/giswater_dbmodel/wiki/inp_netgully)
 * [inp_orifice](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_orifice)
 * [inp_outfall](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_outfall)
 * [inp_outlet](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_outlet)
