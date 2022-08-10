@@ -6,8 +6,7 @@ Get dialog and values for specific feature if exists given point coordinates
 SELECT gw_fct_getinfofromcoordinates($${
 "client":{"device":4, "infoType":1, "lang":"ES"},
 "form":{}, "feature":{},
-"data":{"activeLayer":"v_edit_node", "visibleLayer":["v_edit_node","ve_arc"], 
-"coordinates":{"epsg":25831, "xcoord":419386.5, "ycoord":4576396.2, "zoomRatio":1000}}}$$)
+"data":{"activeLayer":"v_edit_node", "visibleLayer":["v_edit_node","ve_arc"], "coordinates":{"epsg":25831, "xcoord":419386.5, "ycoord":4576396.2, "zoomRatio":1000}}}$$)
 ```
 **Common input parameters:**[ (`client`, `form`, `feature`)](https://github.com/Giswater/giswater_dbmodel/wiki/PLpgSQL-function-input-parameters)
 
