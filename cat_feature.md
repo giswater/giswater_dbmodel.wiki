@@ -16,4 +16,4 @@ Catalog of features. Definition of all feature types present in the project and 
 | link_path | text | Link | ||
 | code_autofill | boolean | If true, field 'code' is automatically filled with features id  |`TRUE` ||
 | active | boolean | If true, catalog value is being used |`TRUE` ||
-| config | json |  |`FALSE` ||
+| config | json |  | ||
