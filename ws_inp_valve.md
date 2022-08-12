@@ -15,3 +15,4 @@ Defines all control valve contained in the network.
 |minorloss | numeric(12,4)|Lower loss coefficient associated with curves, direction changes, etc. | | |
 |status | character varying(12)| Status of pump, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as _inp_value_status_valve_ | `ACTIVE, CLOSED, OPEN` |   
 |to_arc | character varying(16)| Id of arc that indicates flow direction| | |
+|add_settings | double precision| | | |
