@@ -14,4 +14,4 @@ Catalog of node type features with its specific characteristics.
 | isarcdivide | boolean | If true, features of this type divide arc |`TRUE` ||
 | graph_delimiter | character varying(30) | If value different than None, features of this type are stoppers on a defined graph analysis |`NONE` |`[DMA, DQA, PRESSZONE, SECTOR, NONE, MINSECTOR, CHECKVALVE]`|
 | isprofilesurface | boolean | If true, features of this type are drawn on a profile as nodes that get to the surface|`TRUE` ||
-| double_geom | json | | ||
+| double_geom | json | Allows to control the double-geometry of node elements. Double geometry is the possibility that an object has two geometries, in this case, node and polygon.| ||
