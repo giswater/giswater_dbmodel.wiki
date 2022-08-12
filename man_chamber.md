@@ -7,7 +7,6 @@ Inventory table, that stores id and specific data of features with system id **C
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 |node_id | character varying(16) | Id of node|
-pol_id | character varying(16) | Id of polygon with which element is related (second geometry)| |
 length | numeric(12,3) | Length of the element| |
 width | numeric(12,3) | Width of the element| |
 sander_depth | numeric(12,3) | Depth of sediment box| |
