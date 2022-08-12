@@ -7,7 +7,6 @@ Inventory table, that stores id and specific data of features with system id **F
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 | connec_id | character varying(16) | Id of connec|
-| pol_id | character varying(16) |Id of polygon with which element is related (second geometry) | |
 | linked_connec | character varying(16)|Associated connection | |
 | vmax | numeric(12,3) | Maximum fountain volume | | 
 | vtotal | numeric(12,3) | Total fountain volume | | 
