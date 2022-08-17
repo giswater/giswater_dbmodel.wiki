@@ -70,6 +70,7 @@ Inserting, updating and deleting data using views (parent view - **ve_connec** o
 |  adescript | text |Amortitation descript| |
 |  accessibility | smallint | Accessibility of an element| | 
   asset_id| character varying(50)| Id of a financial asset | |
+|epa_type| text| Type of element in the EPA world | |
 
 
 ## Man tables:
