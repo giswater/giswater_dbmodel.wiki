@@ -17,3 +17,4 @@ Supplies parameters that determine the rate of groundwater flow between the aqui
 |h | numeric(10,4) |Groundwater table height which must be reached before any flow occurs  | | | 
 |fl_eq_lat | character varying(50) |Additional parameters for groudwater | | |
 |fl_eq_deep | character varying(50) | Additional parameters for groudwater| | |
+|hydrology_id | integer | Id of hydrology| | |
