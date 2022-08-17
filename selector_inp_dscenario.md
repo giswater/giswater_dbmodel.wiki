@@ -17,5 +17,6 @@ Selector used to set consumption demand scenario applied on hydraulic model. Ava
 * v_edit_inp_dscenario_reservoir
 * v_edit_inp_dscenario_tan
 * v_edit_inp_dscenario_valve
+* v_edit_inp_dscenario_inlet
 
 #### UD:
