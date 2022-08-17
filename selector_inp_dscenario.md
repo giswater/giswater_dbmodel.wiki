@@ -8,5 +8,8 @@ Selector used to set consumption demand scenario applied on hydraulic model. Ava
 |cur_user | text |Name of user | | |
 
 ## Views on which selector is being used:
+#### WS:
 * v_edit_inp_dscenario_demand
 * vi_demands
+
+#### UD:
