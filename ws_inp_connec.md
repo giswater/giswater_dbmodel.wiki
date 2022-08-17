@@ -7,3 +7,4 @@ Defines connection nodes contained in the network
 |demand | numeric(12,6) |Nominal water demand | `0.002500`| |
 |pattern_id | character varying(16) | Id of time pattern, defined on [inp_pattern](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_pattern) | `pattern_03` | |
 |peak_factor| numeric(12,4)| Ratio of the maximum flow to the average daily flow in a water system used in calculation of water balances||
+|custom_roughness| double precision| Customized roughness||
