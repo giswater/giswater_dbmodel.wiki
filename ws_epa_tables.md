@@ -47,5 +47,7 @@
 * [inp_valve_importinp](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_valve_importinp)
 * [inp_virtualvalve](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_virtualvalve)
 * [rpt_cat_result](https://github.com/Giswater/giswater_dbmodel/wiki/ws_rpt_cat_result)
+* [rpt_inp_arc](https://github.com/Giswater/giswater_dbmodel/wiki/ws_rpt_inp_arc)
+* [rpt_inp_node](https://github.com/Giswater/giswater_dbmodel/wiki/ws_rpt_inp_node)
 
 In order to set the properties of final report, options and timeseries check the available parameters of config_param_user, section [Epa_user_parameters](https://github.com/Giswater/giswater_dbmodel/wiki/Epa_user_parameters).
