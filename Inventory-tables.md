@@ -12,3 +12,5 @@ The inventory consists of 4 main tables (3 in case of water supply network) that
 * [arc](https://github.com/Giswater/giswater_dbmodel/wiki/ud_arc)
 * [connec](https://github.com/Giswater/giswater_dbmodel/wiki/ud_connec)
 * [gully](https://github.com/Giswater/giswater_dbmodel/wiki/ud_gully)
+
+In both projects there is a possibility of representing the area of point elements using [polygon](https://github.com/Giswater/giswater_dbmodel/wiki/polygon).
