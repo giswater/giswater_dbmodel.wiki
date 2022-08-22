@@ -28,6 +28,7 @@ Catalogs represent the types of nodes, links and other elements you have in your
 * [cat_soil](https://github.com/Giswater/giswater_dbmodel/wiki/cat_soil)
 * [cat_user](https://github.com/Giswater/giswater_dbmodel/wiki/cat_user)
 * [cat_work](https://github.com/Giswater/giswater_dbmodel/wiki/cat_work)
+* [cat_workspace](https://github.com/Giswater/giswater_dbmodel/wiki/cat_workspace)
 * [doc_type](https://github.com/Giswater/giswater_dbmodel/wiki/doc_type)
 * [element_type](https://github.com/Giswater/giswater_dbmodel/wiki/element_type)
 * [man_type_category](https://github.com/Giswater/giswater_dbmodel/wiki/man_type_category)
