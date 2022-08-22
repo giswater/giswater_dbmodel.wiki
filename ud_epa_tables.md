@@ -76,6 +76,8 @@
 * [inp_weir](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_weir)
 * [raingage](https://github.com/Giswater/giswater_dbmodel/wiki/ud_raingage)
 * [rpt_cat_result](https://github.com/Giswater/giswater_dbmodel/wiki/ud_rpt_cat_result)
+* [rpt_inp_arc](https://github.com/Giswater/giswater_dbmodel/wiki/ud_rpt_inp_arc)
+* [rpt_inp_node](https://github.com/Giswater/giswater_dbmodel/wiki/ud_rpt_inp_node)
 
 
 In order to set the properties of final report, options and scenario check the available parameters of config_param_user, section [Epa_user_parameters](https://github.com/Giswater/giswater_dbmodel/wiki/Epa_user_parameters).
