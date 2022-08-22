@@ -24,6 +24,7 @@ To work with all capabilities of Giswater it is mandatory to know all about conf
 * [config_toolbox](https://github.com/Giswater/giswater_dbmodel/wiki/config_toolbox)
 * [config_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/config_typevalue)
 * [config_user_x_expl](https://github.com/Giswater/giswater_dbmodel/wiki/config_user_x_expl)
+* [config_user_x_sector](https://github.com/Giswater/giswater_dbmodel/wiki/config_user_x_sector)
 * [config_visit_class](https://github.com/Giswater/giswater_dbmodel/wiki/config_visit_class)
 * [config_visit_class_x_feature](https://github.com/Giswater/giswater_dbmodel/wiki/config_visit_class_x_feature)
 * [config_visit_class_x_parameter](https://github.com/Giswater/giswater_dbmodel/wiki/config_visit_class_x_parameter)
