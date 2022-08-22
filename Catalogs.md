@@ -36,8 +36,8 @@ Catalogs represent the types of nodes, links and other elements you have in your
 * [man_type_location](https://github.com/Giswater/giswater_dbmodel/wiki/man_type_location)<br/>
 -- 
 * [cat_connec (WS)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_connec)
-* [cat_dscenario (UD)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_dscenario)
-* [cat_mat_roughness (UD)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_roughness)<br/>
+* [cat_dscenario (WS)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_dscenario)
+* [cat_mat_roughness (WS)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_roughness)<br/>
 -- 
 * [cat_connec (UD)](https://github.com/Giswater/giswater_dbmodel/wiki/ud_cat_connec)
 * [cat_dwf_scenario (UD)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_dwf_scenario)
