@@ -7,28 +7,27 @@
 |:---:|:---:|:---:|:---:|
 id |serial4 |Id|
 |result_id| varchar(30)  |Id result||
-arc_id| varchar(16) |Arc Id||
-node_1 |varchar(16)|||
+node_id| varchar(16) |Arc Id||
+elevation |numeric(12, 3)|||
 |node_2| varchar(16)|||
-|arc_type| varchar(30)|||
-|arccat_id| varchar(30)|||
-|epa_type| varchar(16)|||
-|sector_id| int4|||
-|state| int2|||
-|state_type| int2|||
-|annotation| varchar(254)|||
-|diameter| numeric(12, 3)||| 
-|roughness| numeric(12, 6)|||
-|length| numeric(12, 3)||| 
-|status| varchar(18)||| 
-|the_geom| (linestring, 25831)||| 
-|expl_id| int4|||
-|flw_code| text||| 
-|minorloss| numeric(12, 6)||| 
-|addparam |text |||
-|arcparent| varchar(16)||| 
-|dma_id| int4||| 
-|presszone_id| text||| 
+|elevation| numeric(12, 3)|Elevation of the node||
+|elev| numeric(12, 3)||| 
+|node_type |varchar(30)||| 
+|nodecat_id| varchar(30)||| 
+|epa_type| varchar(16)||| 
+|sector_id| int4||| 
+|state |int2||| 
+|state_type| int2||| 
+|annotation |varchar(254)|||
+|demand |float8 |||
+|the_geom public.geometry(point, 25831) NULL,
+|expl_id| int4 |||
+|pattern_id |varchar(16)||| 
+|addparam| text||| 
+|nodeparent |varchar(16)||| 
+|arcposition| int2 |||
+|dma_id |int4||| 
+|presszone_id |text|||
 |dqa_id| int4||| 
 |minsector_id| int4||| 
-|age| int4 |||
+|age| int4||| 
