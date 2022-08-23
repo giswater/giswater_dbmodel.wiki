@@ -37,3 +37,4 @@ id |serial4 |Id|
 |flap |varchar(3)||| 
 |seepage| numeric(12, 4)||| 
 |age| int4||| 
+|culvert| character varying(10)||| 
