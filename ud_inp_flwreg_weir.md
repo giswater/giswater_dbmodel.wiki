@@ -20,3 +20,6 @@ Identifies each weir of the drainage system, which acts as flow regulator.
 |geom3 | numeric(12,4) |Geometry of weir | | | 
 |geom4 | numeric(12,4) | Geometry of weir| | | 
 |surcharge | character varying(3) |YES if the weir can surcharge, NO if it cannot |`[YES, NO]` | |  
+|road_width|float||||
+|road_surf|varchar(16)||||
+|coef_curve|float||||
