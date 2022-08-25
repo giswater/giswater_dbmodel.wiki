@@ -7,7 +7,7 @@ Identifies each weir of the drainage system, which acts as flow regulator.
 |id | serial | Id| | |
 |node_id | character varying(16)|id of node | | |   
 |to_arc | character varying(16) |Id of arc that indicates flow direction| | |   
-|flwreg_id | smallint | Id of flow regulator| | |   
+|order_id| smallint | Id of flow regulator| | |   
 |flwreg_length | double precision | Length of flow regulator| | |    
 |weir_type | character varying(18) |Type of weir, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as _inp_value_weirs_| `[SIDEFLOW, TRANSVERSE, TRAPEZOIDAL, V-NOTCH]`| |   
 |offset | numeric(12,4) |Amount that the weir is offset above the invert of inlet node | | | 
