@@ -43,5 +43,4 @@ Catalog of system parameters, which may be set by user.
 | dv_isnullvalue | boolean | If true, empty value is allowed   | `TRUE`||
 | stylesheet | json | Json type field that allows graphical customization of the label |`{"label":"color:red; font-weight:bold"}` ||
 | placeholder | text | Placeholder with data format | `24`||
-| epaversion | text | Epa version, form parameters related to formname epaoptions | `{"from":"2.0.12", "to":null, "language":"english"}`||
 | source| text| Parameter source | `giswater`|`[giswater]`|
