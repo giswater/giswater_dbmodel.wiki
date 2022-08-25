@@ -11,3 +11,4 @@ Catalog of scenarios for dry weather flows.
   enddate | timestamp without time zone|End date of scenario|`2021-12-31`|
   observ | text| Description | 
 | expl_id| integer| Exploitation Id |
+| log| text|  |
