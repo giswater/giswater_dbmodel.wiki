@@ -23,3 +23,4 @@ Identifies each weir of the drainage system, which acts as flow regulator.
 |road_width|float||||
 |road_surf|varchar(16)||||
 |coef_curve|float||||
+|nodarc_id|varchar(20)||||
