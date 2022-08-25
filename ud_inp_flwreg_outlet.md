@@ -15,3 +15,4 @@ Identifies each outlet flow control device of the drainage system, which acts as
 |cd1 | numeric(12,4)| Coefficient and exponent, respectively, of a power function that relates outflow| | |   
 |cd2 | numeric(12,4)| coefficient and exponent, respectively, of a power function that relates outflow| | |   
 |flap | character varying(3)|YES if flap gate present to prevent reverse flow, NO if not | `[YES, NO]` | |  
+|nodarc_id| varchar(20)| | | |  
