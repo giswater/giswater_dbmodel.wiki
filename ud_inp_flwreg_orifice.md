@@ -20,3 +20,4 @@ Identifies each orifice of the drainage system, which acts as flow regulator.
 |geom3 | numeric(12,4) | Geometry of orifice| | |   
 |geom4 | numeric(12,4) | Geometry of orifice| | | 
 |close_time| integer | | | | 
+|nodarc_id | varchar(20)| | | | 
