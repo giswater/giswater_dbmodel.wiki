@@ -38,3 +38,4 @@ id |serial4 |Id|
 |seepage| numeric(12, 4)||| 
 |age| int4||| 
 |culvert| character varying(10)||| 
+|flw_code| isUtils||| 
