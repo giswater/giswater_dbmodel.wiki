@@ -4,7 +4,6 @@ Supplement to inp_junction section for defining multiple water demands at juncti
 
 | Column name | Data type | Description | Example |
 |:---:|:---:|:---:|:---:|
-|id | integer | Id| | | 
 |feature_id | character varying(16) | Id of feature| | | 
 |demand | numeric(12,6) | Water demand value  |`8.000` | | 
 |pattern_id | character varying(16) | Id of pattern, defined on [inp_pattern](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_pattern)|`pattern_03` | | 
