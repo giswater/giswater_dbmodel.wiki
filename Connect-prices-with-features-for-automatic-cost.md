@@ -1,7 +1,7 @@
 There few things to know.
 
 ## Mains
-Giswater connects prices with feature elements trhough catalogs. Only the information related to dimensions (depth or length) is captured from feature. The rest of data comes from catalogs 
+Giswater connects prices with feature elements through catalogs. Only the information related to dimensions (depth or length) is captured from feature. The rest of data comes from catalogs 
 
 First of all, prices data (blue ones on image below) comes from plan_prices tables. After fill prices on cat_soil, cat_arc and cat_pavement you only need to fill geometry data (black ones) to work with cross-section:</p>
 <p align="left">
