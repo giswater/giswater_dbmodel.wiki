@@ -3,7 +3,7 @@ If you are willing to collaborate with the Giswater project you can do it in fou
 * Developer: Are you interested in being part of a growing community? Get in touch with us and we will explain how to participate in the community: info@giswater.org
 * Website: If you are interested in translations of the website into your language, please contact: info@giswater.org
 * User's Manual: The user manual is being updated on [github](https://github.com/Giswater/docs). If you are interested in collaborating with the translation, you are invited to do so using the common Github protocol.<br>
-* Software: The only piece of software that you are invited to translate using Github are the QGIS [templates](https://github.com/Giswater/giswater_qgis_plugin/tree/dev-3.5/i18n)  (project and composers).You can do it using Github's pull request protocol.
+* Software: The only piece of software that you are invited to translate using Github are the QGIS [templates](https://github.com/Giswater/giswater_qgis_plugin/tree/dev-3.5/i18n)  (project and composers). You can do it using Github's pull request protocol.
 To translate the remaining pieces of the Giswater software, we have developed an easy to translate environment. If you are interested in participating, contact info@giswater.org.<br>
 
 ## Forum
