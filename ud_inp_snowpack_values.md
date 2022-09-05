@@ -6,7 +6,7 @@ Specifies external hydrographs and pollutographs that enter the drainage system 
 |:---:|:---:|:---:|
 |id| int4| Autonumeric id of the table|
 |snow_id| varchar(16)|Snow id related to inp_snowpack table|
-|snow_type| varchar(16)|Type of snow related to inp_typevalue > inp_typevalue_snow values|
+|snow_type| varchar(16)|Snow type, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as _inp_typevalue_snow_|
 |value_1| numeric(12, 3)||
 |value_2| numeric(12, 3)||
 |value_3| numeric(12, 3)||
