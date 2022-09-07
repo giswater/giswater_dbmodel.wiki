@@ -10,4 +10,4 @@ Describes how a quantity varies over time.
 |idval | character varying(50)| Value corresponding to given date and time.| | |   
 |fname | character varying(254)| SWMM can use file time series which has many opportunities for digital twins among others.| | |   
 |inp_timeseries| integer| Id sector| | | 
-|log| text| | | | 
+|log| text| Output information| | | 
