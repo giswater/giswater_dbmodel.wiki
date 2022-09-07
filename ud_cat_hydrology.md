@@ -10,4 +10,4 @@ Catalog of water flows that enters naturally into the system
 | text | character varying(255) |Description| | | 
 | active | boolean | If true, catalog value is being used |`TRUE` |
 | expl_id| integer| Exploitation Id | |
-| log| text|  | |
+| log| text| Output information | |
