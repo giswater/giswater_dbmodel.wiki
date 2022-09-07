@@ -5,7 +5,7 @@ Identifies each subcatchment within the study area. Subcatchments are land area 
 | Column name | Data type | Description | Domain values |
 |:---:|:---:|:---:|:---:|
 |dscenario_id | int4 |Id of dscenario | | |
-|node_id| varchar(50) |Node id  | | |
+|node_id| varchar(50) |Id of node| | |
 |elev| numeric(12, 3)|Elevation at which the element is located|| 
 |ymax| numeric(12, 3)|Depth of the element||
 |storage_type| varchar(18)|Type of storage, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as inp_typevalue_storage|`FUNCTIONAL, TABULAR` |
