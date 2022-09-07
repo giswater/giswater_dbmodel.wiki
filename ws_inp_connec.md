@@ -9,4 +9,4 @@ Defines connection nodes contained in the network
 |peak_factor| numeric(12,4)| Ratio of the maximum flow to the average daily flow in a water system used in calculation of water balances||
 |custom_roughness| double precision| Customized roughness||
 |custom_length| double precision| Customized length||
-|custom_dint| double precision| ||
+|custom_dint| double precision|Customized interior diameter ||
