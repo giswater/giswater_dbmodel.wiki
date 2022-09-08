@@ -12,3 +12,4 @@ Catalog of system processes executed inside different functions of giswater.
 | parameters | json |Additional parameters | ||
 | source| text| Process source | ||
 | isaudit| boolean| | ||
+| fprocess_type| text| | ||
