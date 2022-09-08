@@ -32,3 +32,4 @@ Catalog of arcs, which defines its basic characteristics.
 | label | character varying(255) | Label visualized on QGIS | |
 | shape | character varying(30) | Shape of arc, defined on [cat_arc_shape](https://github.com/Giswater/giswater_dbmodel/wiki/cat_arc_shape) | `CIRCULAR`|
 | acoeff | double precision | Coefficient for calculating the replacement value | |
+| connect_cost| text |  | |
