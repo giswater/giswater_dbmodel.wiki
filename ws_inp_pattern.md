@@ -9,3 +9,4 @@ Defines time patterns
 |tscode | text | The timeseries code from another system| | |   
 |tsparameters | json |Additional parameters for the timeseries | | |  
 |sector_id | character varying(16) |Id of hydraulic sector related to the rule | | |   
+|log| text | | | |  
