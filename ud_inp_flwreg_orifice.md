@@ -10,7 +10,7 @@ Identifies each orifice of the drainage system, which acts as flow regulator.
 |order_id| smallint | Id of flow regulator| | |   
 |flwreg_length | double precision | Length of flow regulator| | |   
 |ori_type | character varying(18) | Type of orifice, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as _inp_typevalue_orifice_| `[BOTTOM, SIDE]`| |   
-|offset | numeric(12,4) | Amount that a Side Orifice’s bottom or the position of a Bottom Orifice is offset above the invert of inlet node | | | 
+|offsetval| numeric(12,4) | Amount that a Side Orifice’s bottom or the position of a Bottom Orifice is offset above the invert of inlet node | | | 
 |cd | numeric(12,4) | Discharge coefficient | | |   
 |orate | numeric(12,4) | Time in decimal hours to open a fully closed orifice| | | 
 |flap | character varying(3) |YES if flap gate present to prevent reverse flow, NO if not | `[YES, NO]` | |  
