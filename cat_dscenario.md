@@ -12,3 +12,4 @@ Catalog of consumption demand alternatives.
 |parent_id| integer||
 |dscenario_type| text|Type of alternative|
 | active | boolean | If true, catalog value is being used |
+| log| text| |
