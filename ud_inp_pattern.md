@@ -9,3 +9,4 @@ Specifies time pattern of dry weather flow or quality in the form of adjustment 
 |observ | text |Description | | |
 |tsparameters | json | | | |  
 |expl_id| integer | Indicates which exploitation it is assigned to| | |  
+|log| text| | | |  
