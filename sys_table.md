@@ -8,7 +8,7 @@ System catalog of tables, with its permission definition.
 | id| text | Name of the table or view |`anl_arc` ||
 | descript | text |Description  | `Table with the results of the topology process of arcs`||
 | sys_role | character varying(30)|  Role permissions, that set edition access to the table on DB , defined on [sys_role](https://github.com/Giswater/giswater_dbmodel/wiki/sys_role)  |`role_edit` ||
-| sys_criticity | smallint | Table criticity on DB (0 - irrelevant, 1 - important, 2 - essential)| `2`||
+| criticity| smallint | Table criticity on DB (0 - irrelevant, 1 - important, 2 - essential)| `2`||
 | qgis_role| character varying(30) |  Role permissions, that set edition access to the table on qgis, defined on [sys_role](https://github.com/Giswater/giswater_dbmodel/wiki/sys_role)  | `role_admin`||
 | qgis_criticity | smallint | Table criticity on qgis (0 - irrelevant, 1 - important, 2 - essential) |`2`| |
 | qgis_message | text| Qgis error message |`Cannot manage arc catalog` ||
