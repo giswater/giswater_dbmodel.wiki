@@ -11,3 +11,5 @@ Defines each junction properties in the selected alternative.
 | ysur | numeric(12,4) |Maximum additional head above ground elevation that manhole junction can sustain under surcharge conditions | | | 
 | apond| numeric(12,4) | Area subjected to surface ponding once water depth exceeds| | |   
 | outfallparam| json |Parameters of junction in case it is an outfall (works only when it's a sink node and this column is not null) | | | 
+| elev| float |Elevation | | |
+| ymax| float || | |
