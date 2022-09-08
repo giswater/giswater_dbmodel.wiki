@@ -67,6 +67,7 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  adate | text | Amortitation date| |
 |  adescript | text |Amortitation descript| |
   asset_id| character varying(50)| Id of a financial asset | |
+|  pavcat_id| varchar(30) | Pavement catalog| |
 
 ## Man tables:
 * [man_pipe](https://github.com/Giswater/giswater_dbmodel/wiki/man_pipe)
