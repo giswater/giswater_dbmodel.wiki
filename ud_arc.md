@@ -75,6 +75,7 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  insert_user | character varying(50) | User that inserted data | |  
 |  district_id | integer | District in which element is located, defined on [ext_district](https://github.com/Giswater/giswater_dbmodel/wiki/ext_district) | |
   asset_id| character varying(50)| Id of a financial asset | |
+|  pavcat_id| character varying(30) | Pavement catalog | | 
 
 ## Man tables:
 * [man_conduit](https://github.com/Giswater/giswater_dbmodel/wiki/man_conduit)
