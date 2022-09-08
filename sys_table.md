@@ -17,3 +17,4 @@ System catalog of tables, with its permission definition.
 | notify_action | json | Definition of the refresh data notification on qgis | `[{"channel":"desktop","name":"refresh_attribute_table", "enabled":"true", "trg_fields":"id","featureType":["arc", "node", "connec"]}]` ||
 | isaudit | boolean | If true, audit of all actions on the table is enabled. Requieres creating addiotional audit schema and functions that control the process |`TRUE` | |
 | keepauditdays | integer | Number of days for which audit data for the table is saved | `10`| |
+| style_id| integer |  | | |
