@@ -10,7 +10,7 @@ Identifies each weir of the drainage system, which acts as flow regulator.
 |order_id| smallint | Id of flow regulator| | |   
 |flwreg_length | double precision | Length of flow regulator| | |    
 |weir_type | character varying(18) |Type of weir, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as _inp_value_weirs_| `[SIDEFLOW, TRANSVERSE, TRAPEZOIDAL, V-NOTCH]`| |   
-|offset | numeric(12,4) |Amount that the weir is offset above the invert of inlet node | | | 
+|offsetval| numeric(12,4) |Amount that the weir is offset above the invert of inlet node | | | 
 |cd | numeric(12,4) | Weir discharge coefficient | | | 
 |ec | numeric(12,4) | Number of end contractions for transverse or trapezoidal weir| | | 
 |cd2 | numeric(12,4) | Discharge coefficient for triangular ends of a trapezoidal weir| | | 
