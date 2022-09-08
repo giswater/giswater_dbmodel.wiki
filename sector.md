@@ -16,6 +16,7 @@ sector_type | character varying(16) |Type of sector, defined on [edit_typevalue]
 grafconfig | json | Definition of a zone header (nodeParent) and a direction of a flow(toArc). Necessary in order to perform dynamic zonification process | `{"use":[{"nodeParent":"10280", "toArc":[2092]}], "ignore":[]}`| |
 stylesheet | json | Definition of a style applied on a qgis layer after executing dynamic zonification process |`{"color":[251,181,174], "featureColor":"251,181,174"}` | | 
 active | boolean | If true, zone is being used on the system| `TRUE`| |   
+|parent_id| integer| Id of parent|| |
 ## Fields for UD Projects:
 
 | Column name | Data type | Description | Example |
@@ -26,5 +27,6 @@ macrosector_id | integer | Id of zone group, defined on [macrosector](https://gi
 descript | text | Description| | |  
 undelete | boolean | If true, zone can't be deleted|`TRUE` | |  
 the_geom | geometry(MultiPolygon,SRID) |Multi polygon geometry of zone | | | 
-active | boolean | If true, zone is being used on the system| `TRUE`| |   
+active | boolean | If true, zone is being used on the system| `TRUE`| | 
+|parent_id| integer| Id of parent|| |  
 
