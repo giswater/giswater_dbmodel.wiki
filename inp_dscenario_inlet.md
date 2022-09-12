@@ -13,6 +13,6 @@ Defines inlet nodes contained in the network.
 |minvol| numeric(12,4)|Minimum volume of water in the inlet|`0.00`|
 |curve_id| character varying(16)|Id of curve, defined on [inp_curve](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_curve)||
 |overflow| double precision|||
-|head| double precision|||
+|head| double precision|Hydraulic head (elevation + pressure head) of water in the reservoir||
 |pattern_id| varchar(16)|Id of pattern, defined on [inp_pattern](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_pattern) ||
 
