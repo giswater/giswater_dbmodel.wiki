@@ -29,4 +29,5 @@ undelete | boolean | If true, zone can't be deleted|`TRUE` | |
 the_geom | geometry(MultiPolygon,SRID) |Multi polygon geometry of zone | | | 
 active | boolean | If true, zone is being used on the system| `TRUE`| | 
 |parent_id| integer| Id of parent|| |  
+|pattern_id| varchar(20)| Id of pattern|| |
 
