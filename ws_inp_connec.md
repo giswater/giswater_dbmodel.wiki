@@ -10,3 +10,4 @@ Defines connection nodes contained in the network
 |custom_roughness| double precision| Customized roughness||
 |custom_length| double precision| Customized length||
 |custom_dint| double precision|Customized interior diameter ||
+|status|varchar(16)| ||
