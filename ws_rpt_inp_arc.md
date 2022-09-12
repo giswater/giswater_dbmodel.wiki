@@ -33,4 +33,3 @@ node_1 |varchar(16)|||
 |minsector_id| int4||| 
 |age| int4 |||
 |culvert| character varying(10)  |||
-|presszone_id| text |Presszone Id||
