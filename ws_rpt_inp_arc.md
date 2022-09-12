@@ -27,9 +27,9 @@ node_1 |varchar(16)|||
 |minorloss| numeric(12, 6)||| 
 |addparam |text |||
 |arcparent| varchar(16)||| 
-|dma_id| int4||| 
-|presszone_id| text||| 
-|dqa_id| int4||| 
-|minsector_id| int4||| 
+|dma_id| int4|DMA Id|| 
+|presszone_id| text|Presszone Id|| 
+|dqa_id| int4|DQA Id|| 
+|minsector_id| int4|Minsector Id|| 
 |age| int4 |||
 |culvert| character varying(10)  |||
