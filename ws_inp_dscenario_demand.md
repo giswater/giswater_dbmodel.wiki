@@ -11,7 +11,7 @@ Supplement to inp_junction section for defining multiple water demands at juncti
 |demand | numeric(12,6) | Water demand value  |`8.000` | | 
 |pattern_id | character varying(16) | Id of pattern, defined on [inp_pattern] (https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_pattern)|`pattern_03` | | 
 |demand_type | character varying(18) | Type of demand, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as _inp_value_demandtype_| `NODE ESTIMATED`| | 
-|source| text|||
+|source| text|Process source||
 
 
 
