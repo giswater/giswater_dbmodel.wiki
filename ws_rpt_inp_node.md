@@ -20,7 +20,7 @@ elevation |numeric(12, 3)|||
 |state_type| int2||| 
 |annotation |varchar(254)|||
 |demand |float8 |||
-|the_geom public.geometry(point, 25831) NULL,
+|the_geom| public.geometry||| 
 |expl_id| int4 |||
 |pattern_id |varchar(16)||| 
 |addparam| text||| 
