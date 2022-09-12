@@ -39,3 +39,4 @@ id |serial4 |Id|
 |age| int4||| 
 |culvert| character varying(10)||| 
 |flw_code| isUtils||| 
+|dma_id| integer|Id of DMA|| 
