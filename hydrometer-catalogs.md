@@ -5,6 +5,7 @@ Definition of different tipes of hydrometers.
 | id| integer| Id | `1` |
 | code| character varying (16) |  Internal code of a type| `mechanic, electronic` |
 | observ| character varying (100) | Description of a type|  |
+| pattern_id| varchar(16) | Id of pattern|  |
 
 ### ext_cat_hydrometer:
 Definition of different catalogs of hydrometers.
