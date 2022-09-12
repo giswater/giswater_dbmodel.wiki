@@ -8,9 +8,8 @@
 id |serial4 |Id|
 |result_id| varchar(30)  |Id result||
 node_id| varchar(16) |Arc Id||
-elevation |numeric(12, 3)|||
+elevation |numeric(12, 3)|Elevation of the node||
 |node_2| varchar(16)|||
-|elevation| numeric(12, 3)|Elevation of the node||
 |elev| numeric(12, 3)||| 
 |node_type |varchar(30)||| 
 |nodecat_id| varchar(30)||| 
@@ -26,8 +25,8 @@ elevation |numeric(12, 3)|||
 |addparam| text||| 
 |nodeparent |varchar(16)||| 
 |arcposition| int2 |||
-|dma_id |int4||| 
-|presszone_id |text|||
-|dqa_id| int4||| 
-|minsector_id| int4||| 
+|dma_id |int4|DMA id|| 
+|presszone_id |text|Presszone id||
+|dqa_id| int4|DQA id|| 
+|minsector_id| int4|Minsector id|| 
 |age| int4||| 
