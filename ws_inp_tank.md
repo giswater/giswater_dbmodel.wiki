@@ -10,4 +10,5 @@ Defines all tank nodes contained in the network.
 |maxlevel | numeric(12,4) |Maximum height of the water surface from the bottom that must be kept  | | |    
 |diameter | numeric(12,4) |Inlet diameter | | |    
 |minvol | numeric(12,4) | Minimum volume of water in the inlet| | |    
-|curve_id | character varying(16) |Id of curve, defined on [inp_curve](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_curve)  | | |     
+|curve_id | character varying(16) |Id of curve, defined on [inp_curve](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_curve)  | | | 
+|overflow| varchar(3) | Minimum volume of water in the inlet| | |    
