@@ -1,5 +1,5 @@
 ## Description:
-Supplement to inp_junction section for defining multiple water demands at junction nodes
+
 ## Fields:
 
 | Column name | Data type | Description | Example |
