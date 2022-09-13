@@ -1,5 +1,5 @@
 ## Description:
-Defines scale-independent LID controls that can be deployed within subcatchments.
+
 ## Fields:
 
 | Column name | Data type | Description | Domain values|
