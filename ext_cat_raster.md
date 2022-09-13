@@ -6,7 +6,7 @@ Catalog of raster types.
 
 | Column name | Data type | Description |
 |:---:|:---:|:---:|
-id | character varying(16) | Id | |  
+id | text | Id | |  
 code | character varying(30) | Code  | | 
 alias | character varying(50) | Name of the raster| | 
 raster_type | character varying(30) |Type of data | | 
