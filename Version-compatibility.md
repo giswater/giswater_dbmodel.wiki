@@ -13,7 +13,7 @@ Here you can find the version compatibility table of Giswater working with QGIS 
 <tbody>
 
 <tr>
-<td rowspan="2">Version</td>
+<td rowspan="2"> Giswater Version</td>
 <td colspan="3" align ="center">Supported versions</td>
 <td colspan="3" align ="center">Supported versions</td>
 <td colspan="3" align ="center">Supported versions</td>
@@ -39,7 +39,7 @@ Here you can find the version compatibility table of Giswater working with QGIS 
 </tr>
 
 <tr>
-<td align ="center">3.5</td>
+<td align ="center">3.4</td>
 <td align ="center">3.10</td>
 <td align ="center">3.99</td>
 <td align ="center">3.16</td>
