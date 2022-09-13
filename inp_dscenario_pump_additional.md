@@ -1,5 +1,5 @@
 ## Description:
-Defines additional pumps contained in the network, in case of installation with multiple pumps.
+Defines the dscenario with additional pumps contained in the network, in case of installation with multiple pumps.
 
 ## Fields:
 
