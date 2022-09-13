@@ -1,5 +1,5 @@
 ## Description:
-Defines tank nodes properties in the selected consumption demand alternative.
+Defines the dscenario tanks nodes properties in the selected consumption demand alternative.
 
 ## Fields:
 
