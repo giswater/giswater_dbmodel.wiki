@@ -1,5 +1,5 @@
 ## Description:
-Defines junction nodes contained in the network.
+Defines junction nodes contained in the network through the dscenarios.
 ## Fields:
 
 | Column name | Data type | Description | Example |
