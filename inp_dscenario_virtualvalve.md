@@ -1,5 +1,5 @@
 ## Description:
-Defines all control virtual valve represented as arcs, contained in the network.
+
 
 ## Fields:
 
