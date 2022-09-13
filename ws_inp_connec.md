@@ -1,5 +1,5 @@
 ## Description:
-Defines connection nodes contained in the network
+
 ## Fields:
 | Column name | Data type | Description | Example |
 |:---:|:---:|:---:|:---:|
