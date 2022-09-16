@@ -70,7 +70,7 @@ Inserting, updating and deleting data using views (parent view - **ve_connec** o
 |  adescript | text |Amortitation descript| |
 |  accessibility | smallint | Accessibility of an element| | 
   asset_id| character varying(50)| Id of a financial asset | |
-|epa_type| text| Type of element in the EPA world | |
+|epa_type| text| Connec type related to EPA classification, defined on [sys_feature_epa_type](https://github.com/Giswater/giswater_dbmodel/wiki/sys_feature_epa_type) | | | |    | |
 
 
 ## Man tables:
