@@ -10,5 +10,5 @@
 |custom_roughness| double precision| Customized roughness||
 |custom_length| double precision| Customized length||
 |custom_dint| double precision|Customized interior diameter ||
-|status|varchar(16)| ||
-|minorloss|float| ||
+|status|varchar(16)|Status of connec pipe, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as inp_value_status_pipe |`OPEN`|
+|minorloss|float| Lower loss coefficient associated with curves, direction changes, etc.||
