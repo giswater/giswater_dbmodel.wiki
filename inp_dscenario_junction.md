@@ -1,5 +1,5 @@
 ## Description:
-Defines junction nodes contained in the network through the dscenarios.Data is related to a selected dscenario.
+Defines junction nodes contained in the network through the dscenarios. Data is related to a selected dscenario.
 ## Fields:
 
 | Column name | Data type | Description | Example |
