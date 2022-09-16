@@ -1,5 +1,5 @@
 ## Description:
-Defines the dscenario connection nodes contained in the network 
+Defines the dscenario connection nodes contained in the network. Data is related to a selected dscenario.
 ## Fields:
 | Column name | Data type | Description | Example |
 |:---:|:---:|:---:|:---:|
