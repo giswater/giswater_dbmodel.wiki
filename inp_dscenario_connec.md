@@ -10,6 +10,6 @@ Defines the dscenario connection nodes contained in the network. Data is related
 |peak_factor| numeric(12,4)|Ratio of the maximum flow to the average daily flow in a water system used in calculation of water balances||
 |status| varchar(16)|Status of pipe, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as _inp_value_status_pipe_|`CLOSED, CV, OPEN`|
 |minorloss| float|Lower loss coefficient associated with curves, direction changes, etc.||,
-|custom_roughness| float|double precision| Customized roughness||
-|custom_length| float|double precision| Customized length||
+|custom_roughness| float|Customized roughness||
+|custom_length| float| Customized length||
 |custom_dint| float|Customized interior diameter||
