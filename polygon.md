@@ -6,7 +6,7 @@
 | Column name | Data type | Description | Example | 
 |:---:|:---:|:---:|:---:|
 sys_type |varchar(30) ||
-|"text"| text  |||
+|text| text  |||
 |the_geom| public.geometry(multipolygon, 25831)||| 
 |undelete| bool||| 
 |tstamp| timestamp||| 
