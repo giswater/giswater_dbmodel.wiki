@@ -19,6 +19,6 @@ Defines conduit arc properties in the selected alternative.
 |q0 | numeric(12,4)| Flow in conduit at start of simulation| | |  
 |qmax | numeric(12,4)|Maximum flow allowed in the conduit | | |  
 |seepage | numeric(12,4)|Seepage losses for conduits | | |  
-|elev 1| numeric(12, 3)|Elevation 1 | | | 
-|elev 2| numeric(12, 3)|Elevation 2 | | | 
+|elev1| numeric(12, 3)|Elevation 1 | | | 
+|elev2| numeric(12, 3)|Elevation 2 | | | 
  
