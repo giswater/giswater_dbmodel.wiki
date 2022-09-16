@@ -1,5 +1,5 @@
 ## Description:
-
+Defines EPA details of all connection links contained in the network.
 ## Fields:
 | Column name | Data type | Description | Example |
 |:---:|:---:|:---:|:---:|
