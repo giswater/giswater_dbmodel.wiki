@@ -1,5 +1,5 @@
  ## Description:
-Defines dscenario inlet nodes contained in the network.
+Defines dscenario inlet nodes contained in the network. Data is related to a selected dscenario.
 ## Fields:
 
 | Column name | Data type | Description | Example |
