@@ -17,10 +17,10 @@ node_id| varchar(16) |Arc Id|
 |sector_id| int4|Id of a hydraulic sector, defined on [sector](https://github.com/Giswater/giswater_dbmodel/wiki/sector)|| 
 |state| int2|Main state of element, defined on [value_state](https://github.com/Giswater/giswater_dbmodel/wiki/value_state)|| 
 |state_type| int2|Substate of element, defined on [value_state_type](https://github.com/Giswater/giswater_dbmodel/wiki/value_state_type)|| 
-|annotation| varchar(254)||| 
-|y0| numeric(12, 4)|||
-|ysur| numeric(12, 4)|||
-|apond| numeric(12, 4)|||
+|annotation| varchar(254)|Description|| 
+|y0| numeric(12, 4)|Water depth at start of simulation||
+|ysur| numeric(12, 4)|Maximum additional head above ground elevation that manhole junction can sustain under surcharge conditions||
+|apond| numeric(12, 4)|Area subjected to surface ponding once water depth exceeds||
 |the_geom| public.geometry(point, 25831)|Point geometry of element|| 
 |expl_id| int4|Id of an exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)||
 |addparam |text||| 
