@@ -28,15 +28,6 @@ Definition of different categories of hydrometers.
 | code| character varying (16) |  Internal code of a category| `industrial, domestic` |
 | observ| character varying (100) | Description of a category|  |
 
-### ext_hydrometer_category_x_pattern:
-Definition of the relation between different categories of hydrometers, time periods and patterns.
-| Column name | Data type | Description |Example|
-|:---:|:---:|:---:|:---:|
-| category_id |character varying(16)| Id of a category, defined on table ext_hydrometer_category
-| period_type |integer| Id of a type of period, defined on table ext_cat_period_type |
-| pattern_id |character varying(16) |Id of a pattern, defined on table [inp_pattern ](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_pattern )|
-| observ |text|Description of the relation|
-
 ### ext_cat_period_type:
 Definition of different types of time periods
 | Column name | Data type | Description |Example|
