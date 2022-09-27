@@ -8,21 +8,21 @@
 id |serial4 |Id|
 |result_id| varchar(30)  |Id result||
 |arc_id| varchar(16) |Arc Id||
-|node_1 |varchar(16)|||
-|node_2 |varchar(16)|||
+|node_1 |varchar(16)|Id of arc's initial node||
+|node_2 |varchar(16)|Id of arc's final node||
 |elevmax1 |numeric(12, 3)||| 
 |elevmax2| numeric(12, 3)||| 
-|arc_type| varchar(30)|||
-|arccat_id| varchar(30)||| 
+|arc_type| varchar(30)|Type of arc||
+|arccat_id| varchar(30)|Id of arc catalog|| 
 |epa_type| varchar(16)||| 
-|sector_id| int4||| 
-|state |int2|||
+|sector_id| int4|Id of a hydraulic sector|| 
+|state |int2|Main state of element||
 |state_type| int2|||
 |annotation| varchar(254)||| 
-|length| numeric(12, 3)||| 
+|length| numeric(12, 3)|Length of arc|| 
 |n |numeric(12, 3)||| 
-|the_geom| public.geometry(linestring, 25831)||| 
-|expl_id| int4||| 
+|the_geom| public.geometry(linestring, 25831)|Line geometry of element|| 
+|expl_id| int4|Id of an exploitation|| 
 |minorloss| numeric(12, 6)||| 
 |addparam| text |||
 |arcparent |varchar(16)||| 
