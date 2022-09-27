@@ -1,4 +1,4 @@
-## Description:
+## Description: Deploys lid controls within specific subcatchment areas.
 
 ## Fields:
 
