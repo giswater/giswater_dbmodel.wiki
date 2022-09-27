@@ -14,17 +14,17 @@ id |serial4 |Id|
 |elevmax2| numeric(12, 3)||| 
 |arc_type| varchar(30)|Type of arc||
 |arccat_id| varchar(30)|Id of arc catalog|| 
-|epa_type| varchar(16)||| 
+|epa_type| varchar(16)|Node type related to EPA classification, defined on [sys_feature_epa_type](https://github.com/Giswater/giswater_dbmodel/wiki/sys_feature_epa_type) || 
 |sector_id| int4|Id of a hydraulic sector|| 
 |state |int2|Main state of element||
-|state_type| int2|||
-|annotation| varchar(254)||| 
+|state_type| int2|Substate of element, defined on [value_state_type](https://github.com/Giswater/giswater_dbmodel/wiki/value_state_type)||
+|annotation| varchar(254)|Description|| 
 |length| numeric(12, 3)|Length of arc|| 
 |n |numeric(12, 3)||| 
 |the_geom| public.geometry(linestring, 25831)|Line geometry of element|| 
 |expl_id| int4|Id of an exploitation|| 
 |minorloss| numeric(12, 6)|Lower loss coefficient associated with curves, direction changes, etc.|| 
-|addparam| text |||
+|addparam| text |Additional parameters||
 |arcparent |varchar(16)||| 
 |q0 |float8||| 
 |qmax |float8||| 
