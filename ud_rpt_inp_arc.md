@@ -26,17 +26,16 @@ id |serial4 |Id|
 |minorloss| numeric(12, 6)|Lower loss coefficient associated with curves, direction changes, etc.|| 
 |addparam| text |Additional parameters||
 |arcparent |varchar(16)||| 
-|q0 |float8||| 
-|qmax |float8||| 
-|barrels| int4||| 
+|q0 |float8|Flow in conduit at start of simulation|| 
+|qmax |float8|Maximum flow allowed in the arc|| 
+|barrels| int4|Number of barrels associated with an arc|| 
 |slope| float8||| 
-|culvert| varchar(10)||| 
-|kentry| numeric(12, 4)||| 
-|kexit| numeric(12, 4)||| 
-|kavg| numeric(12, 4)||| 
-|flap |varchar(3)||| 
+|culvert| varchar(10)|Code number for the arc’s inlet geometry if it is an arc subject to possible inlet flow control|| 
+|kentry| numeric(12, 4)|Entrance minor head loss coefficient|| 
+|kexit| numeric(12, 4)|Exit minor head loss coefficient|| 
+|kavg| numeric(12, 4)|Average minor head loss coefficient across length of the arc|| 
+|flap |varchar(3)|YES if arc has a flap valve that prevents back flow, NO otherwise.|`[YES, NO]`| 
 |seepage| numeric(12, 4)||| 
 |age| int4||| 
-|culvert| character varying(10)||| 
 |flw_code| isUtils||| 
 |dma_id| integer|Id of DMA|| 
