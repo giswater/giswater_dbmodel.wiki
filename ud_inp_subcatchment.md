@@ -35,6 +35,6 @@ Identifies each subcatchment within the study area. Subcatchments are land area 
 |hydrology_id | integer| Id of hydrology, defined on [cat_hydrology](https://github.com/Giswater/giswater_dbmodel/wiki/cat_hydrology) | | |
 |the_geom | geometry(MultiPolygon,SRID) | Multi polygon geometry of subcatchment| | |
 |descript | text| Description| | |  
-|nperv_pattern_id|varchar(16)|||
-|dstore_pattern_id|varchar(16)|||
-|infil_pattern_id|varchar(16)|||
+|nperv_pattern_id|varchar(16)|Pattern for different subcatchment areas||
+|dstore_pattern_id|varchar(16)|Depression storage pattern||
+|infil_pattern_id|varchar(16)|Infiltration||
