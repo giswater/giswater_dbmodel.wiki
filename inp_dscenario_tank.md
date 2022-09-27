@@ -13,4 +13,4 @@ Defines the dscenario tanks nodes properties in the selected consumption demand 
 |diameter | numeric(12,4) |Inlet diameter | | |    
 |minvol | numeric(12,4) | Minimum volume of water in the inlet| | |    
 |curve_id | character varying(16) |Id of curve, defined on [inp_curve](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_curve)  | | |     
-|overflow| varchar(3)|Indicates if water overflows the inlet|`Yes`,`No` | |    
+|overflow| varchar(3)|Indicates if water overflows the tank| | |    
