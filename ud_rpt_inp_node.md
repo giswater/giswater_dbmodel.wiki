@@ -8,21 +8,21 @@
 id |serial4 |Id|
 |result_id| varchar(30)  |Id result||
 node_id| varchar(16) |Arc Id|
-| top_elev|numeric(12, 3)|||
-|ymax| numeric(12, 3)||| 
-|elev| numeric(12, 3)|||
-|node_type| varchar(30)|||
-|nodecat_id| varchar(30)|||
-|epa_type| varchar(16)||| 
-|sector_id| int4||| 
-|state| int2||| 
-|state_type| int2||| 
+| top_elev|numeric(12, 3)|Top elevation at which the element is located||
+|ymax| numeric(12, 3)|Depth of the element|| 
+|elev| numeric(12, 3)|Bottom elevation of the element||
+|node_type| varchar(30)|Node type||
+|nodecat_id| varchar(30)|Id of node catalog||
+|epa_type| varchar(16)|Node type related to EPA classification|| 
+|sector_id| int4|Id of a hydraulic sector, defined on [sector](https://github.com/Giswater/giswater_dbmodel/wiki/sector)|| 
+|state| int2|Main state of element, defined on [value_state](https://github.com/Giswater/giswater_dbmodel/wiki/value_state)|| 
+|state_type| int2|Substate of element, defined on [value_state_type](https://github.com/Giswater/giswater_dbmodel/wiki/value_state_type)|| 
 |annotation| varchar(254)||| 
 |y0| numeric(12, 4)|||
 |ysur| numeric(12, 4)|||
 |apond| numeric(12, 4)|||
-|the_geom| public.geometry(point, 25831)||| 
-|expl_id| int4|||
+|the_geom| public.geometry(point, 25831)|Point geometry of element|| 
+|expl_id| int4|Id of an exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)||
 |addparam |text||| 
 |parent| varchar(16)||| 
 |arcposition| int2||| 
