@@ -35,7 +35,7 @@ id |serial4 |Id|
 |kexit| numeric(12, 4)|Exit minor head loss coefficient|| 
 |kavg| numeric(12, 4)|Average minor head loss coefficient across length of the arc|| 
 |flap |varchar(3)|YES if arc has a flap valve that prevents back flow, NO otherwise.|`[YES, NO]`| 
-|seepage| numeric(12, 4)||| 
+|seepage| numeric(12, 4)|Seepage losses for arcs|| 
 |age| int4||| 
 |flw_code| isUtils||| 
 |dma_id| integer|Id of DMA|| 
