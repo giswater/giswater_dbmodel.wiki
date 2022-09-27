@@ -4,7 +4,6 @@ Supplement to inp_junction section for defining multiple water demands at juncti
 
 | Column name | Data type | Description | Example |
 |:---:|:---:|:---:|:---:|
-|id |serial|Id||
 |dscenario_id | integer | Id of demand scenario, defined on [cat_dscenario](https://github.com/Giswater/giswater_dbmodel/wiki/cat_dscenario)|`1` | | 
 |feature_id | character varying(16) | Id of feature| | | 
 |feature_type| character varying(16)|Key word|`NODE, LINK`|
