@@ -23,4 +23,4 @@ Identifies each weir of the drainage system, which acts as flow regulator.
 |road_width|float|Width of roadway and shoulders (feet or meters)|||
 |road_surf| varchar(16)|Surface of the road, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as inp_value_surface |`[PAVED, GRAVEL]` | | 
 |coef_curve|float||||
-|nodarc_id|varchar(20)||||
+|nodarc_id|varchar(20)|Id of nodarc|||
