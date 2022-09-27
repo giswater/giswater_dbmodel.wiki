@@ -9,4 +9,4 @@ Defines time patterns
 |tscode | text | The timeseries code from another system| | |   
 |tsparameters | json |Additional parameters for the timeseries | | |  
 |expl_id| character varying(16) |Indicates which exploitation it is assigned to | | |   
-|log| text | | | |  
+|log| text |Output information | | |  
