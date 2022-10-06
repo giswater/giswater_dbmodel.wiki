@@ -29,5 +29,5 @@ result_id | character varying(30) | Id of a model result| |
   q_timestep | character varying(16) | Time interval between routing of water quality constituent| |
   q_tolerance | character varying(16) |The difference in water quality level below which one can say that one parcel of water is essentially the same as another | |
   cur_user | text  | Name of user| |
-  inpoptions | json | Simulation options| |
+  inp_options | json | Simulation options| |
   stats | json |Result statistics | |
