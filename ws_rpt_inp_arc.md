@@ -16,20 +16,20 @@ node_1 |varchar(16)|Id of arc's initial node||
 |sector_id| int4|Id of a hydraulic sector, defined on [sector](https://github.com/Giswater/giswater_dbmodel/wiki/sector)||
 |state| int2|Main state of element, defined on [value_state](https://github.com/Giswater/giswater_dbmodel/wiki/value_state)||
 |state_type| int2|Substate of element, defined on [value_state_type](https://github.com/Giswater/giswater_dbmodel/wiki/value_state_type)||
-|annotation| varchar(254)|||
-|diameter| numeric(12, 3)||| 
-|roughness| numeric(12, 6)|||
-|length| numeric(12, 3)||| 
+|annotation| varchar(254)|Description||
+|diameter| numeric(12, 3)|Diameter of a pipe|| 
+|roughness| numeric(12, 6)|Roughness value||
+|length| numeric(12, 3)|Length of the pipe|| 
 |status| varchar(18)||| 
-|the_geom| (linestring, 25831)||| 
-|expl_id| int4|||
+|the_geom| (linestring, 25831)|Line geometry of element|| 
+|expl_id| int4|Id of an exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)||
 |flw_code| text||| 
 |minorloss| numeric(12, 6)||| 
-|addparam |text |||
+|addparam |text |Additional parameters||
 |arcparent| varchar(16)||| 
-|dma_id| int4|DMA Id|| 
-|presszone_id| text|Presszone Id|| 
-|dqa_id| int4|DQA Id|| 
-|minsector_id| int4|Minsector Id|| 
-|age| int4 |||
+|dma_id| int4|Id of a district metering area, defined on [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma)|| 
+|presszone_id| text|Id of a pressure zone, defined on [presszone](https://github.com/Giswater/giswater_dbmodel/wiki/presszone)| 
+|dqa_id| int4|Id of a quality sector, defined on [dqa](https://github.com/Giswater/giswater_dbmodel/wiki/dqa)|| 
+|minsector_id| int4|Id of a minimum sector|| 
+|age| int4 |Age of a pipe||
 |culvert| character varying(10)  |||
