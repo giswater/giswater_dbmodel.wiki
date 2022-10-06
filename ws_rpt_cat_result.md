@@ -1,5 +1,5 @@
 ## Description:
-Catalog of EPANET modelling process.
+Catalog of EPANET modeling process.
 
 ## Fields:
 
