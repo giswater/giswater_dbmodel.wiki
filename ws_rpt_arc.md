@@ -1,5 +1,5 @@
 ## Description:
-Catalog of EPANET modelling process.
+Result of EPANET modeling process.
 
 ## Fields:
 | Column name | Data type | Description |
