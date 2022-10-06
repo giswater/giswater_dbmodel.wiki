@@ -24,7 +24,7 @@ elevation |numeric(12, 3)|Elevation of the node||
 |addparam| text|Additional parameters|| 
 |nodeparent |varchar(16)|Id of nodearc created during model exportation|| 
 |arcposition| int2 |||
-|dma_id |int4|DMA id|Id of a district metering area, defined on [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma)| 
+|dma_id |int4|Id of a district metering area, defined on [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma)| |
 |presszone_id |text|Presszone id||
 |  dqa_id | integer |Id of a quality sector, defined on [dqa](https://github.com/Giswater/giswater_dbmodel/wiki/dqa) | |
 |  minsector_id | integer | Id of a minimum sector| |
