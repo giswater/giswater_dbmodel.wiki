@@ -4,7 +4,7 @@ Result of EPANET modeling process - information about energy usage.
 ## Fields:
 | Column name | Data type | Description |
 |:---:|:---:|:---:|
-id |integer||
+id |integer|Id|
 result_id |character varying(30)|Id of the result|
 nodarc_id |character varying(16) |Id of nodearc created during the EPANET exportation|
 usage_fact |numeric| Actual usage|
