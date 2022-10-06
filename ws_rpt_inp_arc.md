@@ -7,15 +7,15 @@
 |:---:|:---:|:---:|:---:|
 id |serial4 |Id|
 |result_id| varchar(30)  |Id result||
-arc_id| varchar(16) |Arc Id||
-node_1 |varchar(16)|||
-|node_2| varchar(16)|||
-|arc_type| varchar(30)|||
-|arccat_id| varchar(30)|||
-|epa_type| varchar(16)|||
-|sector_id| int4|||
-|state| int2|||
-|state_type| int2|||
+arc_id| varchar(16) |Id of arc||
+node_1 |varchar(16)|Id of arc's initial node||
+|node_2| varchar(16)|Id of arc's final node||
+|arc_type| varchar(30)|Id of arc type||
+|arccat_id| varchar(30)|Id of arc catalog, defined on [cat_arc](https://github.com/Giswater/giswater_dbmodel/wiki/cat_arc)||
+|epa_type| varchar(16)|Arc type related to EPA classification, defined on [sys_feature_epa_type](https://github.com/Giswater/giswater_dbmodel/wiki/sys_feature_epa_type)||
+|sector_id| int4|Id of a hydraulic sector, defined on [sector](https://github.com/Giswater/giswater_dbmodel/wiki/sector)||
+|state| int2|Main state of element, defined on [value_state](https://github.com/Giswater/giswater_dbmodel/wiki/value_state)||
+|state_type| int2|Substate of element, defined on [value_state_type](https://github.com/Giswater/giswater_dbmodel/wiki/value_state_type)||
 |annotation| varchar(254)|||
 |diameter| numeric(12, 3)||| 
 |roughness| numeric(12, 6)|||
