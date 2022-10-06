@@ -6,7 +6,7 @@
 | Column name | Data type | Description | Example | 
 |:---:|:---:|:---:|:---:|
 id |serial4 |Id|
-|result_id| varchar(30)  |Id result||
+|result_id| varchar(30)  |Id of the result||
 node_id| varchar(16) |Id of node||
 elevation |numeric(12, 3)|Elevation of the node||
 |elev| numeric(12, 3)||| 
