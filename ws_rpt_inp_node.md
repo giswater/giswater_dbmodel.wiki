@@ -7,26 +7,25 @@
 |:---:|:---:|:---:|:---:|
 id |serial4 |Id|
 |result_id| varchar(30)  |Id result||
-node_id| varchar(16) |Arc Id||
+node_id| varchar(16) |Id of node||
 elevation |numeric(12, 3)|Elevation of the node||
-|node_2| varchar(16)|||
 |elev| numeric(12, 3)||| 
-|node_type |varchar(30)||| 
-|nodecat_id| varchar(30)||| 
-|epa_type| varchar(16)||| 
-|sector_id| int4||| 
-|state |int2||| 
-|state_type| int2||| 
-|annotation |varchar(254)|||
-|demand |float8 |||
-|the_geom| public.geometry||| 
-|expl_id| int4 |||
-|pattern_id |varchar(16)||| 
-|addparam| text||| 
-|nodeparent |varchar(16)||| 
+|node_type |varchar(30)|Type of node|| 
+|nodecat_id| varchar(30)|Id of node catalog, defined on [cat_node](https://github.com/Giswater/giswater_dbmodel/wiki/cat_node)|| 
+|epa_type| varchar(16)|Node type related to EPA classification, defined on [sys_feature_epa_type](https://github.com/Giswater/giswater_dbmodel/wiki/sys_feature_epa_type)  || 
+|sector_id| int4|Id of a hydraulic sector, defined on [sector](https://github.com/Giswater/giswater_dbmodel/wiki/sector)|| 
+|  state | smallint | Main state of element, defined on [value_state](https://github.com/Giswater/giswater_dbmodel/wiki/value_state) | |  
+|  state_type | smallint | Substate of element, defined on [value_state_type](https://github.com/Giswater/giswater_dbmodel/wiki/value_state_type)| |
+|annotation |varchar(254)|Descript ||
+|demand |float8 |Demand value assigned to node||
+|  the_geom | geometry(Point,SRID) | Point geometry of element | |
+|  expl_id | integer | Id of an exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)| |  
+|pattern_id |varchar(16)|Id of pattern assigned to the node|| 
+|addparam| text|Additional parameters|| 
+|nodeparent |varchar(16)|Id of nodearc created during model exportation|| 
 |arcposition| int2 |||
-|dma_id |int4|DMA id|| 
+|dma_id |int4|DMA id|Id of a district metering area, defined on [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma)| 
 |presszone_id |text|Presszone id||
-|dqa_id| int4|DQA id|| 
-|minsector_id| int4|Minsector id|| 
-|age| int4||| 
+|  dqa_id | integer |Id of a quality sector, defined on [dqa](https://github.com/Giswater/giswater_dbmodel/wiki/dqa) | |
+|  minsector_id | integer | Id of a minimum sector| |
+|age| int4|Age of a node|| 
