@@ -6,7 +6,7 @@ Result of EPANET modeling process.
 |:---:|:---:|:---:|
 |id | serial | Id| |
 |result_id | character varying(30) | Id of a model result| |
-|arc_id |character varying(16)||
+|arc_id |character varying(16)|Id of arc|
 |length |numeric|Length of the arc|
 |diameter |numeric|Diameter of the arc|
 |flow |numeric|Calculated flow result|
