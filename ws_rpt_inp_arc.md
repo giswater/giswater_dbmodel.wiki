@@ -20,7 +20,7 @@ node_1 |varchar(16)|Id of arc's initial node||
 |diameter| numeric(12, 3)|Diameter of a pipe|| 
 |roughness| numeric(12, 6)|Roughness value||
 |length| numeric(12, 3)|Length of the pipe|| 
-|status| varchar(18)||| 
+|status| varchar(18)|Status of pipe, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as inp_value_status_pipe|| 
 |the_geom| (linestring, 25831)|Line geometry of element|| 
 |expl_id| int4|Id of an exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)||
 |flw_code| text||| 
