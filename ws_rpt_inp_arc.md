@@ -24,7 +24,7 @@ node_1 |varchar(16)|Id of arc's initial node||
 |the_geom| (linestring, 25831)|Line geometry of element|| 
 |expl_id| int4|Id of an exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)||
 |flw_code| text||| 
-|minorloss| numeric(12, 6)||| 
+|minorloss| numeric(12, 6)|Value of minorloss|| 
 |addparam |text |Additional parameters||
 |arcparent| varchar(16)||| 
 |dma_id| int4|Id of a district metering area, defined on [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma)|| 
