@@ -12,4 +12,4 @@ By default there is a system configuration for import and export inp files, but 
 | querytext | text |Definition of sql query | ||
 | orderby | integer |  Order of reading the configuration by the function|`29` ||
 | addparam | json | Additional parameter | | |
-| active| boolean| Additional parameter |If true, catalog value is being used  | `TRUE`|
+| active| boolean| If true, catalog value is being used | `TRUE`|
