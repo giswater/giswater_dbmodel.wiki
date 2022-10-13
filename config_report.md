@@ -10,3 +10,4 @@ Definition of raports, defined on database as SQL queries, available for user in
 | query_text | text | Field where you write the query through which you want to generate the report | ||
 | sys_role| text|Permission role of the user who has access to report, non-customizable, defined on sys_role| || 
 | active| boolean|If true, catalog value is being used| || 
+| descript| text|| || 
