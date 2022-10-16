@@ -4,8 +4,8 @@ Identifies each gully of the drainage system.
 
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
-gully_id |character varying(16) |Id of gully ||
-outlet_type |character varying(16) |Type of outlet. There are two options: To_network and Sink. Sink means that flow will be losed as sink behaviour ||
+gully_id |character varying (16) |Id of gully ||
+outlet_type |character varying (16) |Type of outlet. There are two options: To_network and Sink. Sink means that flow will be losed as sink behaviour ||
 custom_top_elev |double_precision |Customized top elevation. This value overwrites values on top_elev||
 custom_width|double_precision|Customized width. This value overwrites standard width for gully wich is defined on catalog of grates||
 custom_length|double_precision|Customized length. This value overwrites standard length for gully wich is defined on catalog of grates||
