@@ -5,13 +5,14 @@ Identifies each gully of the drainage system.
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 gully_id |character varying(16) |Id of gully ||
-  isepa |boolean| If true gully is exported to hydraulic model ||
-  efficiency | double precision | Gully efficiency in runoff control| |   
-  y0 | double precision |Water depth at start of simulation | |   
-  ysur | double precision | Maximum additional head above ground elevation that manhole junction can sustain under surcharge conditions| |   
-  custom_n | double precision | Customized manning coefficient (this value overwrites manning’s value defined for material)| |   
-  custom_length | double precision | Customized length of the connection between gully and conduit| |   
-  q0 | double precision |Flow in the connection between gully and the network at start of simulation | |   
-  qmax | double precision| Maximum flow allowed in the connection between gully and the network| |   
-  flap | character varying(3)|YES if gully has a flap valve that prevents back flow, NO otherwise. | |   
-
+outlet_type |character varying(16) |type of outlet-. There are two options: To_network and Sink. Sink means that flow will be losed as sink behaviour ||
+custom_top_elev |double_precision |Customized top elevation. This value overwrites values on top_elev||
+custom_width|double_precision|Customized width. This value overwrites standard width for gully||
+custom_length|double_precision|Customized length. This value overwrites standard length for gully||
+custom_depth|double_precision|Customized depth. This value overwrites standard depth for gully||
+method|Method of calculation for gully used on IBER. There are two options: W/O and UPC METHOD. Weir and orifice method uses weir_cd and orifice_cd and UPC method uses a_param and b_param values. For more information for UPC METHOD: https://upcommons.upc.edu/handle/2117/172466 ||
+weir_cd|double_precision|Weir discharge coeficiend used on gully when W/O method is used||
+orifice_cd|double_precision|Orifice discharge coeficiend used on gully when W/O method is used||
+custom_a_param|double_precision|A parameter used on gully when UPC method is used||
+custom_b_param|double_precision|B parameter used on gully when UPC method is used||
+efficiency | double precision | Gully efficiency when runoff control||
