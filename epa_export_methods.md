@@ -22,4 +22,4 @@ Giswater create inp file with all information that SWMM needs to run model
 ### 1D/2D SWMM-IBER COUPLED MODEL
 Giswater creates two files to load on IBER:
   - INP file wich only will be used the hydraulic data, not rainfall or hydrologic data will be used because this informations need to be created on IBER
-  - Gully file wich has the information tha IBER need to manage with gullys
+  - Gully file wich has the information that IBER need to manage with gullys
