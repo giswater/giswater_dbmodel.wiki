@@ -5,7 +5,7 @@
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 |node_id| varchar(16)|Id of node| | | 
-|cat_period_id| varchar(16)| | | | 
+|cat_period_id| varchar(16)|Id of a period | | | 
 |value| double| | | | 
 |value_type| integer|Type of the collected data | | | 
 |value_status| integer|Status of the collected data | | | 
