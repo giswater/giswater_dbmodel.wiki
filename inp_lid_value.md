@@ -11,6 +11,6 @@
 |value_3| numeric(12,4)|||
 |value_4| numeric(12,4)|||
 |value_5| numeric(12,4)|||
-|value_6| numeric(12,4)|||
-|value_7| numeric(12,4)|||
-|value_8| numeric(12,4))|||
+|value_6| text|||
+|value_7| text|||
+|value_8| text|||
