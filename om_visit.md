@@ -20,3 +20,4 @@ class_id | integer | Id of visit class, defined on [config_visit_class](https://
 status | integer |Status of visit, which sets visits stage, defined on om_typevalue as _visit_status_ (1 - On going, 2 - Stand by, 3 - Canceled, 4 - Closed)| | |
 visit_type | integer |Type of visit, defined on om_typevalue as _visit_type_. (1 - planned, 2 - unexpected) | ||
 publish | boolean |If true, visit is being published on web| || 
+unit_id | integer| Id of unit | | | 
