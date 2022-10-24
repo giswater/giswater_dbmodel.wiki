@@ -14,3 +14,4 @@ Configuration of fields alias, order and visibility of columns showed on tables 
 | visible| boolean |If true, field is showed  | `TRUE`||
 | width| integer |  Width of the column|`70` ||
 | alias| character varying(50) | Name of column showed on form  |`Cost`|
+| style| json | Definition of a style applied on a result layer  ||
