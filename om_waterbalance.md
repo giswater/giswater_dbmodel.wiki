@@ -19,5 +19,5 @@
 |loss_real_leak_main|double precision| | | |
 |loss_real_leak_service|double precision| | | |
 |loss_real_storage|double precision| | | |
-|type|varchar(50)|Feature name used by the system | | |
+|type|varchar(50)|| | |
 |descript|text|Descript | | |
