@@ -6,7 +6,7 @@
 |:---:|:---:|:---:|
 |node_id| varchar(16)|Id of node| | | 
 |cat_period_id| varchar(16)|Id of a period | | | 
-|value| double| | | | 
+|value| double|Value | | | 
 |value_type| integer|Type of the collected data | | | 
 |value_status| integer|Status of the collected data | | | 
 |value_state| integer|State of the collected data | | | 
