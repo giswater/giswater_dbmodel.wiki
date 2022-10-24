@@ -4,9 +4,9 @@
 
 | Column name | Data type | Description | Domain values|
 |:---:|:---:|:---:|:---:|
-|expl_id|integer | | | |
-|dma_id| integer | | | |
-|cat_period_id|varchar(16)| | | |
+|expl_id|integer |Id of an exploitation| | |
+|dma_id| integer |Id of DMA | | |
+|cat_period_id|varchar(16)|Id of a period| | |
 |total_sys_input|double precision| | | |
 |auth_bill_met_export|double precision| | | |
 |auth_bill_met_hydro|double precision| | | |
