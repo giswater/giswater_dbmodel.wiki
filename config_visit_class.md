@@ -18,3 +18,4 @@ Table with basic visit class configuration
 | formname |  text | User defined name of form definition, defined on [config_form_fields](https://github.com/Giswater/giswater_dbmodel/wiki/config_form_fields) as _form_visit_ | `visit_insp_arc`||
 | tablename | text |  User defined name of view which is being used to insert data  |`ve_visit_insp_arc` ||
 | ui_tablename| text | User defined name of view which is being used to show data  | `v_ui_visit_insp_arc`||
+| parent_id | integer | Id of parent  | ||
