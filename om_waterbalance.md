@@ -20,4 +20,4 @@
 |loss_real_leak_service|double precision| | | |
 |loss_real_storage|double precision| | | |
 |type|varchar(50)| | | |
-|descript|text| | | |
+|descript|text|Descript | | |
