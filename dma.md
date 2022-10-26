@@ -20,7 +20,7 @@ maxc | double precision | Default value of maximum coefficient| | |
 effc | double precision |Default value of efficiency | | |  
 pattern_id | character varying(16) | Consumption pattern applied on the zone, defined on [inp_pattern](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_pattern) | `dma01_estimated`| |  
 link | text | Link| | | 
-grafconfig | json | Definition of a zone header (nodeParent) and a direction of a flow(toArc). Necessary in order to perform dynamic zonification process | `{"use":[{"nodeParent":"10280", "toArc":[2092]}], "ignore":[]}`| |
+graphconfig| json | Definition of a zone header (nodeParent) and a direction of a flow(toArc). Necessary in order to perform dynamic zonification process | `{"use":[{"nodeParent":"10280", "toArc":[2092]}], "ignore":[]}`| |
 stylesheet | json | Definition of a style applied on a qgis layer after executing dynamic zonification process |`{"color":[251,181,174], "featureColor":"251,181,174"}` | | 
 active | boolean | If true, zone is being used on the system| `TRUE`| |   
 
