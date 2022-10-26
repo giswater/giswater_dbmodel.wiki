@@ -13,7 +13,7 @@ descript | text | Description| | |
 undelete | boolean | If true, zone can't be deleted| `TRUE`| |  
 the_geom | geometry(MultiPolygon,SRID) |Multi polygon geometry of zone | | | 
 sector_type | character varying(16) |Type of sector, defined on [edit_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/edit_typevalue) as _sector_type_|`distribution` | | 
-grafconfig | json | Definition of a zone header (nodeParent) and a direction of a flow(toArc). Necessary in order to perform dynamic zonification process | `{"use":[{"nodeParent":"10280", "toArc":[2092]}], "ignore":[]}`| |
+graphconfig| json | Definition of a zone header (nodeParent) and a direction of a flow(toArc). Necessary in order to perform dynamic zonification process | `{"use":[{"nodeParent":"10280", "toArc":[2092]}], "ignore":[]}`| |
 stylesheet | json | Definition of a style applied on a qgis layer after executing dynamic zonification process |`{"color":[251,181,174], "featureColor":"251,181,174"}` | | 
 active | boolean | If true, zone is being used on the system| `TRUE`| |   
 |parent_id| integer| Id of parent|| |
