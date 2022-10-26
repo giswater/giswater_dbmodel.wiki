@@ -21,3 +21,4 @@ status | integer |Status of visit, which sets visits stage, defined on om_typeva
 visit_type | integer |Type of visit, defined on om_typevalue as _visit_type_. (1 - planned, 2 - unexpected) | ||
 publish | boolean |If true, visit is being published on web| || 
 unit_id | integer| Id of unit | | | 
+vehicle_id| integer| Id of vehicle | | | 
