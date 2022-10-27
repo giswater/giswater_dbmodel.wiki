@@ -10,7 +10,7 @@ Definition of the relation between dma, period and pattern.
 | maxc| double precision| |  |
 | pattern_id | character varying (16) | Id of a pattern, defined on table [inp_pattern](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_pattern)|`pattern_01`|
 | pattern_volume| double precision||  |
-
+| avg_press| numeric|Average pressure|  |
 
 ### ext_rtc_hydrometer:
 Definition of the hydrometers.
