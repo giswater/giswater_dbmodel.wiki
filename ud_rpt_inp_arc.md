@@ -23,7 +23,6 @@ id |serial4 |Id|
 |n |numeric(12, 3)||| 
 |the_geom| public.geometry(linestring, 25831)|Line geometry of element|| 
 |expl_id| int4|Id of an exploitation|| 
-|minorloss| numeric(12, 6)|Lower loss coefficient associated with curves, direction changes, etc.|| 
 |addparam| text |Additional parameters||
 |arcparent |varchar(16)||| 
 |q0 |float8|Flow in conduit at start of simulation|| 
