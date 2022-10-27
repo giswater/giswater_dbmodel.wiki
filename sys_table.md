@@ -14,8 +14,7 @@ System catalog of tables, with its permission definition.
 | alias| text| Qgis error message |`Cannot manage arc catalog` ||
 | sys_sequence | text | Name of the id sequence related to the table | `anl_arc_id_seq`||
 | sys_sequence_field | text  | Id of the table | `id`||
-| notify_action | json | Definition of the refresh data notification on qgis | `[{"channel":"desktop","name":"refresh_attribute_table", "enabled":"true", "trg_fields":"id",
-"featureType":["arc", "node", "connec"]}]` ||
+| notify_action | json | Definition of the refresh data notification on qgis | `[{"channel":"desktop","name":"refresh_attribute_table", "enabled":"true", "trg_fields":"id","featureType":["arc", "node", "connec"]}]` ||
 | isaudit | boolean | If true, audit of all actions on the table is enabled. Requieres creating addiotional audit schema and functions that control the process |`TRUE` | |
 | keepauditdays | integer | Number of days for which audit data for the table is saved | `10`| |
 | style_id| integer | Id of style applied by the dafault on the QGIS layer, defined on [sys_style](https://github.com/Giswater/giswater_dbmodel/wiki/sys_style) | | |
