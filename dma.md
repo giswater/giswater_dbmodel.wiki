@@ -23,7 +23,7 @@ link | text | Link| | |
 graphconfig| json | Definition of a zone header (nodeParent) and a direction of a flow(toArc). Necessary in order to perform dynamic zonification process | `{"use":[{"nodeParent":"10280", "toArc":[2092]}], "ignore":[]}`| |
 stylesheet | json | Definition of a style applied on a qgis layer after executing dynamic zonification process |`{"color":[251,181,174], "featureColor":"251,181,174"}` | | 
 active | boolean | If true, zone is being used on the system| `TRUE`| |   
-
+avg_press| numeric| Average pressure|| |   
 ## Fields for UD Projects:
 
 | Column name | Data type | Description | Example |
