@@ -1,6 +1,6 @@
 ---
 ## Description:
-
+Identifies each gully of the drainage system, that is topologicaly considered a part of the network.
 ## Fields:
 
 | Column name | Data type | Description | Example | 
