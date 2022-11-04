@@ -1,5 +1,5 @@
 ### ext_cat_hydrometer_type:
-Definition of different tipes of hydrometers.
+Definition of different types of hydrometers.
 | Column name | Data type | Description |Example|
 |:---:|:---:|:---:|:---:|
 | id| integer| Id | `1` |
