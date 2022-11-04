@@ -13,6 +13,6 @@ Inventory table, that stores id and specific data of features with system id **N
 |  groove | boolean | If true, element has groove | |
 |  siphon | boolean |If true, element has siphon | |
 |  gratecat2_id| text|Second id of grate catalog, defined on [cat_grate](https://github.com/Giswater/giswater_dbmodel/wiki/cat_grate) | |
-|  groove_height| double precision| | |
-|  groove_length| double precision| | |
-|  units_placement| character varying(16)| | |
+|  groove_height| double precision| Height of the groove| |
+|  groove_length| double precision| Length of the groove| |
+|  units_placement| character varying(16)|Location of the elements| |
