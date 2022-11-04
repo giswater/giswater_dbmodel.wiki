@@ -75,6 +75,6 @@ connec_matcat_id|text| Material of pipe that connects gully with main network pi
 connec_y2 | numeric(12,3)| Depth of connection point with main network pipe ||
 gratecat2_id | text| Second id of grate catalog, defined on [cat_grate](https://github.com/Giswater/giswater_dbmodel/wiki/cat_grate) ||
 |  epa_type| character varying(16) | Feature type used by the model, non-customizable, defined on [sys_feature_epa_type](https://github.com/Giswater/giswater_dbmodel/wiki/sys_feature_epa_type) ||  
-| groove_height| double precision | | | 
-| groove_length| double precision | | | 
-| units_placement| character varying(16) | | | 
+| groove_height| double precision | Height of the groove| | 
+| groove_length| double precision | Length of the groove| | 
+| units_placement| character varying(16) | Location of the elements| | 
