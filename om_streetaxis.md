@@ -1,6 +1,6 @@
 ---
 ## Description:
-Catalog of streets.
+Catalog of tramified streets, used for hydrant influence process.
 
 ## Fields:
 
