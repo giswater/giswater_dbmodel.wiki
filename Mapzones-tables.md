@@ -1,4 +1,5 @@
 In order find out how does zonification work in Giswater, check out section [Mapzones](https://github.com/Giswater/giswater_dbmodel/wiki/Mapzones).
+* [crm_zone](https://github.com/Giswater/giswater_dbmodel/wiki/crm_zone)
 * [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma)
 * [dqa](https://github.com/Giswater/giswater_dbmodel/wiki/dqa)
 * [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)
