@@ -22,7 +22,7 @@
 |type|varchar(50)|| | |
 |descript|text|Descript | | |
 |startdate|date|Start date| | |
-|enddate|date|En date| | |
+|enddate|date|End date| | |
 |total_in|numeric|| | |
 |total_out|numeric|| | |
 |ili|numeric|| | |
