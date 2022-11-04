@@ -1,4 +1,5 @@
 ## Description:
+Table that stores volume of water billed for each period from each water source.
 
 ## Fields:
 
