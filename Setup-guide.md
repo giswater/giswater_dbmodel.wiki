@@ -12,3 +12,5 @@ In this section you will learn the basic concepts of giswater database model.
 * [Dbmodel: filling tables and strategies](https://github.com/Giswater/giswater_dbmodel/wiki/Dbmodel:-filling-tables-and-strategies)
 * [Config environment](https://github.com/Giswater/giswater_dbmodel/wiki/Config)
 * [EPA backend options](https://github.com/Giswater/giswater_dbmodel/wiki/Epa)
+----
+* [Plugins Giswater](https://github.com/Giswater/giswater_dbmodel/wiki/plugins)
