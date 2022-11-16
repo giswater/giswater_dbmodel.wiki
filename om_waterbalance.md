@@ -8,7 +8,7 @@
 |dma_id| integer |Id of DMA | | |
 |cat_period_id|varchar(16)|Id of a period| | |
 |total_sys_input|double precision|Total input volume | | |
-|auth_bill_met_export|double precision| | | |
+|auth_bill_met_export|double precision|Authorized billed volume exported  | | |
 |auth_bill_met_hydro|double precision| | | |
 |auth_bill_unmet|double precision| | | |
 |auth_unbill_met|double precision| | | |
