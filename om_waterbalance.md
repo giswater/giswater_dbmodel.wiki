@@ -23,6 +23,6 @@
 |descript|text|Descript | | |
 |startdate|date|Start date| | |
 |enddate|date|End date| | |
-|total_in|numeric|| | |
-|total_out|numeric|| | |
-|ili|numeric|Infrastructure leakage index|Infrastructure leakage index | |
+|total_in|numeric|System inputs| | |
+|total_out|numeric|System outputs| | |
+|ili|numeric|Infrastructure leakage index| | |
