@@ -8,17 +8,17 @@
 |dma_id| integer |Id of DMA | | |
 |cat_period_id|varchar(16)|Id of a period| | |
 |total_sys_input|double precision|Total input volume | | |
-|auth_bill_met_export|double precision|Authorized metered billed volume exported  | | |
-|auth_bill_met_hydro|double precision| | | |
+|auth_bill_met_export|double precision|Billed water exported| | |
+|auth_bill_met_hydro|double precision|Billed metered consumption| | |
 |auth_bill_unmet|double precision|Authorized unmetered billed volume| | |
-|auth_unbill_met|double precision|Authorized metered unbilled volume | | |
-|auth_unbill_unmet|double precision|Authorized unmetered unbilled volume | | |
-|loss_app_unath|double precision| | | |
-|loss_app_met_error|double precision| | | |
-|loss_app_data_error|double precision| | | |
-|loss_real_leak_main|double precision| | | |
-|loss_real_leak_service|double precision| | | |
-|loss_real_storage|double precision| | | |
+|auth_unbill_met|double precision|Unbilled metered consumption| | |
+|auth_unbill_unmet|double precision|Unbilled unmetered consumption | | |
+|loss_app_unath|double precision|Unauthorized consumption| | |
+|loss_app_met_error|double precision|Customer metering innacuracies| | |
+|loss_app_data_error|double precision|Systematic data handlig error | | |
+|loss_real_leak_main|double precision|Leak on mains | | |
+|loss_real_leak_service|double precision|Leak on service lines | | |
+|loss_real_storage|double precision|Leak & overflows at storage | | |
 |type|varchar(50)|| | |
 |descript|text|Descript | | |
 |startdate|date|Start date| | |
