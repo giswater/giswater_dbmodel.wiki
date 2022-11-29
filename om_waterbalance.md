@@ -1,4 +1,4 @@
-## Description:
+## Description:Table that stores the information needed to make water balances according to IWA standards by joining information from CRM values ​​and SCADA.
 
 ## Fields:
 
