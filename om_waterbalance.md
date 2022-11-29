@@ -25,4 +25,4 @@
 |enddate|date|End date| | |
 |total_in|numeric|| | |
 |total_out|numeric|| | |
-|ili|numeric|| | |
+|ili|numeric|Infrastructure leakage index| | |
