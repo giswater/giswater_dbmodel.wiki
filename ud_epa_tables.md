@@ -78,7 +78,7 @@
 * [rpt_cat_result](https://github.com/Giswater/giswater_dbmodel/wiki/ud_rpt_cat_result)
 * [rpt_inp_arc](https://github.com/Giswater/giswater_dbmodel/wiki/ud_rpt_inp_arc)
 * [rpt_inp_node](https://github.com/Giswater/giswater_dbmodel/wiki/ud_rpt_inp_node)
-* [rpt_arcpollutant_sum](https://github.com/Giswater/giswater_dbmodel/wiki/rpt_arcpollutant_sum)
+
 
 
 In order to set the properties of final report, options and scenario check the available parameters of config_param_user, section [Epa_user_parameters](https://github.com/Giswater/giswater_dbmodel/wiki/Epa_user_parameters).
