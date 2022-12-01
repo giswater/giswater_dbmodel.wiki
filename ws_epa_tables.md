@@ -47,7 +47,7 @@
 * [inp_valve_importinp](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_valve_importinp)
 * [inp_virtualvalve](https://github.com/Giswater/giswater_dbmodel/wiki/ws_inp_virtualvalve)
 * [rpt_cat_result](https://github.com/Giswater/giswater_dbmodel/wiki/ws_rpt_cat_result)
-* [rpt_arc]https://github.com/Giswater/giswater_dbmodel/wiki/ws_rpt_arc
+* [rpt_arc](https://github.com/Giswater/giswater_dbmodel/wiki/ws_rpt_arc)
 * [rpt_inp_arc](https://github.com/Giswater/giswater_dbmodel/wiki/ws_rpt_inp_arc)
 * [rpt_inp_node](https://github.com/Giswater/giswater_dbmodel/wiki/ws_rpt_inp_node)
 
