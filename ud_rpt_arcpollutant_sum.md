@@ -1,6 +1,6 @@
 ---
 ## Description:
- Data type
+
 ## Fields:
 
 | Column name | Data type | Description | 
