@@ -5,7 +5,7 @@
 
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
-| id| int4 | Id|||
+| id| int4 | Id|Id of result||
 |result_id| varchar(30)|||
 |subc_id| varchar(16)|Id of subcatchment, defined on [inp_subcatchment](https://github.com/Giswater/giswater_dbmodel/wiki/ud_inp_subcatchment)||
 |tot_precip| numeric(12, 4)|||
