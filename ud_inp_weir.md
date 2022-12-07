@@ -18,4 +18,4 @@ Identifies each weir of the drainage system.
 |surcharge | character varying(3)| YES if the weir can surcharge, NO if it cannot |`[YES, NO]` | |  
 |road_width| float| Width of roadway and shoulders (feet or meters) | | | 
 |road_surf| varchar(16)|Surface of the road, defined on [inp_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/inp_typevalue) as inp_value_surface |`[PAVED, GRAVEL]` | | 
-|coef_curve|float||||
+|coef_curve|float|Optional name of curve that relates discharge coefficient to head|||
