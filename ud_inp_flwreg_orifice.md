@@ -20,5 +20,5 @@ Identifies each orifice of the drainage system, which acts as flow regulator.
 |geom3 | numeric(12,4) | Geometry of orifice| | |   
 |geom4 | numeric(12,4) | Geometry of orifice| | | 
 |close_time| integer |The time it takes to open a closed (or close an open) gated orifice in
-decimal hours | | | 
+decimal hours |Time to open/close a gated orifice (hrs) | | 
 |nodarc_id | varchar(20)| Id of nodarc| | | 
