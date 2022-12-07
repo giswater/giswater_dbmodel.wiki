@@ -3,8 +3,8 @@ Table that stores the information needed to make water balances according to IWA
 
 ## Fields:
 
-| Column name | Data type | Description | Domain values|
-|:---:|:---:|:---:|:---:|
+| Column name | Data type | Description |
+|:---:|:---:|:---:|
 |expl_id|integer |Id of an exploitation| | |
 |dma_id| integer |Id of DMA | | |
 |cat_period_id|varchar(16)|Id of a period| | |
