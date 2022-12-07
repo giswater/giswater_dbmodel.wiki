@@ -8,7 +8,7 @@ Table that stores the information needed to make water balances according to IWA
 |expl_id|integer |Id of an exploitation| | |
 |dma_id| integer |Id of DMA | | |
 |cat_period_id|varchar(16)|Id of a period| | |
-|total_sys_input|double precision|Total input volume | | |
+|total_sys_input|double precision|Total DMA input volume | | |
 |auth_bill_met_export|double precision|Billed water exported| | |
 |auth_bill_met_hydro|double precision|Billed metered consumption| | |
 |auth_bill_unmet|double precision|Authorized unmetered billed volume| | |
@@ -24,6 +24,6 @@ Table that stores the information needed to make water balances according to IWA
 |descript|text|Descript | | |
 |startdate|date|Start date| | |
 |enddate|date|End date| | |
-|total_in|numeric|System inputs| | |
+|total_in|numeric|System inputs discounting system outputs | | |
 |total_out|numeric|System outputs| | |
 |ili|numeric|Infrastructure leakage index| | |
