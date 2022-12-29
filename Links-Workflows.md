@@ -2,7 +2,7 @@
 
 ![](https://github.com/Giswater/docs/blob/master/github/img/links_workflow.png)
 
-This workflow acts in combination wiht other stored procedures and trigger functions in order to solve links management acording this rules:
+This workflow acts in combination of stored procedures and trigger functions in order to solve links management acording this rules:
 
 * Links are one giswater object. They can be inserted with a button, they have their own state independent of the state of their connect. Some rules need to be followed according state topocontrol issues
 * Only one link with state=1 for one connect with state =1
