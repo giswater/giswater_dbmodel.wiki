@@ -16,7 +16,7 @@ Selector used to visualize planification sectors on the map. Value may be set by
 * v_plan_psector_gully (ud)
 * v_plan_psector_link
 * v_plan_psector_node
-* v_state_arc
-* v_state_connec
-* v_state_gully (ud)
-* v_state_node
+* v_filter_arc
+* v_filter_connec
+* v_filter_gully (ud)
+* v_filter_node
