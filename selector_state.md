@@ -12,10 +12,10 @@ Selector used to filter inventory data by state. All feature's tables are being 
 * v_edit_link
 * v_om_visit
 * v_man_gully (ud)
-* v_state_arc
-* v_state_connec
-* v_state_dimensions
-* v_state_element
-* v_state_gully (ud)
-* v_state_node
-* v_state_samplepoint
+* v_filter_arc
+* v_filter_connec
+* v_filter_dimensions
+* v_filter_element
+* v_filter_gully (ud)
+* v_filter_node
+* v_filter_samplepoint
