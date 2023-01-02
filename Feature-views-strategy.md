@@ -7,7 +7,7 @@ The system architecture is:
 
 **Unfiltered views:** Data FROM source table JOIN ON **catalogs**, **mapzones**, etc. in order to get all the information necessary for end-user related to that feature.<br>
 
-**Filtered views:** Data FROM unfiltered views with JOIN ON filter views (v_state_*) which provide the **exploitation** and **state** selection chose by user (selector_tables) using the current_user() strategy and providing amazing filters on the fly.<br>
+**Filtered views:** Data FROM unfiltered views with JOIN ON filter views (v_filter_*) which provide the **exploitation** and **state** selection chose by user (selector_tables) using the current_user() strategy and providing amazing filters on the fly.<br>
 
 **Editable parent views:** Data FROM filtered views with trigger INSTEAD OF with the purpose of making the view editable. Two types of parent editable views are defined (user and system)<br>
 **v_edit_  views:** User parent views. Parent views ready to use for end-user.<br>
