@@ -42,8 +42,8 @@ Selector used to filter inventory data by exploitation. All feature's tables are
 * v_minsector (ws)
 * v_plan_result_node
 * v_rtc_hydrometer
-* v_filter_arc
-* v_filter_connec
-* v_filter_gully (ud)
-* v_filter_node
+* v_state_arc
+* v_state_connec
+* v_state_gully (ud)
+* v_state_node
 * v_ui_plan_psector
