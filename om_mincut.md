@@ -39,3 +39,5 @@ exec_appropiate | boolean | If true, the actual cut location matches the mincut 
 notified | json |Column to work with notificacions | | |
 output | json | Output information | `{"minsector_id":"2020", "arcs":{"number":"3", "length":"211.38", "volume":"2.01"}, "connecs":{"number":"11", "hydrometers":{"total":"39", "classified":[{"category":"business","number":"2"}, {"category":"Domestic","number":"8"}, {"category":"Industry","number":"9"}, {"category":"Other","number":"11"}, {"category":"Shops","number":"9"}]}}}`| |
 modification_date| date | Date of modification | |
+chlorine| character varying(30)|  | | 
+turbidity| character varying(30)|  | | 
