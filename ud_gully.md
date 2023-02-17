@@ -78,3 +78,4 @@ gratecat2_id | text| Second id of grate catalog, defined on [cat_grate](https://
 | groove_height| double precision | Height of the groove| | 
 | groove_length| double precision | Length of the groove| | 
 | units_placement| character varying(16) | Location of the elements| | 
+| drainzone_id| integer | Id of drainzone| | 
