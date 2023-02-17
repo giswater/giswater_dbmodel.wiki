@@ -77,6 +77,7 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
   asset_id| character varying(50)| Id of a financial asset | |
 |  pavcat_id| character varying(30) | Pavement catalog | | 
 |  drainzone_id| integer | Id of drainzone | | 
+|  nodetype_1| character varying(30) | Node type 1  || 
 ## Man tables:
 * [man_conduit](https://github.com/Giswater/giswater_dbmodel/wiki/man_conduit)
 * [man_siphon](https://github.com/Giswater/giswater_dbmodel/wiki/man_siphon)
