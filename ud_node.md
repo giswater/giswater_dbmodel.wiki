@@ -70,7 +70,7 @@ Inserting, updating and deleting data using views (parent view - **ve_node** or 
 |  matcat_id | character varying(16) | Id of material, used in case when material is not specified on node catalog, defined on [cat_mat_node](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_node)| |, | |   
 |  district_id | integer | District in which element is located, defined on [ext_district](https://github.com/Giswater/giswater_dbmodel/wiki/ext_district) | | 
   asset_id| character varying(50)| Id of a financial asset | |
-
+|  drainzone_id| integer | Id of drainzone | | 
 ## Man tables:
 
 * [man_chamber](https://github.com/Giswater/giswater_dbmodel/wiki/man_chamber)
