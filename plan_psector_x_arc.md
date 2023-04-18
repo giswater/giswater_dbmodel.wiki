@@ -14,3 +14,4 @@ id | serial  |Id||
   addparam | json|Additional parameters||
  active| boolean|If true, psector's arcs are being used||
  insert_tstamp| timestamp|Date and time of data insert||
+ insert_user| text|User that inserted data||
