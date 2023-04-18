@@ -10,3 +10,4 @@ id | serial  |Id ||
   measurement |numeric(12,2)|Measurement ||
   psector_id |integer  |Id of psector, defined on [plan_psector](https://github.com/Giswater/giswater_dbmodel/wiki/plan_psector)||
   descript | character varying(254) |Description||
+ insert_tstamp| timestamp |Date and time of data insert||
