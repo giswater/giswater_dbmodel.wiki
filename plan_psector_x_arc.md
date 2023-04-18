@@ -13,3 +13,4 @@ id | serial  |Id||
   descript | character varying(254) |Description||
   addparam | json|Additional parameters||
  active| boolean|If true, psector's arcs are being used||
+ insert_tstamp| timestamp|Date and time of data insert||
