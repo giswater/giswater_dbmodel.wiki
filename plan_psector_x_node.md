@@ -12,3 +12,4 @@ Table of relations between nodes and planification sectors.
   doable | boolean  |If true, feature value enters into calculation of psector budget||
   descript | character varying(254) |Description||
   addparam| json |Additional parameter||
+  active| boolean|If true, psector's nodes are being used|
