@@ -14,3 +14,4 @@ Table of relations between nodes and planification sectors.
   addparam| json |Additional parameter||
   active| boolean|If true, psector's nodes are being used|
   insert_tstamp| timestamp|Date and time of data insert|
+  insert_user| text|User that inserted data|
