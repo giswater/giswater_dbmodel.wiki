@@ -15,3 +15,4 @@ psector_id | integer  |Id of psector, defined on [plan_psector](https://github.c
   vnode_geom | geometry(Point,SRID) |Point geometry of vnode, final point of link||
   link_id| integer|Id of link, which connects connec with network||
   active| boolean|If true, psector's connecs are being used||
+  insert_tstamp| timestamp|Date and time of data insert||
