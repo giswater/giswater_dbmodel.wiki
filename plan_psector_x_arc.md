@@ -12,4 +12,4 @@ id | serial  |Id||
   doable | boolean  |If true, feature value enters into calculation of psector budget||
   descript | character varying(254) |Description||
   addparam | json|Additional parameters||
- active| boolean|If true, sector's arcs are being used||
+ active| boolean|If true, psector's arcs are being used||
