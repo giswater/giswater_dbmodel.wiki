@@ -13,3 +13,4 @@ Table of relations between nodes and planification sectors.
   descript | character varying(254) |Description||
   addparam| json |Additional parameter||
   active| boolean|If true, psector's nodes are being used|
+  insert_tstamp| timestamp|Date and time of data insert|
