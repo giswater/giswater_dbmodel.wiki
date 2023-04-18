@@ -12,6 +12,5 @@ psector_id | integer  |Id of psector, defined on [plan_psector](https://github.c
   state | smallint  |State of feature inside psector||
   doable | boolean  |If true, feature value enters into calculation of psector budget||
   descript | character varying(254) |Description||
-  link_geom |geometry(LineString,SRID) |Line geometry of link, which connects connec with network|||
   vnode_geom | geometry(Point,SRID) |Point geometry of vnode, final point of link||
-  userdefined_geom | boolean |If true, link geometry is drawn by user||
+  link_id| integer|Id of link, which connects connec with network||
