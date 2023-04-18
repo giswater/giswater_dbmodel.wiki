@@ -11,3 +11,4 @@ Describes how a quantity varies over time.
 |fname | character varying(254)| SWMM can use file time series which has many opportunities for digital twins among others.| | |   
 |inp_timeseries| integer| Id sector| | | 
 |log| text| Output information| | | 
+|active| boolean| | | | 
