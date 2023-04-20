@@ -5,8 +5,10 @@ Additional table that stores the values of hydraulic model and shows them in a i
 ## Fields:
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
-arc_id | character varying(16) | Id of arc | 
-rpt_qmax | double precision |Maximum  water flow|
-rpt_qmin | double precision |Minimum water flow|
-rpt_vmax | double precision|Maximum water velocity|
-rpt_vmin |double precision |Minimum water velocity| 
+|arc_id | character varying(16) |Id (automatically assigned on insert) | |
+|flow_max|  numeric(12,2) |Maximum water flow| |
+|flow_min|  numeric(12,2) |Minimum water flow| |
+|flow_avg|  numeric(12,2) |Average water flow| |
+|flow_avg|  numeric(12,2) |Maximum water velocity| |
+|vel_min|  numeric(12,2) |Minimum water velocity| |
+|vel_avg|  numeric(12,2) |Average water velocity| |
