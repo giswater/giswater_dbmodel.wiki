@@ -28,3 +28,4 @@ Inventory table, that stores id and specific data of features with system id **V
 |  model | text | Model defined on [cat_brand_model](https://github.com/Giswater/giswater_dbmodel/wiki/cat_brand_model), used in case when model is not specified on node catalog| |
 | brand2 | text | Second valve brand defined on [cat_brand](https://github.com/Giswater/giswater_dbmodel/wiki/cat_brand),used in case when brand is not specified on node catalog | |
 |  model2 | text | Second valve model defined on [cat_brand_model](https://github.com/Giswater/giswater_dbmodel/wiki/cat_brand_model), used in case when model is not specified on node catalog| |
+|  valve_type|text|Type of valve|
