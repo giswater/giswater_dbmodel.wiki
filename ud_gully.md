@@ -21,7 +21,6 @@ In case of urbain drainage, data of all gullies of inventory is stored on just o
 |  connec_length | numeric(12,3) | Length of the connection with network | |
 |  connec_depth | numeric(12,3) | Depth of the connection with network| |
 |  arc_id | character varying(16) | Id of arc with which element is related | |
-|  pol_id | character varying(16) | Id of polygon with which element is related (second geometry)| |
 |  sector_id | integer | Id of a hydraulic sector, defined on [sector](https://github.com/Giswater/giswater_dbmodel/wiki/sector) | |
 |  state | smallint | Main state of element, defined on [value_state](https://github.com/Giswater/giswater_dbmodel/wiki/value_state) | |  
 |  state_type | smallint | Substate of element, defined on [value_state_type](https://github.com/Giswater/giswater_dbmodel/wiki/value_state_type)| |  | 
