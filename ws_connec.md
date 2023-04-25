@@ -75,6 +75,7 @@ Inserting, updating and deleting data using views (parent view - **ve_connec** o
 |  conserv_state| text || |
 |  priority| text || |
 |  valve_location| text || |
+|  valve_type| text || |
 
 priority
 
