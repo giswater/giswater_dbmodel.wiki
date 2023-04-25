@@ -73,3 +73,4 @@ In case of connecs it's also recommended to use views for inserting, updating an
 |  district_id | integer | District in which element is located, defined on [ext_district](https://github.com/Giswater/giswater_dbmodel/wiki/ext_district)| | 
   asset_id| character varying(50)| Id of a financial asset | |
 |  drainzone_id| integer | Id of drainzone | |  
+|  expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation) | |
