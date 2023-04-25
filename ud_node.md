@@ -72,6 +72,7 @@ Inserting, updating and deleting data using views (parent view - **ve_node** or 
   asset_id| character varying(50)| Id of a financial asset | |
 |  drainzone_id| integer | Id of drainzone | | 
 |  parent_id| character varying(16)| | | 
+|  expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation) | |
 ## Man tables:
 
 * [man_chamber](https://github.com/Giswater/giswater_dbmodel/wiki/man_chamber)
