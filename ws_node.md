@@ -72,7 +72,7 @@ Inserting, updating and deleting data using views (parent view - **ve_node** or 
 |  conserv_state| text | | |
 |  access_type| text | | |
 |  placement_type| text | | |
-
+|  expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation) | |
 
 ## Man tables:
 
