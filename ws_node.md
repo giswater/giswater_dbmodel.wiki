@@ -68,7 +68,9 @@ Inserting, updating and deleting data using views (parent view - **ve_node** or 
 |  adate | text | Amortitation date| |
 |  adescript | text |Amortitation descript| |
 |  accessibility | smallint | Accessibility of an element| | 
-  asset_id| character varying(50)| Id of a financial asset | |
+|  om_state| text | | |
+|  conserv_state| text | | |
+
 
 ## Man tables:
 
