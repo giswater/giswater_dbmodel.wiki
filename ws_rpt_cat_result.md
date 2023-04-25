@@ -31,3 +31,4 @@ result_id | character varying(30) | Id of a model result| |
   cur_user | text  | Name of user| |
   inp_options | json | Simulation options| |
   stats | json |Result statistics | |
+  iscorporate| boolean| | |
