@@ -77,6 +77,7 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  depth2| numeric(12,4) | | |
 |  staticpress2| numeric(12,4) | Static pressure 2| |
 |  om_state| text | | |
+|  conserv_state| text | | |
 
 ## Man tables:
 * [man_pipe](https://github.com/Giswater/giswater_dbmodel/wiki/man_pipe)
