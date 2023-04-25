@@ -83,6 +83,7 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  nodetype_2| character varying(30) |Node type 2|| 
 |  node_sys_top_elev_2| numeric(12,3) ||| 
 |  node_sys_elev_2| numeric(12,3) ||| 
+|  expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation) | |
 
 ## Man tables:
 * [man_conduit](https://github.com/Giswater/giswater_dbmodel/wiki/man_conduit)
