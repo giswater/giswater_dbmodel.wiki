@@ -73,7 +73,10 @@ Inserting, updating and deleting data using views (parent view - **ve_connec** o
 |epa_type| text| Connec type related to EPA classification, defined on [sys_feature_epa_type](https://github.com/Giswater/giswater_dbmodel/wiki/sys_feature_epa_type) | | | |    | |
 |  om_state| text || |
 |  conserv_state| text || |
+|  priority| text || |
+|  valve_location| text || |
 
+priority
 
 ## Man tables:
 * [man_greentap](https://github.com/Giswater/giswater_dbmodel/wiki/man_greentap)
