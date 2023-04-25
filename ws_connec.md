@@ -79,7 +79,7 @@ Inserting, updating and deleting data using views (parent view - **ve_connec** o
 |  shutoff_valve| text | | |
 |  access_type| text | | |
 |  placement_type| text | | |
-|  crmzone_id| Id of crm zone| | |
+|  crmzone_id| integer| Id of crm zone| |
 
 priority
 
