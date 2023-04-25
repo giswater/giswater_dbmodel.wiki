@@ -70,6 +70,8 @@ Inserting, updating and deleting data using views (parent view - **ve_node** or 
 |  accessibility | smallint | Accessibility of an element| | 
 |  om_state| text | | |
 |  conserv_state| text | | |
+|  access_type| text | | |
+|  placement_type| text | | |
 
 
 ## Man tables:
