@@ -23,5 +23,6 @@
 |presszone_id| varchar(16)|Id if Presszone|
 |dqa_id| int4|Id if DQA|
 |minsector_id| int4|Id of a minimum sector|
+|expl_id2| integer||
 
 
