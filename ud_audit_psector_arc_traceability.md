@@ -1,7 +1,6 @@
 ---
 ## Description:
-Data of all node features of inventory is stored on two main tables - **node** and it's corresponing **man** table (listed below), which depends on feature's definition on [cat_feature_node](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature_node). Fields of **node** table are common for all types of nodes. In **man** table the specific information, related with the most common characteristics of the equipment is stored.<br>
-Inserting, updating and deleting data using views (parent view - **ve_node** or child views defined on [cat_feature](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature)) automatically performs data procedures on the correct tables and captures default values.
+
 
 ## Node fields:
 
