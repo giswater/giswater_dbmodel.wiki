@@ -90,4 +90,3 @@
 |  placement_type| text | | |
 |  crmzone_id| integer| Id of crm zone| |
 |  expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation) | |
-priority
