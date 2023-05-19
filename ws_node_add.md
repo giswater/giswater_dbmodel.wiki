@@ -18,3 +18,4 @@ head_avg|numeric(12,4) |Average water height|
 quality_max |numeric(12,4) |Maximum water quality| 
 quality_min |numeric(12,4) |Minimum water quality| 
 quality_avg |numeric(12,4) |Average water quality| 
+result_id|text |Id of result| 
