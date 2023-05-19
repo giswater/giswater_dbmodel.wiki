@@ -78,6 +78,7 @@
 |  adate | text | Amortitation date| |
 |  adescript | text |Amortitation descript| |
 |  accessibility | smallint | Accessibility of an element| | 
+|  workcat_id_plan | varchar(255)| Accessibility of an element| | 
   asset_id| character varying(50)| Id of a financial asset | |
 |epa_type| text| Connec type related to EPA classification, defined on [sys_feature_epa_type](https://github.com/Giswater/giswater_dbmodel/wiki/sys_feature_epa_type) | | | |    | |
 |  om_state| text || |
