@@ -1,6 +1,7 @@
---
 ## Description:
+Links are linear elements that relate gullies and connections with their virtual nodes located over the nearest arc, therefore, they perform the function of connecting the separated elements with the network.
 
+For more info read the topology rules between links and other network elements on this chapter of Giswater User Manual: https://giswater.gitbook.io/giswater-manual/3.-basic-work-rules#3.7.3-link-behavior
 ## Fields:
 
 | Column name | Data type | Description | 
