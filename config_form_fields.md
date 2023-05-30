@@ -73,7 +73,7 @@ Of the many columns there is in config_form_fields, the user should only conside
 | widgetcontrols | json | Allows an advanced control of the form with different options. For more details check out (*) additional information|  `{"setQgisMultiline":true}`|  |
 | widgetfunction | text |  Function related to the widget, defined on [config_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/config_typevalue) as _widgetfunction_typevalue_. As it is a python function it has to be defined in the file core/utils/tools_backend_calls.py. Function may take additional parameters | `{"functionName":"add_document", "parameters":{"sourcewidget", "targetwidget"}}` | `[get_lot, set_visit, get_visit, set_visit_manager_end, set_visit_manager_start, set_print, get_visit_manager, set_previous_form_back, set_visit_manager, set_open_url, get_info_node]` |
 | linkedobject | text  | Object name related to the field. For more details check out (*) additional information |  `action_link`| `[NULL, action_workcat, action_catalog, action_link]` |
-| web_layoutorder| integer|  |  |  |
+| web_layoutorder| integer| Web widget order on a form |  |  |
 
 --- 
 Additional information
