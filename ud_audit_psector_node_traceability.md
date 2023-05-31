@@ -1,6 +1,8 @@
 ---
 ## Description:
+Traceability table where information about nodes of executed or canceled psectors are stored. In the first rows you can find information from plan_psector_x_node and after that an exact copy of the node table.
 
+Features on that table no longer exists on inventroy tables.
 
 ## Node fields:
 
