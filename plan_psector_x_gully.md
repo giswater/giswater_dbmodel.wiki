@@ -15,6 +15,6 @@ psector_id | integer  |Id of psector, defined on [plan_psector](https://github.c
   descript | character varying(254) |Description||
   vnode_geom | geometry(Point,SRID) |Point geometry of vnode, final point of link||
   link_id| integer|Id of the related link||
-  active| boolean|||
+  active| boolean|If true, catalog value is being used||
   insert_tstamp| timestamp| Date and time of data insert||
  insert_user| text|User of record insertion||
