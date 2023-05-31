@@ -76,8 +76,8 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  elevation2| numeric(12,4) |Value for node 2 water elevation  | |
 |  depth2| numeric(12,4) | Depth value of node 1 | |
 |  staticpress2| numeric(12,4) | Static pressure 2| |
-|  om_state| text | | |
-|  conserv_state| text | | |
+|  om_state| text |Maintenance status of the section | |
+|  conserv_state| text | State of conservation of the section| |
 |  expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation) | |
 
 ## Man tables:
