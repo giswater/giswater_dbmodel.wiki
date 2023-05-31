@@ -31,4 +31,4 @@ result_id | character varying(30) | Id of a model result| |
   cur_user | text  | Name of user| |
   inp_options | json | Simulation options| |
   stats | json |Result statistics | |
-  iscorporate| boolean| | |
+  iscorporate| boolean|Sets whether the model output has been set as corporate, assigning its values to the node_add, arc_add and connec_add tables to make it easily searchable | |
