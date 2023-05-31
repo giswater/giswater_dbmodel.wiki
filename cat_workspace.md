@@ -11,4 +11,4 @@ id |serial4 |Id|
 |config| json|Configuration of variables set as a workspace definition|| 
 |cur_user| text|Name of user that created the workspace||
 |private| bool|If true, workspace is only available for user who created it|| 
-|iseditable| bool||| 
+|iseditable| bool|Sets whether the workspace can be modified. If false, the workspace cannot be modified or deleted.|| 
