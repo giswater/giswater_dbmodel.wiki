@@ -17,4 +17,4 @@ psector_id | integer  |Id of psector, defined on [plan_psector](https://github.c
   link_id| integer|Id of the related link||
   active| boolean|||
   insert_tstamp| timestamp| Date and time of data insert||
- insert_user| text|||
+ insert_user| text|User of record insertion||
