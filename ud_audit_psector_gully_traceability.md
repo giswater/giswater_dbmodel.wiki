@@ -1,6 +1,8 @@
 ---
 ## Description:
+Traceability table where information about gully of executed or canceled psectors are stored. In the first rows you can find information from plan_psector_x_gully and after that an exact copy of the gully table.
 
+Features on that table no longer exists on inventroy tables.
 ## Gully fields:
 
 | Column name | Data type | Description |
