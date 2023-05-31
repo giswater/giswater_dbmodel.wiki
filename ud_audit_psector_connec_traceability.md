@@ -1,6 +1,8 @@
 ---
 ## Description:
+Traceability table where information about connecs of executed or canceled psectors are stored. In the first rows you can find information from plan_psector_x_connec and after that an exact copy of the connec table.
 
+Features on that table no longer exists on inventroy tables.
 
 ## Node fields:
 
