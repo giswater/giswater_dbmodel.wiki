@@ -69,12 +69,12 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
   asset_id| character varying(50)| Id of a financial asset | |
 |  pavcat_id| varchar(30) | Id of pavement catalog, defined on [cat_pavement](https://github.com/Giswater/giswater_dbmodel/wiki/cat_pavement)| |
 |  node_type_1| character varying(30) | Node type 1| |
-|  elevation1| numeric(12,4) | | |
-|  depth1| numeric(12,4) | | |
+|  elevation1| numeric(12,4) | Value for node 1 water elevation | |
+|  depth1| numeric(12,4) | Depth value of node 1| |
 |  staticpress1| numeric(12,4) |Static pressure 1 | |
 |  nodetype_2| character varying(30) |Node type 2 | |
-|  elevation2| numeric(12,4) | | |
-|  depth2| numeric(12,4) | | |
+|  elevation2| numeric(12,4) |Value for node 2 water elevation  | |
+|  depth2| numeric(12,4) | Depth value of node 1 | |
 |  staticpress2| numeric(12,4) | Static pressure 2| |
 |  om_state| text | | |
 |  conserv_state| text | | |
