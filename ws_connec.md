@@ -71,17 +71,17 @@ Inserting, updating and deleting data using views (parent view - **ve_connec** o
 |  accessibility | smallint | Accessibility of an element| | 
   asset_id| character varying(50)| Id of a financial asset | |
 |epa_type| text| Connec type related to EPA classification, defined on [sys_feature_epa_type](https://github.com/Giswater/giswater_dbmodel/wiki/sys_feature_epa_type) | | | |    | |
-|  om_state| text || |
-|  conserv_state| text || |
+|  om_state| text |Maintenance status of the section| |
+|  conserv_state| text |State of conservation of the section| |
 |  priority| text || |
 |  valve_location| text | Location of valve| |
 |  valve_type| text | Type of valve| |
-|  shutoff_valve| text | | |
-|  access_type| text | | |
-|  placement_type| text | | |
+|  shutoff_valve| text |Establishes whether or not the service connection has a shut-off valve | |
+|  access_type| text |Sets how the element can be accessed | |
+|  placement_type| text | If the element is located in another element, this field can be used to set exactly where it is located| |
 |  crmzone_id| integer| Id of crm zone| |
 |  expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation) | |
-priority
+
 
 ## Man tables:
 * [man_greentap](https://github.com/Giswater/giswater_dbmodel/wiki/man_greentap)
