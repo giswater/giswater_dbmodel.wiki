@@ -14,5 +14,5 @@ Features on that table no longer exists on inventroy tables.
 |doable | bool | If true, feature value enters into calculation of psector budget | |
 |addparam| json | Additional parameters | |
 |audit_tstamp| timestamp |Date and time of audit data insert  | |
-|audit_user| text| | |
-|action|varchar(16)| | |
+|audit_user| text|User that executed the action of change psector status | |
+|action|varchar(16)|Establish if the psector was Executed or Canceled | |
