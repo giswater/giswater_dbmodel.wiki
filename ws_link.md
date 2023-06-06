@@ -11,8 +11,7 @@ For more info read the topology rules between links and other network elements o
 |feature_id| varchar(16)|Feature id | |
 |feature_type| varchar(16)|Feature id | Feature type to which value is related|
 |exit_id| varchar(16)|Id of the element where the link connects||
-|exit_type| varchar(16)|Type of element to which the link connects. It can be ARC, NODE, CONNEC or GULLY.
-||
+|exit_type| varchar(16)|Type of element to which the link connects. It can be ARC, NODE, CONNEC or GULLY.||
 |userdefined_geom| bool|Sets whether the link geometry is manually modified by the user or is a straight line to the connection point||
 |state| int2|Main state of element||
 |expl_id| int4|Exploitation id||
