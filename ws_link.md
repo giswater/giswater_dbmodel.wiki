@@ -25,6 +25,6 @@ For more info read the topology rules between links and other network elements o
 |presszone_id| varchar(16)|Id if Presszone|
 |dqa_id| int4|Id if DQA|
 |minsector_id| int4|Id of a minimum sector|
-|expl_id2| integer||
+|expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)|
 
 
