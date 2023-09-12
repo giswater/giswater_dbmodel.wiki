@@ -58,10 +58,10 @@ Here you can find the version compatibility table of Giswater working with QGIS 
 <td align ="center">3.5</td>
 <td align ="center">3.10</td>
 <td align ="center">3.99</td>
-<td align ="center">3.22</td>
-<td align ="center">9.5</td>
-<td align ="center">14. x </td>
-<td align ="center">14. x </td>
+<td align ="center">3.28</td>
+<td align ="center">11.x</td>
+<td align ="center">15. x </td>
+<td align ="center">15. x </td>
 <td align ="center">2.0</td>
 <td align ="center">2.2</td>
 <td align ="center">2.2(en-US)</td>
