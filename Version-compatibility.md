@@ -37,31 +37,14 @@ Here you can find the version compatibility table of Giswater working with QGIS 
 <td align ="center">To</td>
 <td align ="center">Best</td>
 </tr>
-
-<tr>
-<td align ="center">3.4</td>
-<td align ="center">3.10</td>
-<td align ="center">3.99</td>
-<td align ="center">3.16</td>
-<td align ="center">9.5</td>
-<td align ="center">11. x</td>
-<td align ="center">11. x</td>
-<td align ="center">2.0</td>
-<td align ="center">2.2</td>
-<td align ="center">2.2(en-US)</td>
-<td align ="center">5.0</td>
-<td align ="center">5.1</td>
-<td align ="center">5.1(en-US)</td>
-</tr>
-
 <tr>
 <td align ="center">3.5</td>
-<td align ="center">3.10</td>
-<td align ="center">3.99</td>
+<td align ="center">3.22</td>
 <td align ="center">3.28</td>
-<td align ="center">11.x</td>
-<td align ="center">15. x </td>
-<td align ="center">15. x </td>
+<td align ="center">3.28</td>
+<td align ="center">10.x</td>
+<td align ="center">16. x </td>
+<td align ="center">16. x </td>
 <td align ="center">2.0</td>
 <td align ="center">2.2</td>
 <td align ="center">2.2(en-US)</td>
@@ -69,6 +52,23 @@ Here you can find the version compatibility table of Giswater working with QGIS 
 <td align ="center">5.1</td>
 <td align ="center">5.1(en-US)</td>
 </tr>
+
+<tr>
+<td align ="center">3.6</td>
+<td align ="center">3.22</td>
+<td align ="center">3.28</td>
+<td align ="center">3.28</td>
+<td align ="center">10.x</td>
+<td align ="center">16. x </td>
+<td align ="center">16. x </td>
+<td align ="center">2.0</td>
+<td align ="center">2.2</td>
+<td align ="center">2.2(en-US)</td>
+<td align ="center">5.0</td>
+<td align ="center">5.1</td>
+<td align ="center">5.1(en-US)</td>
+</tr>
+
 
 </tbody>
 </table>
