@@ -14,7 +14,7 @@ As result, if it crashes there are two ways to manage it:
 
 UD PROJECTS: `SELECT SCHEMA_NAME.gw_fct_import_swmm_inp($${"data":{"parameters":{"createSubcGeom":false}}}$$)`
 
-WS PROJECTS: `SELECT SCHEMA_NAME.gw_fct_import_epanet_inp($${}}}$$)`
+WS PROJECTS: `SELECT SCHEMA_NAME.gw_fct_import_epanet_inp($${}$$)`
 
 On PostgreSQL you will receive information about which data produces the error. Trace and fix it. Maybe some `INSERT` need to be modified or some `IF` need to be created. We will be glad to provide assistance to fix this issue. 
 Please contact with info@giswater.org. 
