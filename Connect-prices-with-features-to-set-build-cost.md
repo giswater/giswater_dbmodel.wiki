@@ -1,5 +1,3 @@
-There few things to know.
-
 ## Mains
 Giswater connects prices with feature elements through catalogs. Only the information related to dimensions (depth or length) is captured from feature. The rest of data comes from catalogs 
 
