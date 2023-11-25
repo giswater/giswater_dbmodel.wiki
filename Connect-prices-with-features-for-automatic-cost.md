@@ -11,14 +11,35 @@ First of all, prices data (blue ones on image below) comes from plan_prices tabl
 
 ## Steps
 
-1. Start with prices on database.
+### 1. Import prices into database.
 You can use the import csv tool and the sample csv files `\plugins\giswater\resources\example\csv\db_prices_*` to import your first prices database
 Tables plan_price and plan_price_cat will be filled 
 
-2. Connect prices with catalogs
-Use 
+### 2. Set currency 
+On config_param_system set parameter `sys_currency`
 
+### 3. Connect prices with catalogs.
+#### cat_arc
+cost
+cost_unit
+m2bottom_cost
+m3protect_cost
 
+cat_node -> cost, cost_unit
+cat_pavement -> m2_cost
+cat_soil -> m3exc_cost, m3fill_cost, m3excess_cost, m2trenchl_cost
 
+### 4. Add dimension values on catalogs
+cat_arc -> dext, z1 (m) , z2 (m) , width (m), area (m2), estimated_depth (m), bulk(mm)
+cat_node -> estimated_depth (m)
+cat_pavement -> thickness (m)
+cat_soil -> y_param, b, trenchlinning
 
-3. Enjoy it
+### 5. Check data
+Check arcs have values on pavcat_id, soilcat_id and arccat_id
+Check nodes have values on nodecat_id
+Check connecs have links relateds and values on arc_id column
+
+Hint: You can take a look on example projects how to do it!!!
+
+### 6. Enjoy it
