@@ -23,23 +23,23 @@ For more detail: [cat_arc](https://github.com/Giswater/giswater_dbmodel/wiki/cat
 
 PRICES: [`cost`], [`cost_unit`]</p>
 
-DIMENSION VALUES [estimated_depth(m)]</p>
+DIMENSION VALUES [`estimated_depth`(m)]</p>
 
 For more detail: [cat_node](https://github.com/Giswater/giswater_dbmodel/wiki/cat_node>)</p>
 
 #### CAT_PAVEMENT</p>
 
-PRICES: [m2_cost]</p>
+PRICES: [`m2_cost`]</p>
 
-DIMENSION VALUES: [thickness(m)]</p>
+DIMENSION VALUES: [`thickness`(m)]</p>
 
 For more detail: [cat_pavement](https://github.com/Giswater/giswater_dbmodel/wiki/cat_pavement>)</p>
 
 #### CAT_SOIL</p>
 
-PRICES: [m3exc_cost], [m3fill_cost], [m3excess_cost], [m2trenchl_cost]</p>
+PRICES: [`m3exc_cost`], [`m3fill_cost`], [`m3excess_cost`], [`m2trenchl_cost`]</p>
 
-DIMENSION VALUES: [y_param(m/m)], [b(m)], [trenchlinning(%)]</p>
+DIMENSION VALUES: [`y_param`(m/m)], [`b`(m)], [`trenchlinning`(%)]</p>
 
 For more detail: [cat_soil](https://github.com/Giswater/giswater_dbmodel/wiki/cat_soil>)</p>
 
