@@ -20,6 +20,8 @@ On config_param_system set parameter `sys_currency`
 
 ### 3. Connect prices with catalogs.
 #### cat_arc
+See cat_arc<https://github.com/Giswater/giswater_dbmodel/wiki/cat_arc>
+
 cost
 cost_unit
 m2bottom_cost
