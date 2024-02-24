@@ -2,7 +2,7 @@
 On the image below you can see the difference between the inventory point of view (orange ones) and EPANET point of view (blue ones) when it comes to arc features.
 
 <p align="center">
-  <img width="500" src="https://github.com/Giswater/docs/blob/master/github/img/ws-2face-arc.png">
+  <img width="700" src="https://github.com/Giswater/docs/blob/master/github/img/ws-2face-arc.png">
 </p>
 From the inventory point of view an ARC may be [PIPE or VARC].<Br>
 From the EPANET point of view an ARC may be [VIRTUALVALVE(*), PIPE, PUMP-IMPORTINP(*), VALVE-IMPORTINP(*) or UNDEFINED].<Br>
