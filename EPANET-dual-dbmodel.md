@@ -22,5 +22,5 @@ On the image below you can see the difference between the inventory point of vie
 <p align="center">
   <img width="900" src="https://github.com/Giswater/docs/blob/master/github/img/ws-2face-connec.png">
 </p>
-From the inventory point of view a NODE may be [GREENTAP, TAP, WJOIN, FOUNTAIN] .<Br>
+From the inventory point of view a CONNEC may be [GREENTAP, TAP, WJOIN, FOUNTAIN] .<Br>
 From EPANET point of view, a node may be [JUNCTION or UNDEFINED].<Br>
