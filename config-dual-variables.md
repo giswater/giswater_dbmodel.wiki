@@ -24,7 +24,7 @@ FALSE on initial load. TRUE on production environment to set builtdate to now() 
 **edit_connect_autoupdate_fluid**<br/>
 FALSE on initial load in order to import data es they were in a data source. TRUE on production environment to set fluid type the same as the one assigned to arc to which connec or gully connects.<br/>
 **edit_link_update_connecrotation**<br/>
-FALSE on initial load in order to doNOT MODIFY column rotate for connects. TRUE (or not) on production environment (if you like) to set rotation column according the link's direction<br/>
+FALSE on initial load in order to do NOT MODIFY column rotate for connects. TRUE (or not) on production environment (if you like) to set rotation column according the link's direction<br/>
 
 **USER PARAMETERS [CONFIG_PARAM_USER]**<br/>
 **edit_noderotation_update_dsbl**<br/>
