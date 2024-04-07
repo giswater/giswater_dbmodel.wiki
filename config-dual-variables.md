@@ -1,7 +1,7 @@
 There are some useful variables (dual variables) which may have dual value in function of the state-of-the-art of the project (INVENTORY SIDE & EPA SIDE). In order to make easy the initial migration and after to make stable the production environment, you could enable or disable some functions. Here you can take a look:
 
 ## WS & UD PROJECTS<br/>
-**SYSTEM PARAMETERS [CONFIG_PARAM_SYSTEM]**
+**SYSTEM PARAMETERS [CONFIG_PARAM_SYSTEM]**<br/>
 **edit_arc_searchnodes**:<br/>
 Enable/disable and set the buffer of the ability to look for arcs final nodes.<br/>
 FALSE on initial load. TRUE on production environment.<br/>
@@ -26,18 +26,18 @@ FALSE on initial load in order to import data es they were in a data source. TRU
 **edit_link_update_connecrotation**<br/>
 FALSE on initial load in order to doNOT MODIFY column rotate for connects. TRUE on production environment (if you like) to set rotation column according link direction<br/>
 
-**USER PARAMETERS [CONFIG_PARAM_USER]**
+**USER PARAMETERS [CONFIG_PARAM_USER]**<br/>
 **edit_noderotation_update_dsbl**<br/>
 FALSE on initial load in order to do NOT MODIFY column rotate for nodes. TRUE on production environment (if you like) to set rotation column according arcs direction
 
 
 ## WS PROJECTS<br/>
-**SYSTEM PARAMETERS [CONFIG_PARAM_SYSTEM]**
+**SYSTEM PARAMETERS [CONFIG_PARAM_SYSTEM]**<br/>
 **utils_graphanalytics_status [sector][dma][dqa][presszone]**:<br/>
 FALSE on initial load, TRUE on production environment AND when mapzone graph is fully configured.<br/>
 
 ## UD PROJECTS<br/>
-**SYSTEM PARAMETERS [CONFIG_PARAM_SYSTEM]**
+**SYSTEM PARAMETERS [CONFIG_PARAM_SYSTEM]**<br/>
 **edit_gully_proximity**:<br/>
 Enable/disable control of inserting duplicated gullies.Minimum accepted distance between two gullies.<br/>
 FALSE on initial load. TRUE on production environment.<br/>
