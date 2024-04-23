@@ -1,4 +1,4 @@
-in order to develop your own applications, in this chapter we show you how:
+In order to develop your own applications, in this chapter we show you how:
 
 [Understanding Main Workflows](https://github.com/Giswater/giswater_dbmodel/wiki/DB-Main-Worflows)
 
