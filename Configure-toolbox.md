@@ -1,8 +1,8 @@
 Definition of the function in **toolbox_config** determins the parameters that are being passed automatically to the function together with the form that is shown to the final user.
 
-INSERT INTO **config_toolbox** (id, alias, isparametric, functionparams, inputparams, active)<br>
+INSERT INTO **config_toolbox** (id, alias, isparametric, functionparams, inputparams, active, device)<br>
 VALUES (9280, 'Duplicated nodes', true, '{"featureType":["node"]}',
-'[{`"widgetname"`:"exploitation", `"label"`:"Exploitation ids:",`"widgettype"`:"combo",`"datatype"`:"text",`"layoutname"`:"grl_option_parameters",`"layoutorder"`:1, `"dvQueryText"`:"select expl_id as id, name as idval from exploitation where active is not false order by name", `"selectedId"`:"1"},{"widgetname":"nodeTolerance", "label":"Node tolerance:", "widgettype":"spinbox","datatype":"float","layoutname":"grl_option_parameters","layoutorder":2,"value":0.01}, {"widgetname":"saveOnDatabase", "label":"Save on database:","widgettype":"check","datatype":"boolean","layoutname":"grl_option_parameters","layoutorder":3, `"value"`:"FALSE"}]', true);
+'[{`"widgetname"`:"exploitation", `"label"`:"Exploitation ids:",`"widgettype"`:"combo",`"datatype"`:"text",`"layoutname"`:"grl_option_parameters",`"layoutorder"`:1, `"dvQueryText"`:"select expl_id as id, name as idval from exploitation where active is not false order by name", `"selectedId"`:"1"},{"widgetname":"nodeTolerance", "label":"Node tolerance:", "widgettype":"spinbox","datatype":"float","layoutname":"grl_option_parameters","layoutorder":2,"value":0.01}, {"widgetname":"saveOnDatabase", "label":"Save on database:","widgettype":"check","datatype":"boolean","layoutname":"grl_option_parameters","layoutorder":3, `"value"`:"FALSE"}]', true, '{4}');
 
 `widgetname` – any name we want to give to the widget, the exported json key will have the same name <br>
 `label` – name showed to the user in a form<br>
@@ -26,6 +26,7 @@ It’s important to put an alias ‘id’ on field that is for example and ident
 | inputparams | List of widgets not related to the layer, which need to be set by user.<br>Appears in key “parameters” of a function input json. |
 | observ | Observations |
 | active | If true, then function appears on toolbox |
+| device | To set in which devices this function will be available. For QGIS device is 4 |
 
 From the configuration defined above the following form is going to be created:
 
