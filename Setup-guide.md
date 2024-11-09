@@ -12,7 +12,3 @@ In this section you will learn the basic concepts of giswater database model, as
 
 ### QGIS & Giswater Plugins
 * [gw_epatools_plugin](https://github.com/Giswater/giswater_dbmodel/wiki/gw_epatools_plugin)
-* [gw_plantools_plugin](https://github.com/Giswater/giswater_dbmodel/wiki/gw_plantools_plugin)
-* [gw_utilstools_plugin](https://github.com/Giswater/giswater_dbmodel/wiki/gw_utilstools_plugin)
-* [gw_plotmanage_plugin](https://github.com/Giswater/giswater_dbmodel/wiki/gw_plotmanage_plugin)
-* [gw_assetmanage_plugin](https://github.com/Giswater/giswater_dbmodel/wiki/gw_assetmanage_plugin)
