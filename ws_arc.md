@@ -9,7 +9,7 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
 |arc_id | character varying(16) |Id (automatically assigned on insert) | |
-| code | character varying(30) | Element code from previous system | | 
+| code | text | Element code from previous system | | 
 |  node_1 | character varying(16) | Id of arc's initial node | |  
 |  node_2 | character varying(16) | Id of arc's final node| |  
 |  arccat_id | character varying(30) | Id of arccatalog, defined on [cat_arc](https://github.com/Giswater/giswater_dbmodel/wiki/cat_arc)| |,
@@ -20,6 +20,7 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  annotation | text | Description | |
 |  observ | text | Description | |
 |  comment | text | Description | |
+| _sys_length | numeric(12,2) | 
 |  custom_length | numeric(12,2) | Custom length of an arc| |
 |  dma_id | integer | Id of a district metering area, defined on [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma) | |
 |  presszone_id | character varying(30) | Id of a pressure zone, defined on [presszone](https://github.com/Giswater/giswater_dbmodel/wiki/presszone) | | 
