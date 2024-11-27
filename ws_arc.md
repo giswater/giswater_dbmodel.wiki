@@ -20,7 +20,7 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  annotation | text | Description | |
 |  observ | text | Description | |
 |  comment | text | Description | |
-| _sys_length | numeric(12,2) | 
+| _sys_length | numeric(12,2) | Description||
 |  custom_length | numeric(12,2) | Custom length of an arc| |
 |  dma_id | integer | Id of a district metering area, defined on [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma) | |
 |  presszone_id | character varying(30) | Id of a pressure zone, defined on [presszone](https://github.com/Giswater/giswater_dbmodel/wiki/presszone) | | 
@@ -62,14 +62,13 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  insert_user | character varying(50) | User that inserted data | |  
 |  minsector_id | integer | Id of a minimum sector| |
 |  dqa_id | integer |Id of a quality sector, defined on [dqa](https://github.com/Giswater/giswater_dbmodel/wiki/dqa) | |
-|  staticpressure | numeric(12,3) | Static pressure| |
 |  district_id | integer | District in which element is located, defined on [ext_district](https://github.com/Giswater/giswater_dbmodel/wiki/ext_district) | |
- | depth | numeric(12,3) |Depth of the element | | |
 |  adate | text | Amortitation date| |
 |  adescript | text |Amortitation descript| |
+|  workcat_id_plan | character varying(255)|Description||
   asset_id| character varying(50)| Id of a financial asset | |
 |  pavcat_id| varchar(30) | Id of pavement catalog, defined on [cat_pavement](https://github.com/Giswater/giswater_dbmodel/wiki/cat_pavement)| |
-|  node_type_1| character varying(30) | Node type 1| |
+|  nodetype_1| character varying(30) | Node type 1| |
 |  elevation1| numeric(12,4) | Value for node 1 water elevation | |
 |  depth1| numeric(12,4) | Depth value of node 1| |
 |  staticpress1| numeric(12,4) |Static pressure 1 | |
@@ -79,7 +78,13 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  staticpress2| numeric(12,4) | Static pressure 2| |
 |  om_state| text |Maintenance status of the section | |
 |  conserv_state| text | State of conservation of the section| |
+|  parent_id| character varying(16)| Description||
 |  expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation) | |
+|  brand_id| character varying(50)| Description||
+|  model_id| character varying(50)| Description||
+|  serial_number | character varying(100)| Description||
+|  label_quadrant| character varying(12)| Description||
+|  macrominsector_id| integer| Description||
 
 ## Man tables:
 * [man_pipe](https://github.com/Giswater/giswater_dbmodel/wiki/man_pipe)
