@@ -3,7 +3,7 @@
 System catalog of tables, with its permission definition.
 ## Fields:
 
-| Column name | Description | Data type | Example | 
+| Column name | Data type | Description | Example | 
 |:---:|:---:|:---:|:---:|
 | id| text | Name of the table or view |`anl_arc` ||
 | descript | text |Description  | `Table with the results of the topology process of arcs`||
