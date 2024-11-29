@@ -8,4 +8,4 @@ Catalog of arc and node types defined by EPANET or SWMM hydraulic model.
 |feature_type| character varying(30) |Feature type assigned to EPA type | `[NODE, ARC]`| | 
 |epa_table| character varying(50) |Name of the epa table related to the type | **WS:** `[inp_junction, inp_reservoir, inp_tank, inp_pump, inp_valve, inp_shortpipe, inp_pipe, inp_virtualvalve, inp_inlet, inp_pump_importinp, inp_valve_importinp, inp_connec]`<BR>**UD:** `[inp_junction, inp_outfall, inp_storage, inp_conduit, inp_outlet, inp_orifice, inp_pump, inp_virtual, inp_weir, inp_divider, inp_gully]`| | 
 |descript| text |Description| | | 
-|active| Boolean |If true, catalog value is being used | | |
+|active| boolean |If true, catalog value is being used | | |
