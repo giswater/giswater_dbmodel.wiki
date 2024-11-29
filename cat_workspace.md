@@ -5,10 +5,11 @@ Catalog of workspaces, set of selectors and EPA definition that can be later res
 
 | Column name | Data type | Description | Example | 
 |:---:|:---:|:---:|:---:|
-id |serial4 |Id|
+id | integer |Id|
 |name|varchar(50)|Name of the workspace||
 |descript| text| Description||
 |config| json|Configuration of variables set as a workspace definition|| 
 |cur_user| text|Name of user that created the workspace||
-|private| bool|If true, workspace is only available for user who created it|| 
-|iseditable| bool|Sets whether the workspace can be modified. If false, the workspace cannot be modified or deleted.|| 
+|private| boolean |If true, workspace is only available for user who created it|| 
+|active|boolean|Description
+|iseditable| boolean |Sets whether the workspace can be modified. If false, the workspace cannot be modified or deleted.|| 
