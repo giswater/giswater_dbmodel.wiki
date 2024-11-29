@@ -14,4 +14,3 @@ System table with data about all the software version updates.
 | date | timestamp(6) | Date of last giswater version update  | `2020-08-05 11:12:12.679667`||
 | language | character varying(50) | Project's language  |`EN` ||
 | epsg | integer | SRID of project's geometry | `25831`||
-| sample | boolean | If true, project has giswater sample dataset | `TRUE`||
