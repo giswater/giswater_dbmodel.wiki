@@ -15,3 +15,4 @@ Addfields may be automatically created using the function [gw_fct_admin_manage_a
 | orderby | integer | Addfield order inside the child view| `1`| |
 | active |boolean | definition of how they work| `TRUE`| |
 | iseditable | boolean |If true, value is editable | `TRUE`| |
+| feature_type| text |Description | | |
