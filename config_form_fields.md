@@ -57,13 +57,12 @@ Of the many columns there is in config_form_fields, the user should only conside
 | widgettype | varchar (30) | Type of widget displayed on form, defined on [config_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/config_typevalue) as _widgettype_typevalue_. For more detailes check out (*) additional information  | `combo` | `[datetime, label, nowidget, text, image, typeahead, button, spinbox, check, combo, hyperlink, divider]` |
 | label | text | Label of the field in the form and the attribute table. Fully personalized. | `arctype_id` |  |
 | tooltip | text | Text that is displayed if you hover over the field label. Fully personalized. It's recommended to put an english name at the begining of a tooltip in order to identify it easly in case of a translation | `Date used as complementary date`|  |
-| hidden | boolean | If true, widget is hidden from the form and attribute table. | `FALSE` |  |
 | placeholder | text | Sample value to display when the field is empty.  |  `Ex.:annotation`|  |
-| iseditable | boolean  |  If true, field can be edited in info form and attribute table.  |  `TRUE`|  |
 | ismandatory | boolean | If true, field is mandatory and must have a value  | `FALSE`|  |
 | isparent | boolean | If true, widget is a parent of another widget. it allows to reload combos of the children that have this widget identified as their parent (dv_parent_id)| `FALSE`|  |
+| iseditable | boolean  |  If true, field can be edited in info form and attribute table.  |  `TRUE`|  |
 | isautoupdate | boolean | If true, field is automatically updated, without necessity of saving the entire form. Valid for fields that need to recalculate things like depths or others: This option is not available for typeahead type widgets.| `FALSE` |  |
-| isfilter |If true, a widget with type list, can be filtered by this field if both are located in the same tab. Filter conditions may be specified on widgetcontrols field using keys ‘vdefault’ and ‘listFilterSign’.|`TRUE`||
+| isfilter | boolean |If true, a widget with type list, can be filtered by this field if both are located in the same tab. Filter conditions may be specified on widgetcontrols field using keys ‘vdefault’ and ‘listFilterSign’.|`TRUE`||
 | dv_querytext | text  | Query that fills in combobox and typeahead widgets in the form. The fields must have alias id and idval. In case of typeahead id and idval must be the same field  | `SELECT expl_id as id, name AS idval FROM exploitation WHERE expl_id IS NOT NULL` |  |
 | dv_orderby_id | boolean |  If true, data will be ordered by id  | `TRUE` |  |
 | dv_isnullvalue | boolean  |  If true, empty value is allowed | `FALSE` |  |
@@ -73,6 +72,7 @@ Of the many columns there is in config_form_fields, the user should only conside
 | widgetcontrols | json | Allows an advanced control of the form with different options. For more details check out (*) additional information|  `{"setQgisMultiline":true}`|  |
 | widgetfunction | text |  Function related to the widget, defined on [config_typevalue](https://github.com/Giswater/giswater_dbmodel/wiki/config_typevalue) as _widgetfunction_typevalue_. As it is a python function it has to be defined in the file core/utils/tools_backend_calls.py. Function may take additional parameters | `{"functionName":"add_document", "parameters":{"sourcewidget", "targetwidget"}}` | `[get_lot, set_visit, get_visit, set_visit_manager_end, set_visit_manager_start, set_print, get_visit_manager, set_previous_form_back, set_visit_manager, set_open_url, get_info_node]` |
 | linkedobject | text  | Object name related to the field. For more details check out (*) additional information |  `action_link`| `[NULL, action_workcat, action_catalog, action_link]` |
+| hidden | boolean | If true, widget is hidden from the form and attribute table. | `FALSE` |  |
 | web_layoutorder| integer| Web widget order on a form |  |  |
 
 --- 
