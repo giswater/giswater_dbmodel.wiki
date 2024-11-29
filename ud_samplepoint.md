@@ -6,7 +6,7 @@ Table of spatial objects representing sample points.
 
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
-|sample_id| character varying(16) | Description |
+|sample_id| character varying(16) | Description ||
 code| text | Description | |
 lab_code| character varying(30) | Description | |
 feature_id| character varying(16) | Description | |
