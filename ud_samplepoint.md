@@ -1,6 +1,6 @@
 ---
 ## Description:
-Table of spatial objects representing sectors.
+Table of spatial objects representing sample points.
 
 ## Fields:
 
