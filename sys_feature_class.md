@@ -1,6 +1,6 @@
 ---
 ## Description:
-Catalog of system feature's definition and it's relation with other system catalog's values.
+Table of all model GIS features.
 
 ## Fields:
 
