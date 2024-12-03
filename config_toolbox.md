@@ -12,3 +12,4 @@ More detailed description of how to configurate toolbox may be found on section 
 | inputparams | json | List of widgets not related to the layer, which need to be set by user|`[{"widgetname":"arcSearchNodes", "label":"Start/end points buffer", "widgettype":"text", "datatype":"float", "layoutname":"grl_option_parameters", "layoutorder":1, "value":"0.5"}, {"widgetname":"saveOnDatabase", "label":"Save on database:", "widgettype":"check", "datatype":"boolean", "layoutname":"grl_option_parameters", "layoutorder":9, "value":"FALSE"}]` | |
 | observ | text | Description| ||
 | active| boolean | If true, function is showed on toolbox  | `TRUE`||
+| device | integer[] | Description |||
