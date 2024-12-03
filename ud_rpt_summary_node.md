@@ -4,8 +4,8 @@ Description
 
 ## Fields:
 
-| Column name | Data type | Description | Example |
-|:---:|:---:|:---:|:---:|
+| Column name | Data type | Description |
+|:---:|:---:|:---:|
 | id | serial | Description |
 | result_id | character varying(30) | Description ||
 | node_id | character varying(16) | Description ||
