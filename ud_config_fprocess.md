@@ -1,5 +1,6 @@
 ---
 ## Description:
+Table to configure exportation parameters.<br>
 Additional configuration for processes defined on [sys_fprocess](https://github.com/Giswater/giswater_dbmodel/wiki/sys_fprocess). <br>
 By default there is a system configuration for import and export inp files, but table mayy be used by user to configurate their own function.
 ## Fields:
