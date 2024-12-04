@@ -7,16 +7,16 @@ In case of connecs it's also recommended to use views for inserting, updating an
 
 | Column name | Data type | Description | 
 |:---:|:---:|:---:|
-| connec_id | character varying(16) | Id (automatically assigned on insert) | |
-|  code | character varying(30) | Element code from previous system | |
-|  top_elev | numeric(12,3) | Top elevation at which the element is located | |
-|  y1 | numeric(12,3) | Depth of the connection exit from initial point| |
-|  y2 | numeric(12,3) | Depth of the connection enter into final point| |
+| connec_id | character varying(30) | Id (automatically assigned on insert) | |
+|  code | text | Element code from previous system | |
+|  top_elev | numeric(12,4) | Top elevation at which the element is located | |
+|  y1 | numeric(12,4) | Depth of the connection exit from initial point| |
+|  y2 | numeric(12,4) | Depth of the connection enter into final point| |
 |  connec_type | character varying(30) | Connec type, defined on [cat_feature_connec](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature_connec) |  |
-|  connecat_id | character varying(30) | Id of connec catalog, defined on [cat_connec](https://github.com/Giswater/giswater_dbmodel/wiki/cat_connec)| |
+|  conneccat_id | character varying(30) | Id of connec catalog, defined on [cat_connec](https://github.com/Giswater/giswater_dbmodel/wiki/cat_connec)| |
 |  sector_id | integer | Id of a hydraulic sector, defined on [sector](https://github.com/Giswater/giswater_dbmodel/wiki/sector) | |
 |  customer_code | character varying(30) | Code of the subscriber, that allows connection with subscriber management application| |
-|  private_connecat_id | character varying(30) | Id of connec catalog, used in case of a private part of the connection, defined on [cat_connec](https://github.com/Giswater/giswater_dbmodel/wiki/cat_connec) | |
+|  private_conneccat_id | character varying(30) | Id of connec catalog, used in case of a private part of the connection, defined on [cat_connec](https://github.com/Giswater/giswater_dbmodel/wiki/cat_connec) | |
 |  demand | numeric(12,8) | Water demand | |
 |  state | smallint | Main state of element, defined on [value_state](https://github.com/Giswater/giswater_dbmodel/wiki/value_state) | |  
 |  state_type | smallint | Substate of element, defined on [value_state_type](https://github.com/Giswater/giswater_dbmodel/wiki/value_state_type)| |   
@@ -27,7 +27,7 @@ In case of connecs it's also recommended to use views for inserting, updating an
 |  observ | text | Description | |
 |  comment | text | Description | |
 |  dma_id | integer | Id of a district management area, defined on [dma](https://github.com/Giswater/giswater_dbmodel/wiki/dma) | |
-|  soilcat_id | character varying(30) | Soil on which the element is located, defined on [cat_soil](https://github.com/Giswater/giswater_dbmodel/wiki/cat_soil) | | 
+|  soilcat_id | character varying(16) | Soil on which the element is located, defined on [cat_soil](https://github.com/Giswater/giswater_dbmodel/wiki/cat_soil) | | 
 |  function_type | character varying(50) | Function of the element, defined on [man_type_function](https://github.com/Giswater/giswater_dbmodel/wiki/man_type_function) | | 
 |  category_type | character varying(50) | Function of the element, defined on [man_type_category](https://github.com/Giswater/giswater_dbmodel/wiki/man_type_category)| | 
 |  fluid_type | character varying(50) | Function of the element, defined on [man_type_fluid](https://github.com/Giswater/giswater_dbmodel/wiki/man_type_fluid) | | 
@@ -71,6 +71,16 @@ In case of connecs it's also recommended to use views for inserting, updating an
 |  insert_user | character varying(50) | User that inserted data | |  
 |  matcat_id | character varying(16) | Id of material, used in case when material is not specified on connec catalog, defined on [cat_mat_arc](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_arc)| |
 |  district_id | integer | District in which element is located, defined on [ext_district](https://github.com/Giswater/giswater_dbmodel/wiki/ext_district)| | 
-  asset_id| character varying(50)| Id of a financial asset | |
+|  workcat_id_plan | character varying(255) | Description ||
+|  asset_id| character varying(50)| Id of a financial asset | |
 |  drainzone_id| integer | Id of drainzone | |  
 |  expl_id2| integer|Id of a second exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation) | |
+| adate | text | Description ||
+| adescript | text | Description ||
+| plot_code | character varying | Description ||
+| placement_type | character varying(50) | Description ||
+| access_type | text | Description ||
+| label_quadrant | character varying(12) | Description ||
+| n_hydrometer | integer | Description ||
+| minsector_id | integer | Description ||
+| macrominsector_id | integer | Description ||
