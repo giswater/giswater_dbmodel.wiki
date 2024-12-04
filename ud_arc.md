@@ -90,7 +90,7 @@ Inserting, updating and deleting data using views (parent view - **ve_arc** or c
 |  visitability| integer| Description||
 |  label_quadrant| character varying(12)| Description||
 |  minsector_id| integer| Description||
-|  macrominsector| integer| Description||
+|  macrominsector_id | integer| Description||
 ## Man tables:
 * [man_conduit](https://github.com/Giswater/giswater_dbmodel/wiki/man_conduit)
 * [man_siphon](https://github.com/Giswater/giswater_dbmodel/wiki/man_siphon)
