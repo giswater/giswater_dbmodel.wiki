@@ -12,6 +12,6 @@ Description
 | node_1 | character varying(16) | Description ||
 | node_2 | character varying(16) | Description ||
 | epa_type | character varying(16) | Description ||
-| length | float | Description ||
-| slope | float | Description ||
-| roughness | float | Description ||
+| length | double precision | Description ||
+| slope | double precision | Description ||
+| roughness | double precision | Description ||
