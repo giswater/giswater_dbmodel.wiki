@@ -1,6 +1,8 @@
 ## Description:
 Table of spatial objects representing District Meter Area.
 
+## Fields:
+
 | Column name | Data type | Description | Example |
 |:---:|:---:|:---:|:---:|
 | dma_id | integer | Id | |
