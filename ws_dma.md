@@ -25,4 +25,4 @@ Table of spatial objects representing District Meter Area.
 | tstamp | timestamp without time zone | Description | |
 | insert_user | character varying(15) | Description | |
 | lastupdate | timestamp without time zone | Description | |
-| lsatupdate_user | character varying(15) | Description | |
+| lastupdate_user | character varying(15) | Description | |
