@@ -10,6 +10,6 @@ Description
 | subc_id | character varying(16) | Description ||
 | resultdate | character varying(16) | Description ||
 | resulttime | character varying(12) | Description ||
-| precip | float | Description ||
-| losses | float | Description ||
-| runoff | float | Description ||
+| precip | double precision | Description ||
+| losses | double precision | Description ||
+| runoff | double precision | Description ||
