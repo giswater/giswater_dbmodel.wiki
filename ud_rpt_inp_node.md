@@ -23,8 +23,8 @@ node_id| character varying(16) |Arc Id|
 |apond| numeric(12, 4)|Area subjected to surface ponding once water depth exceeds||
 |the_geom| geometry(point, 25831)|Point geometry of element|| 
 |expl_id| integer |Id of an exploitation, defined on [exploitation](https://github.com/Giswater/giswater_dbmodel/wiki/exploitation)||
-|addparam |text||| 
-|parent| character varying(16)||| 
-|arcposition| smallint ||| 
-|fusioned_node| text NULL|||
-|age |integer|||
+|addparam |text| Description || 
+|parent| character varying(16)| Description || 
+|arcposition| smallint | Description || 
+|fusioned_node| text NULL| Description ||
+|age |integer| Description ||
