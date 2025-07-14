@@ -5,8 +5,7 @@ Catalogs represent the types of nodes, links and other elements you have in your
 * [cat_feature](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature)
 * [cat_feature_arc](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature_arc)
 * [cat_feature_node](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature_node)
-* [cat_mat_arc](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_arc)
-* [cat_mat_node](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_node)<br/>
+* [cat_material](https://github.com/Giswater/giswater_dbmodel/wiki/cat_material)<br/>
 --
 * [cat_arc (WS)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_arc)
 * [cat_node (WS)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_node)<br/>
@@ -22,7 +21,6 @@ Catalogs represent the types of nodes, links and other elements you have in your
 * [cat_element](https://github.com/Giswater/giswater_dbmodel/wiki/cat_element)
 * [cat_feature_connec](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature_connec)
 * [cat_manager](https://github.com/Giswater/giswater_dbmodel/wiki/cat_manager)
-* [cat_mat_element](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_element)
 * [cat_owner](https://github.com/Giswater/giswater_dbmodel/wiki/cat_owner)
 * [cat_pavement](https://github.com/Giswater/giswater_dbmodel/wiki/cat_pavement)
 * [cat_soil](https://github.com/Giswater/giswater_dbmodel/wiki/cat_soil)
@@ -45,5 +43,3 @@ Catalogs represent the types of nodes, links and other elements you have in your
 * [cat_feature_gully (UD)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature_gully)
 * [cat_grate (UD)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_grate)
 * [cat_hydrology (UD)](https://github.com/Giswater/giswater_dbmodel/wiki/ud_cat_hydrology)
-* [cat_mat_grate (UD)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_grate)
-* [cat_mat_gully (UD)](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_gully)
