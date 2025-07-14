@@ -7,7 +7,7 @@ Catalog of arcs, which defines its basic characteristics.
 | Column name | Data type | Description | Example | 
 |:---:|:---:|:---:|:---:|
 id | character varying(30)|Id of arc definition | `CIRC_FC110`|
-  matcat_id | character varying(16)|Id of material defined on [cat_mat_arc](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_arc) |`FC` |
+  matcat_id | character varying(16)|Id of material defined on [cat_material](https://github.com/Giswater/giswater_dbmodel/wiki/cat_material) |`FC` |
   | shape | character varying(30) | Shape of arc, defined on [cat_arc_shape](https://github.com/Giswater/giswater_dbmodel/wiki/cat_arc_shape) | `CIRCULAR`|
   geom1 | numeric(12,4) | Internal vertical dimension of the element, expressed in meters. In case of circular conduits- value of the interior diameter.||
   geom2 | numeric(12,4) | Internal horizontal dimension of the element, expressed in meters|| 
