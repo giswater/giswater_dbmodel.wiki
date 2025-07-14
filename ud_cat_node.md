@@ -7,7 +7,7 @@ Catalog of nodes, which defines its basic characteristics.
 | Column name | Data type | Description | Example | 
 |:---:|:---:|:---:|:---:|
 id  | character varying(30) | Id of node definition|`C_MANHOLE_80`|
-  matcat_id | character varying(16) |Id of material defined on [cat_mat_node](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_node)|`FD` |||
+  matcat_id | character varying(16) |Id of material defined on [cat_material](https://github.com/Giswater/giswater_dbmodel/wiki/cat_material)|`FD` |||
   shape | character varying(50) |Shape of node, defined on [cat_node_shape](https://github.com/Giswater/giswater_dbmodel/wiki/cat_node_shape|`CIRCULAR`|
    geom1 | numeric(12,4) | Internal vertical dimension of the element, expressed in meters. In case of circular nodes- value of the interior diameter.||
   geom2 | numeric(12,4) | Internal horizontal dimension of the element, expressed in meters|| 
