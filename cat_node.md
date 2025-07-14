@@ -8,7 +8,7 @@ Catalog of nodes, which defines its basic characteristics.
 |:---:|:---:|:---:|:---:|
 | id | integer | Id of node definition  | `AIR VALVE DN50`|
 | nodetype_id | character varying(30) | Node type related to the catalog value, defined on cat_feature [cat_feature](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature) and [cat_feature_node](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature_node )|`AIR_VALVE` |
-| matcat_id | character varying(30) | Id of material defined on [cat_mat_node](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_node)|`FD` |
+| matcat_id | character varying(30) | Id of material defined on [cat_material](https://github.com/Giswater/giswater_dbmodel/wiki/cat_material)|`FD` |
 | pnom | integer | Nominal pressure | `16`|
 | dnom | integer | Nominal diameter |`50` |
 | dint | numeric(12,4)  | Interior diameter | `102.00000`|
