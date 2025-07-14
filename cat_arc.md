@@ -8,7 +8,7 @@ Catalog of arcs, which defines its basic characteristics.
 |:---:|:---:|:---:|:---:|
 | id| character varying(30) | Id of arc definition | `FC110-PN10`|
 | arctype_id | character varying(30) | Arc type related to the catalog value, defined on [cat_feature](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature) and [cat_feature_arc](https://github.com/Giswater/giswater_dbmodel/wiki/cat_feature_arc)| `PIPE`|
-| matcat_id | character varying(30) | Id of material defined on [cat_mat_arc](https://github.com/Giswater/giswater_dbmodel/wiki/cat_mat_arc) |`FC` |
+| matcat_id | character varying(30) | Id of material defined on [cat_material](https://github.com/Giswater/giswater_dbmodel/wiki/cat_material) |`FC` |
 | pnom | character varying(16) | Nominal pressure | `10`|
 | dnom | character varying(16) | Nominal diameter | `110`|
 | dint | numeric(12,5) | Interior diameter |`99.00000` |
