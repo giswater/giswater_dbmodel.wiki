@@ -58,9 +58,9 @@
     </tr>
     <tr>
       <td align="center">4.X.Y</td>
-      <td align="center">3.34</td>
+      <td align="center">3.40</td>
       <td align="center">3.44</td>
-      <td align="center">13.X</td>
+      <td align="center">17.X</td>
       <td align="center">18.X</td>
       <td align="center">3.3</td>
       <td align="center">3.5</td>
