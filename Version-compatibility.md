@@ -46,7 +46,7 @@
       <td align="center">3.34</td>
       <td align="center">3.40</td>
       <td align="center">10.x</td>
-      <td align="center">17.x</td>
+      <td align="center">16.x</td>
       <td align="center">X</td>
       <td align="center">X</td>
       <td align="center">X</td>
